@@ -1,0 +1,12 @@
+Ψ Compiling keymap with make -r -R -f builddefs/build_keyboard.mk KEYBOARD=uni_kb2040 KEYMAP=default KEYBOARD_FILESAFE=uni_kb2040 TARGET=uni_kb2040_default VERBOSE=false COLOR=false SILENT=false QMK_BIN="qmk"
+
+
+arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Compiling: lib/printf/src/printf/printf.c                                                           [OK]1     
+Linking: .build/uni_kb2040_default.elf                                                              [OK]1     
+Creating UF2 file for deployment: .build/uni_kb2040_default.uf2                                     [OK]1     
+Copying uni_kb2040_default.uf2 to qmk_firmware folder                                               [OK]1     

@@ -1,0 +1,5319 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T17:09:51",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D1-A)] of D1 on B.Cu",
+                    "pos": {
+                        "x": 35.60625,
+                        "y": 74.6125
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-A)] of D2 on B.Cu",
+                    "pos": {
+                        "x": 54.65625,
+                        "y": 74.6125
+                    },
+                    "uuid": "09bbea88-8bd7-48ec-baae-1b4a9a11a40e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D3-A)] of D3 on B.Cu",
+                    "pos": {
+                        "x": 73.59375,
+                        "y": 74.6125
+                    },
+                    "uuid": "b2b363dd-8e47-4a76-a142-e00e28334875"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D4-A)] of D4 on B.Cu",
+                    "pos": {
+                        "x": 92.75625,
+                        "y": 74.6125
+                    },
+                    "uuid": "aa23bfe3-454b-4a2b-bfe1-101c747eb84e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D5-A)] of D5 on B.Cu",
+                    "pos": {
+                        "x": 111.80625,
+                        "y": 74.6125
+                    },
+                    "uuid": "5e755161-24a5-4650-a6e3-9836bf074412"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D6-A)] of D6 on B.Cu",
+                    "pos": {
+                        "x": 168.95625,
+                        "y": 74.6125
+                    },
+                    "uuid": "3bbbbb7d-391c-4fee-ac81-3c47878edc38"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D7-A)] of D7 on B.Cu",
+                    "pos": {
+                        "x": 188.00625,
+                        "y": 74.6125
+                    },
+                    "uuid": "80095e91-6317-4cfb-9aea-884c9a1accc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D8-A)] of D8 on B.Cu",
+                    "pos": {
+                        "x": 207.05625,
+                        "y": 74.6125
+                    },
+                    "uuid": "fd60415a-f01a-46c5-9369-ea970e435e5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D9-A)] of D9 on B.Cu",
+                    "pos": {
+                        "x": 226.10625,
+                        "y": 74.6125
+                    },
+                    "uuid": "13ac70df-e9b9-44e5-96e6-20f0b0dc6a3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D10-A)] of D10 on B.Cu",
+                    "pos": {
+                        "x": 245.15625,
+                        "y": 74.6125
+                    },
+                    "uuid": "22962957-1efd-404d-83db-5b233b6c15b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D11-A)] of D11 on B.Cu",
+                    "pos": {
+                        "x": 264.20625,
+                        "y": 74.6125
+                    },
+                    "uuid": "29cbb0bc-f66b-4d11-80e7-5bb270e42496"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D12-A)] of D12 on B.Cu",
+                    "pos": {
+                        "x": 35.60625,
+                        "y": 93.6625
+                    },
+                    "uuid": "f5dba25f-5f9b-4770-84f9-c038fb119360"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D13-A)] of D13 on B.Cu",
+                    "pos": {
+                        "x": 54.65625,
+                        "y": 93.6625
+                    },
+                    "uuid": "12fa3c3f-3d14-451a-a6a8-884fd1b32fa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D14-A)] of D14 on B.Cu",
+                    "pos": {
+                        "x": 73.70625,
+                        "y": 93.6625
+                    },
+                    "uuid": "2f424da3-8fae-4941-bc6d-20044787372f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D15-A)] of D15 on B.Cu",
+                    "pos": {
+                        "x": 92.75625,
+                        "y": 93.6625
+                    },
+                    "uuid": "92848721-49b5-4e4c-b042-6fd51e1d562f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D16-A)] of D16 on B.Cu",
+                    "pos": {
+                        "x": 111.80625,
+                        "y": 93.6625
+                    },
+                    "uuid": "de370984-7922-4327-a0ba-7cd613995df4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D17-A)] of D17 on B.Cu",
+                    "pos": {
+                        "x": 168.95625,
+                        "y": 93.6625
+                    },
+                    "uuid": "ea2ea877-1ce1-4cd6-ad19-1da87f51601d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D18-A)] of D18 on B.Cu",
+                    "pos": {
+                        "x": 188.00625,
+                        "y": 93.6625
+                    },
+                    "uuid": "98970bf0-1168-4b4e-a1c9-3b0c8d7eaacf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D19-A)] of D19 on B.Cu",
+                    "pos": {
+                        "x": 207.05625,
+                        "y": 93.6625
+                    },
+                    "uuid": "422b10b9-e829-44a2-8808-05edd8cb3050"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D20-A)] of D20 on B.Cu",
+                    "pos": {
+                        "x": 226.10625,
+                        "y": 93.6625
+                    },
+                    "uuid": "725cdf26-4b92-46db-bca9-10d930002dda"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D21-A)] of D21 on B.Cu",
+                    "pos": {
+                        "x": 245.15625,
+                        "y": 93.6625
+                    },
+                    "uuid": "0b9f21ed-3d41-4f23-ae45-74117a5f3153"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D22-A)] of D22 on B.Cu",
+                    "pos": {
+                        "x": 264.20625,
+                        "y": 93.6625
+                    },
+                    "uuid": "3efa2ece-8f3f-4a8c-96e9-6ab3ec6f1f70"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D23-A)] of D23 on B.Cu",
+                    "pos": {
+                        "x": 73.70625,
+                        "y": 131.7625
+                    },
+                    "uuid": "87a1984f-543d-4f2e-ad8a-7a3a24ee6047"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D24-A)] of D24 on B.Cu",
+                    "pos": {
+                        "x": 92.75625,
+                        "y": 131.7625
+                    },
+                    "uuid": "a7f2e97b-29f3-44fd-bf8a-97a3c1528b61"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D25-A)] of D25 on B.Cu",
+                    "pos": {
+                        "x": 111.80625,
+                        "y": 131.7625
+                    },
+                    "uuid": "d01102e9-b170-4eb1-a0a4-9a31feb850b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D26-A)] of D26 on B.Cu",
+                    "pos": {
+                        "x": 168.95625,
+                        "y": 131.7625
+                    },
+                    "uuid": "701e1517-e8cf-46f4-b538-98e721c97380"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D27-A)] of D27 on B.Cu",
+                    "pos": {
+                        "x": 188.00625,
+                        "y": 131.7625
+                    },
+                    "uuid": "8b7bbefd-8f78-41f8-809c-2534a5de3b39"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D28-A)] of D28 on B.Cu",
+                    "pos": {
+                        "x": 207.05625,
+                        "y": 131.7625
+                    },
+                    "uuid": "b59f18ce-2e34-4b6e-b14d-8d73b8268179"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-A)] of MX1",
+                    "pos": {
+                        "x": 33.49625,
+                        "y": 67.31
+                    },
+                    "uuid": "e73ef891-c9f9-42ab-894b-b2580ee0b0a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-A)] of MX1",
+                    "pos": {
+                        "x": 34.80625,
+                        "y": 65.85
+                    },
+                    "uuid": "0fffb828-f291-41d3-a83c-4eaa3df13f3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-A)] of MX1",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 63.95
+                    },
+                    "uuid": "1bb16fed-1537-47fa-90f6-8dc136da5d16"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-A)] of MX2",
+                    "pos": {
+                        "x": 52.54625,
+                        "y": 67.31
+                    },
+                    "uuid": "6540157e-dd56-419f-8e12-b9f763e7e5a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-A)] of MX2",
+                    "pos": {
+                        "x": 53.85625,
+                        "y": 65.85
+                    },
+                    "uuid": "978f967d-6cc0-4f07-b852-e2800feefa07"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-A)] of MX2",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 63.95
+                    },
+                    "uuid": "4e0c0da6-a302-49a1-8b88-4dccac856a0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-A)] of MX3",
+                    "pos": {
+                        "x": 71.59625,
+                        "y": 67.31
+                    },
+                    "uuid": "710852c3-85af-44f2-af12-adc5798f2795"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-A)] of MX3",
+                    "pos": {
+                        "x": 72.90625,
+                        "y": 65.85
+                    },
+                    "uuid": "84e154cc-34e9-48ac-ab7e-fc52b3bc90d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-A)] of MX3",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 63.95
+                    },
+                    "uuid": "037a257a-ceb2-409c-ab24-48a743172dae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-A)] of MX4",
+                    "pos": {
+                        "x": 90.64625,
+                        "y": 67.31
+                    },
+                    "uuid": "5080cf4c-abda-4232-b279-44d0e6b9bde3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-A)] of MX4",
+                    "pos": {
+                        "x": 91.95625,
+                        "y": 65.85
+                    },
+                    "uuid": "ed76cb21-0b5e-4ca2-8075-7e28e38e7199"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-A)] of MX4",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 63.95
+                    },
+                    "uuid": "5891aa7f-2e48-4492-8db1-d54810991036"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-A)] of MX5",
+                    "pos": {
+                        "x": 109.69625,
+                        "y": 67.31
+                    },
+                    "uuid": "68f7174d-ce7a-41b4-89f8-dd7e3ded57a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-A)] of MX5",
+                    "pos": {
+                        "x": 111.00625,
+                        "y": 65.85
+                    },
+                    "uuid": "4208e41d-1d0a-40b9-bf94-fcbeb6562f9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-A)] of MX5",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 63.95
+                    },
+                    "uuid": "52d326d4-51c9-4c17-8412-9aaf3e6cdf4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-A)] of MX6",
+                    "pos": {
+                        "x": 166.84625,
+                        "y": 67.31
+                    },
+                    "uuid": "356199c8-c0f7-4995-bef0-53ad752a30c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-A)] of MX6",
+                    "pos": {
+                        "x": 168.15625,
+                        "y": 65.85
+                    },
+                    "uuid": "a9ff0621-eacb-4187-ba89-29f236eec881"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-A)] of MX6",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 63.95
+                    },
+                    "uuid": "8eacb9d3-c41d-4b39-abd1-0bc8f2e97411"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-A)] of MX7",
+                    "pos": {
+                        "x": 185.89625,
+                        "y": 67.31
+                    },
+                    "uuid": "dc0df782-a446-4364-8dc7-0190637b5f77"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-A)] of MX7",
+                    "pos": {
+                        "x": 187.20625,
+                        "y": 65.85
+                    },
+                    "uuid": "cc5561df-9d20-4574-af60-64f10025a0ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-A)] of MX7",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 63.95
+                    },
+                    "uuid": "aae29862-3850-48eb-b7a8-38a62a8029dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-A)] of MX8",
+                    "pos": {
+                        "x": 204.94625,
+                        "y": 67.31
+                    },
+                    "uuid": "49b38f13-9789-4c6d-bbd5-2c69a9e19e69"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-A)] of MX8",
+                    "pos": {
+                        "x": 206.25625,
+                        "y": 65.85
+                    },
+                    "uuid": "47be24ee-e15b-4cee-b84b-350111ac1499"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-A)] of MX8",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 63.95
+                    },
+                    "uuid": "61fae217-e18a-4e68-8630-42cc06a8ba2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-A)] of MX9",
+                    "pos": {
+                        "x": 223.99625,
+                        "y": 67.31
+                    },
+                    "uuid": "dbfb14d7-1f97-4dd2-9004-1d129d3b4221"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-A)] of MX9",
+                    "pos": {
+                        "x": 225.30625,
+                        "y": 65.85
+                    },
+                    "uuid": "acd72527-a657-482d-a530-89a1347375fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-A)] of MX9",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 63.95
+                    },
+                    "uuid": "44509293-79e2-4fab-8860-b0cecb591afa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-A)] of MX10",
+                    "pos": {
+                        "x": 243.04625,
+                        "y": 67.31
+                    },
+                    "uuid": "a1d977e9-aa2c-4b7a-b2e3-8ff3b816e1f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-A)] of MX10",
+                    "pos": {
+                        "x": 244.35625,
+                        "y": 65.85
+                    },
+                    "uuid": "2cd2fee2-51b2-4fcd-8c94-c435e6791358"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-A)] of MX10",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 63.95
+                    },
+                    "uuid": "c202ddee-78ab-4ebb-beca-559aaf118430"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-A)] of MX11",
+                    "pos": {
+                        "x": 262.09625,
+                        "y": 67.31
+                    },
+                    "uuid": "6df433d7-73cd-4877-8d2e-047853b9077c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-A)] of MX11",
+                    "pos": {
+                        "x": 263.40625,
+                        "y": 65.85
+                    },
+                    "uuid": "fd146ca2-8fb8-4c71-9277-84f69bc5d3fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-A)] of MX11",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 63.95
+                    },
+                    "uuid": "1c92f382-4ec3-478f-a1ca-afadd3087787"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-A)] of MX12",
+                    "pos": {
+                        "x": 33.49625,
+                        "y": 86.36
+                    },
+                    "uuid": "9c2a29da-c83f-4ec8-bbcf-9d775812af04"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-A)] of MX12",
+                    "pos": {
+                        "x": 34.80625,
+                        "y": 84.9
+                    },
+                    "uuid": "3dbc1b14-20e2-4dcb-8347-d33c13d3f0e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-A)] of MX12",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 83.0
+                    },
+                    "uuid": "2ba21493-929b-4122-ac0f-7aeaf8602cef"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-A)] of MX13",
+                    "pos": {
+                        "x": 52.54625,
+                        "y": 86.36
+                    },
+                    "uuid": "d23840a6-3c61-45ca-968a-bc57332fd7a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-A)] of MX13",
+                    "pos": {
+                        "x": 53.85625,
+                        "y": 84.9
+                    },
+                    "uuid": "100847e3-630c-4c13-ba45-180e92370805"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-A)] of MX13",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 83.0
+                    },
+                    "uuid": "4c6a1dad-7acf-4a52-99b0-316025d1ab04"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-A)] of MX14",
+                    "pos": {
+                        "x": 71.59625,
+                        "y": 86.36
+                    },
+                    "uuid": "ffb86135-b43f-4a42-9aa6-73aa7ba972a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-A)] of MX14",
+                    "pos": {
+                        "x": 72.90625,
+                        "y": 84.9
+                    },
+                    "uuid": "f2044410-03ac-4994-9652-9e5f480320f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-A)] of MX14",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 83.0
+                    },
+                    "uuid": "848901d5-fdee-4920-a04d-fbc03c912e79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-A)] of MX15",
+                    "pos": {
+                        "x": 90.64625,
+                        "y": 86.36
+                    },
+                    "uuid": "21ca1c08-b8a3-4bdc-9356-70a4d86ee444"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-A)] of MX15",
+                    "pos": {
+                        "x": 91.95625,
+                        "y": 84.9
+                    },
+                    "uuid": "08926936-9ea4-4894-afca-caca47f3c238"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-A)] of MX15",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 83.0
+                    },
+                    "uuid": "2a4f1c24-6486-4fd8-8092-72bb07a81274"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-A)] of MX16",
+                    "pos": {
+                        "x": 109.69625,
+                        "y": 86.36
+                    },
+                    "uuid": "78a228c9-bbf0-49cf-b917-2dec23b390df"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-A)] of MX16",
+                    "pos": {
+                        "x": 111.00625,
+                        "y": 84.9
+                    },
+                    "uuid": "2765a021-71f1-4136-b72b-81c2c6882946"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-A)] of MX16",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 83.0
+                    },
+                    "uuid": "56f0a67a-a93a-477a-9778-70fe2cfeeb5a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-A)] of MX17",
+                    "pos": {
+                        "x": 166.84625,
+                        "y": 86.36
+                    },
+                    "uuid": "2ad4b4ba-3abd-4313-bed9-1edce936a95e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-A)] of MX17",
+                    "pos": {
+                        "x": 168.15625,
+                        "y": 84.9
+                    },
+                    "uuid": "d337c492-7429-4618-b378-df29f72737e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-A)] of MX17",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 83.0
+                    },
+                    "uuid": "8313e187-c805-4927-8002-313a51839243"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-A)] of MX18",
+                    "pos": {
+                        "x": 185.89625,
+                        "y": 86.36
+                    },
+                    "uuid": "43f341b3-06e9-4e7a-a26e-5365b89d76bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-A)] of MX18",
+                    "pos": {
+                        "x": 187.20625,
+                        "y": 84.9
+                    },
+                    "uuid": "cd48b13f-c989-4ac1-a7f0-053afcd77527"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-A)] of MX18",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 83.0
+                    },
+                    "uuid": "750e60a2-e808-4253-8275-b79930fb2714"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-A)] of MX19",
+                    "pos": {
+                        "x": 204.94625,
+                        "y": 86.36
+                    },
+                    "uuid": "c62adb8b-b306-48da-b0ae-f6a287e54f62"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-A)] of MX19",
+                    "pos": {
+                        "x": 206.25625,
+                        "y": 84.9
+                    },
+                    "uuid": "89bd1fdd-6a91-474e-8495-7a2ba7eb6260"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-A)] of MX19",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 83.0
+                    },
+                    "uuid": "0f62e92c-dce6-45dc-a560-b9db10f66ff3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-A)] of MX20",
+                    "pos": {
+                        "x": 223.99625,
+                        "y": 86.36
+                    },
+                    "uuid": "eb1b2aa2-a3cc-4a96-87ec-70fcae365f0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-A)] of MX20",
+                    "pos": {
+                        "x": 225.30625,
+                        "y": 84.9
+                    },
+                    "uuid": "3c66e6e2-f12d-4b23-910e-e478d272dfd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-A)] of MX20",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 83.0
+                    },
+                    "uuid": "2a6ee718-8cdf-4fa6-be7c-8fe885d98fd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-A)] of MX21",
+                    "pos": {
+                        "x": 243.04625,
+                        "y": 86.36
+                    },
+                    "uuid": "a10b569c-d672-485d-9c05-2cb4795deeca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-A)] of MX21",
+                    "pos": {
+                        "x": 244.35625,
+                        "y": 84.9
+                    },
+                    "uuid": "b21625e3-a75b-41d7-9f13-4c0e12ba16cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-A)] of MX21",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 83.0
+                    },
+                    "uuid": "6aa022fb-09ce-49d9-86b1-c73b3ee817e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-A)] of MX22",
+                    "pos": {
+                        "x": 262.09625,
+                        "y": 86.36
+                    },
+                    "uuid": "d8dc9b6c-67d0-4a0d-a791-6f7d43ef3652"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-A)] of MX22",
+                    "pos": {
+                        "x": 263.40625,
+                        "y": 84.9
+                    },
+                    "uuid": "d4e4ffa8-e3e2-4590-b9df-630d1880f3e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-A)] of MX22",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 83.0
+                    },
+                    "uuid": "fdc57161-f7f8-4584-b0ec-8c1aa24339c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-A)] of MX23",
+                    "pos": {
+                        "x": 71.59625,
+                        "y": 124.46
+                    },
+                    "uuid": "b8b15b51-8345-4a1d-8ecf-04fc15b9e450"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-A)] of MX23",
+                    "pos": {
+                        "x": 72.90625,
+                        "y": 123.0
+                    },
+                    "uuid": "6e9883d7-9642-4425-a248-b92a09f0624c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-A)] of MX23",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 121.1
+                    },
+                    "uuid": "4d3a1f72-d521-46ae-8fe1-3f8221038335"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-A)] of MX24",
+                    "pos": {
+                        "x": 90.64625,
+                        "y": 124.46
+                    },
+                    "uuid": "e77c17df-b20e-4e7d-b937-f281c75a0014"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-A)] of MX24",
+                    "pos": {
+                        "x": 91.95625,
+                        "y": 123.0
+                    },
+                    "uuid": "0e592cd4-1950-44ef-9727-8e526f4c4e12"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-A)] of MX24",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 121.1
+                    },
+                    "uuid": "34ddb753-e57c-4ca8-a67b-d7cdf62cae93"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-A)] of MX25",
+                    "pos": {
+                        "x": 109.69625,
+                        "y": 124.46
+                    },
+                    "uuid": "bd29b6d3-a58c-4b1f-9c20-de4efb708ab2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-A)] of MX25",
+                    "pos": {
+                        "x": 111.00625,
+                        "y": 123.0
+                    },
+                    "uuid": "dd2d59b3-ddef-491f-bb57-eb3d3820bdeb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-A)] of MX25",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 121.1
+                    },
+                    "uuid": "2681e64d-bedc-4e1f-87d2-754aaa485bbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-A)] of MX26",
+                    "pos": {
+                        "x": 166.84625,
+                        "y": 124.46
+                    },
+                    "uuid": "6b8ac91e-9d2b-49db-8a80-1da009ad1c5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-A)] of MX26",
+                    "pos": {
+                        "x": 168.15625,
+                        "y": 123.0
+                    },
+                    "uuid": "3c121a93-b189-409b-a104-2bdd37ff0b51"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-A)] of MX26",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 121.1
+                    },
+                    "uuid": "94c3d0e3-d7fb-421d-bbb4-5c800d76c809"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-A)] of MX27",
+                    "pos": {
+                        "x": 185.89625,
+                        "y": 124.46
+                    },
+                    "uuid": "3f96e159-1f3b-4ee7-a46e-e60d78f2137a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-A)] of MX27",
+                    "pos": {
+                        "x": 187.20625,
+                        "y": 123.0
+                    },
+                    "uuid": "0e0f9829-27a5-43b2-a0ae-121d3ce72ef4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-A)] of MX27",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 121.1
+                    },
+                    "uuid": "ef51df0d-fc2c-482b-a0e5-e49bae94f31f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-A)] of MX28",
+                    "pos": {
+                        "x": 204.94625,
+                        "y": 124.46
+                    },
+                    "uuid": "a48f5fff-52e4-4ae8-8faa-7084c7ae8a28"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-A)] of MX28",
+                    "pos": {
+                        "x": 206.25625,
+                        "y": 123.0
+                    },
+                    "uuid": "f4aae365-6c70-41da-9253-52b239e8f5e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-A)] of MX28",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 121.1
+                    },
+                    "uuid": "a9d76dfc-52ba-46de-beb4-dab7b94ee663"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 1 [unconnected-(U1-D0/TX/GPIO0-Pad1)] of U1",
+                    "pos": {
+                        "x": 149.70125,
+                        "y": 65.80425
+                    },
+                    "uuid": "d66d3c12-11ce-4566-9a45-962e329503d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 2 [unconnected-(U1-D1/RX/GPIO1-Pad2)] of U1",
+                    "pos": {
+                        "x": 149.70125,
+                        "y": 68.34425
+                    },
+                    "uuid": "4b1fce17-dec7-457e-ba3b-a77604e77dc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 5 [unconnected-(U1-D2/GPIO2-Pad5)] of U1",
+                    "pos": {
+                        "x": 149.70125,
+                        "y": 75.96425
+                    },
+                    "uuid": "4a54c707-7b6f-4a3d-a74d-5e3526114aba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 6 [unconnected-(U1-D3/GPIO3-Pad6)] of U1",
+                    "pos": {
+                        "x": 149.70125,
+                        "y": 78.50425
+                    },
+                    "uuid": "4aa97874-2fd2-414c-b381-9420384c2fd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "PTH pad 24 [unconnected-(U1-RAW-Pad24)] of U1",
+                    "pos": {
+                        "x": 134.46125,
+                        "y": 65.80425
+                    },
+                    "uuid": "e0c7ddff-8c90-465f-be62-21fb49b059fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "unisplit_orthosteno.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX1",
+                    "pos": {
+                        "x": 39.80625,
+                        "y": 65.35
+                    },
+                    "uuid": "1d6c2d6c-bee0-401d-9749-98f17833afdd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX1",
+                    "pos": {
+                        "x": 39.84625,
+                        "y": 64.77
+                    },
+                    "uuid": "e6235600-87cc-4c82-b15f-34fb66b9bf0e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX2",
+                    "pos": {
+                        "x": 58.85625,
+                        "y": 65.35
+                    },
+                    "uuid": "7c1dbd41-291a-4aad-bf3b-16497f84df7b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX2",
+                    "pos": {
+                        "x": 58.89625,
+                        "y": 64.77
+                    },
+                    "uuid": "d799aac7-79c2-4447-bfa3-8eb302b60af7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX3",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 65.35
+                    },
+                    "uuid": "226f524c-89b4-46ed-86fd-c8ea41059fd4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX3",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 64.77
+                    },
+                    "uuid": "57e17378-f1f7-42d0-9ad3-fb44c2d5cdc3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX4",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 65.35
+                    },
+                    "uuid": "89be6ff8-dff7-4df0-876d-d5989d658e36"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX4",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 64.77
+                    },
+                    "uuid": "5b867f3d-ce38-4d21-95dd-fe114f76e9dc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX5",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 65.35
+                    },
+                    "uuid": "b20fb198-6b0b-4cab-9ba8-ea9b46e8088f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX5",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 64.77
+                    },
+                    "uuid": "e3903eeb-8b72-4b40-a088-cbbba270c01b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX6",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 65.35
+                    },
+                    "uuid": "2949af22-2432-469e-9f07-eee60be8acbd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX6",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 64.77
+                    },
+                    "uuid": "3997254a-8057-4464-ba07-e37f0720cbd8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX7",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 65.35
+                    },
+                    "uuid": "14a3cbec-b1b9-4736-8e00-ba5be98954ab"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX7",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 64.77
+                    },
+                    "uuid": "9fa58e42-4d1f-4e7f-a5a2-6fc9857446e3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX8",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 65.35
+                    },
+                    "uuid": "f205e125-3760-485b-b76a-dc2502dc5679"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX8",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 64.77
+                    },
+                    "uuid": "245a6fb4-6361-4438-82ca-8861d43ca7f5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX9",
+                    "pos": {
+                        "x": 230.30625,
+                        "y": 65.35
+                    },
+                    "uuid": "d9198b20-68ab-4f03-9039-95a74aeba0d6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX9",
+                    "pos": {
+                        "x": 230.34625,
+                        "y": 64.77
+                    },
+                    "uuid": "e6cd2cdd-d49b-4491-8a15-4c46254b5c0a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX10",
+                    "pos": {
+                        "x": 249.35625,
+                        "y": 65.35
+                    },
+                    "uuid": "9a458d6a-a84c-4faf-913e-90bab231d3f8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX10",
+                    "pos": {
+                        "x": 249.39625,
+                        "y": 64.77
+                    },
+                    "uuid": "a4a80e68-9a9c-4dac-84a7-a9f3c47a0961"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX11",
+                    "pos": {
+                        "x": 268.40625,
+                        "y": 65.35
+                    },
+                    "uuid": "aa0e7fe7-e9c2-477f-bcb2-53a1ebd9e3a6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX11",
+                    "pos": {
+                        "x": 268.44625,
+                        "y": 64.77
+                    },
+                    "uuid": "0b43a8fb-b3d3-4444-a4b0-cf952c07dcfe"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX12",
+                    "pos": {
+                        "x": 39.80625,
+                        "y": 84.4
+                    },
+                    "uuid": "a25ec672-f935-4d0c-ae67-7c3ebe078d85"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX12",
+                    "pos": {
+                        "x": 39.84625,
+                        "y": 83.82
+                    },
+                    "uuid": "19a5aacd-255a-4bf3-89c1-efd2ab61016c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX13",
+                    "pos": {
+                        "x": 58.85625,
+                        "y": 84.4
+                    },
+                    "uuid": "f931f973-5615-451c-bb04-9a02aede6e6f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX13",
+                    "pos": {
+                        "x": 58.89625,
+                        "y": 83.82
+                    },
+                    "uuid": "25625d99-d45f-4b2f-9e62-009a122611f4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX14",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 84.4
+                    },
+                    "uuid": "583b0bf3-0699-44db-b975-a241ad040fa4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX14",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 83.82
+                    },
+                    "uuid": "28d267fd-6d61-43bb-9705-8d59d7a44e81"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX15",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 84.4
+                    },
+                    "uuid": "a04f8542-6c38-4d5c-bdbb-c8e0311a0936"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX15",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 83.82
+                    },
+                    "uuid": "784e3230-2053-4bc9-a786-5ac2bd0df0f5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX16",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 84.4
+                    },
+                    "uuid": "71a9f036-1f13-462e-ac9e-81caaaa7f807"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX16",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 83.82
+                    },
+                    "uuid": "50a799a7-f8f3-4f13-9288-b10696e9a7da"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX17",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 84.4
+                    },
+                    "uuid": "90d503cf-92b2-4120-a4b0-03a2eddde893"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX17",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 83.82
+                    },
+                    "uuid": "86143bb0-7899-4df8-b1df-baa3c0ac7889"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX18",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 84.4
+                    },
+                    "uuid": "f48f1d12-9008-4743-81e2-bdec45db64a1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX18",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 83.82
+                    },
+                    "uuid": "19515fa4-c166-4b6e-837d-c01a89e98000"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX19",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 84.4
+                    },
+                    "uuid": "b9c0c276-e6f1-47dd-b072-0f92904248ca"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX19",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 83.82
+                    },
+                    "uuid": "87a0ffb1-5477-4b20-a3ac-fef5af129a33"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX20",
+                    "pos": {
+                        "x": 230.30625,
+                        "y": 84.4
+                    },
+                    "uuid": "bc1d5740-b0c7-4566-95b0-470ac47a1fb3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX20",
+                    "pos": {
+                        "x": 230.34625,
+                        "y": 83.82
+                    },
+                    "uuid": "a67dbe3b-ec7d-4ea5-b0e5-715c5263d8da"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX21",
+                    "pos": {
+                        "x": 249.35625,
+                        "y": 84.4
+                    },
+                    "uuid": "a6891c49-3648-41ce-811e-fccb4c4653af"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX21",
+                    "pos": {
+                        "x": 249.39625,
+                        "y": 83.82
+                    },
+                    "uuid": "2d4d8c24-5b38-445b-8733-2a81ba21d33e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX22",
+                    "pos": {
+                        "x": 268.40625,
+                        "y": 84.4
+                    },
+                    "uuid": "444b2eaf-241d-42e5-8717-27a83d099c5b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX22",
+                    "pos": {
+                        "x": 268.44625,
+                        "y": 83.82
+                    },
+                    "uuid": "469f89fd-f629-46b7-b106-a0088168c9ec"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX23",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 122.5
+                    },
+                    "uuid": "b55dabdc-b790-4740-9349-75159cff975a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX23",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 121.92
+                    },
+                    "uuid": "004b7456-c25a-480f-88f6-723c1bcd9939"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX24",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 122.5
+                    },
+                    "uuid": "e80b0e91-f15f-4e36-9a9c-b2cfd5a01d2a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX24",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 121.92
+                    },
+                    "uuid": "2295a793-dfca-4b86-a3e5-abf1834e2790"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX26",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 122.5
+                    },
+                    "uuid": "7eb32ed1-4320-49ba-8487-1c88e4824fe3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX26",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 121.92
+                    },
+                    "uuid": "3d416885-b8b5-4f5c-bc29-39c6376095e8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX27",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 122.5
+                    },
+                    "uuid": "18d3014d-7089-41b5-ab03-53cc0a265580"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX27",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 121.92
+                    },
+                    "uuid": "662bafcb-dcfb-4471-a8a9-f5c777fdf249"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX25",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 122.5
+                    },
+                    "uuid": "42ecdba3-f348-4384-8d4b-cd21e56f3613"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX25",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 121.92
+                    },
+                    "uuid": "a22bec73-a69c-4ab7-8d8d-f6a6b09f925f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX28",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 122.5
+                    },
+                    "uuid": "e0d7c1d9-102e-4758-a8b7-ff248f1ce315"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX28",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 121.92
+                    },
+                    "uuid": "2028d85e-9e27-4758-8c0b-559fad072813"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1731 mm)",
+            "items": [
+                {
+                    "description": "Track (arc) [col6] on B.Cu, length 1.5708 mm",
+                    "pos": {
+                        "x": 189.5138,
+                        "y": 83.675
+                    },
+                    "uuid": "4de6429c-0ae7-4134-b668-a132ce785977"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D18-A)] of MX18",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 83.0
+                    },
+                    "uuid": "750e60a2-e808-4253-8275-b79930fb2714"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1731 mm)",
+            "items": [
+                {
+                    "description": "Track (arc) [col5] on B.Cu, length 1.5708 mm",
+                    "pos": {
+                        "x": 170.4638,
+                        "y": 83.675
+                    },
+                    "uuid": "12feb16c-ed0d-4416-95bb-7ebec69bfb2c"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D17-A)] of MX17",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 83.0
+                    },
+                    "uuid": "8313e187-c805-4927-8002-313a51839243"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX1",
+                    "pos": {
+                        "x": 31.80625,
+                        "y": 69.85
+                    },
+                    "uuid": "dd01ca49-c8a2-4580-af9a-2e9bce9769bc"
+                },
+                {
+                    "description": "NPTH pad of MX1",
+                    "pos": {
+                        "x": 32.22625,
+                        "y": 69.85
+                    },
+                    "uuid": "f8e927af-4836-4b0f-8a57-dbca5a18a442"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX1",
+                    "pos": {
+                        "x": 42.80625,
+                        "y": 69.85
+                    },
+                    "uuid": "1d801ac4-6429-45d9-ad70-9dd82bd9c030"
+                },
+                {
+                    "description": "NPTH pad of MX1",
+                    "pos": {
+                        "x": 42.38625,
+                        "y": 69.85
+                    },
+                    "uuid": "72733f59-fc61-4ff2-8fe5-0440be71758a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX1",
+                    "pos": {
+                        "x": 39.80625,
+                        "y": 65.35
+                    },
+                    "uuid": "1d6c2d6c-bee0-401d-9749-98f17833afdd"
+                },
+                {
+                    "description": "PTH pad 1 [col0] of MX1",
+                    "pos": {
+                        "x": 39.84625,
+                        "y": 64.77
+                    },
+                    "uuid": "e6235600-87cc-4c82-b15f-34fb66b9bf0e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX2",
+                    "pos": {
+                        "x": 51.27625,
+                        "y": 69.85
+                    },
+                    "uuid": "914ccec4-572a-4ec0-b281-596368eea274"
+                },
+                {
+                    "description": "NPTH pad of MX2",
+                    "pos": {
+                        "x": 50.85625,
+                        "y": 69.85
+                    },
+                    "uuid": "c94b6f38-b2c7-494d-9fba-9edbdd8e122a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX2",
+                    "pos": {
+                        "x": 61.85625,
+                        "y": 69.85
+                    },
+                    "uuid": "7e509ce7-bdc7-45fb-b2d0-c14a958a5480"
+                },
+                {
+                    "description": "NPTH pad of MX2",
+                    "pos": {
+                        "x": 61.43625,
+                        "y": 69.85
+                    },
+                    "uuid": "8ecc0874-e7f5-4102-a6b7-0222cf1fccc2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX2",
+                    "pos": {
+                        "x": 58.85625,
+                        "y": 65.35
+                    },
+                    "uuid": "7c1dbd41-291a-4aad-bf3b-16497f84df7b"
+                },
+                {
+                    "description": "PTH pad 1 [col1] of MX2",
+                    "pos": {
+                        "x": 58.89625,
+                        "y": 64.77
+                    },
+                    "uuid": "d799aac7-79c2-4447-bfa3-8eb302b60af7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX3",
+                    "pos": {
+                        "x": 69.90625,
+                        "y": 69.85
+                    },
+                    "uuid": "3d8571f7-688f-49ac-8d91-22508c277f45"
+                },
+                {
+                    "description": "NPTH pad of MX3",
+                    "pos": {
+                        "x": 70.32625,
+                        "y": 69.85
+                    },
+                    "uuid": "a57e46ab-4127-4b88-afea-d94b5d7bc928"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX3",
+                    "pos": {
+                        "x": 80.90625,
+                        "y": 69.85
+                    },
+                    "uuid": "45899113-d22e-4a5b-822e-9aca23b124ee"
+                },
+                {
+                    "description": "NPTH pad of MX3",
+                    "pos": {
+                        "x": 80.48625,
+                        "y": 69.85
+                    },
+                    "uuid": "5b5611ee-3a4f-4573-978f-2e48db0ecaf5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX3",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 65.35
+                    },
+                    "uuid": "226f524c-89b4-46ed-86fd-c8ea41059fd4"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of MX3",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 64.77
+                    },
+                    "uuid": "57e17378-f1f7-42d0-9ad3-fb44c2d5cdc3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX4",
+                    "pos": {
+                        "x": 88.95625,
+                        "y": 69.85
+                    },
+                    "uuid": "3b909fd4-b382-4019-8708-80d1d9a9fe1c"
+                },
+                {
+                    "description": "NPTH pad of MX4",
+                    "pos": {
+                        "x": 89.37625,
+                        "y": 69.85
+                    },
+                    "uuid": "8ddee80f-a354-4a11-ae03-acb37cf50626"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX4",
+                    "pos": {
+                        "x": 99.53625,
+                        "y": 69.85
+                    },
+                    "uuid": "16aa2316-1a67-45e5-b6c4-e59dd85814f4"
+                },
+                {
+                    "description": "NPTH pad of MX4",
+                    "pos": {
+                        "x": 99.95625,
+                        "y": 69.85
+                    },
+                    "uuid": "b5de2bf0-583c-45d9-bc5e-15007fe3ede8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX4",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 64.77
+                    },
+                    "uuid": "5b867f3d-ce38-4d21-95dd-fe114f76e9dc"
+                },
+                {
+                    "description": "PTH pad 1 [col3] of MX4",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 65.35
+                    },
+                    "uuid": "89be6ff8-dff7-4df0-876d-d5989d658e36"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX5",
+                    "pos": {
+                        "x": 108.00625,
+                        "y": 69.85
+                    },
+                    "uuid": "376a6f44-cf22-4d88-ac13-30f83803795f"
+                },
+                {
+                    "description": "NPTH pad of MX5",
+                    "pos": {
+                        "x": 108.42625,
+                        "y": 69.85
+                    },
+                    "uuid": "c2564ecf-bd43-431d-b9a2-c7be54487485"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX5",
+                    "pos": {
+                        "x": 118.58625,
+                        "y": 69.85
+                    },
+                    "uuid": "33064f56-88c0-44a1-ac52-96957fe5ad49"
+                },
+                {
+                    "description": "NPTH pad of MX5",
+                    "pos": {
+                        "x": 119.00625,
+                        "y": 69.85
+                    },
+                    "uuid": "60d30b2f-02cb-42f2-b2ed-c84cb33e3e36"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX5",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 65.35
+                    },
+                    "uuid": "b20fb198-6b0b-4cab-9ba8-ea9b46e8088f"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of MX5",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 64.77
+                    },
+                    "uuid": "e3903eeb-8b72-4b40-a088-cbbba270c01b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX6",
+                    "pos": {
+                        "x": 165.57625,
+                        "y": 69.85
+                    },
+                    "uuid": "0fe3ebe2-61a9-477a-a657-d783c4c4d70e"
+                },
+                {
+                    "description": "NPTH pad of MX6",
+                    "pos": {
+                        "x": 165.15625,
+                        "y": 69.85
+                    },
+                    "uuid": "b4afdd30-7a78-4cd8-8670-bb6dd787dcdc"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX6",
+                    "pos": {
+                        "x": 175.73625,
+                        "y": 69.85
+                    },
+                    "uuid": "56bbedad-6259-4443-b321-0ffa1f89c336"
+                },
+                {
+                    "description": "NPTH pad of MX6",
+                    "pos": {
+                        "x": 176.15625,
+                        "y": 69.85
+                    },
+                    "uuid": "f46fb303-7470-41c0-b6e8-4553c1d6503f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX6",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 65.35
+                    },
+                    "uuid": "2949af22-2432-469e-9f07-eee60be8acbd"
+                },
+                {
+                    "description": "PTH pad 1 [col5] of MX6",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 64.77
+                    },
+                    "uuid": "3997254a-8057-4464-ba07-e37f0720cbd8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX7",
+                    "pos": {
+                        "x": 184.62625,
+                        "y": 69.85
+                    },
+                    "uuid": "4e66ba18-389e-4ff9-97c1-8bd8fb047a01"
+                },
+                {
+                    "description": "NPTH pad of MX7",
+                    "pos": {
+                        "x": 184.20625,
+                        "y": 69.85
+                    },
+                    "uuid": "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX7",
+                    "pos": {
+                        "x": 195.20625,
+                        "y": 69.85
+                    },
+                    "uuid": "0674c5a1-ca4b-4b6b-aa60-3847e1a37d52"
+                },
+                {
+                    "description": "NPTH pad of MX7",
+                    "pos": {
+                        "x": 194.78625,
+                        "y": 69.85
+                    },
+                    "uuid": "bf26cee8-9c9f-4547-9a40-e7028b986d1e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX7",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 65.35
+                    },
+                    "uuid": "14a3cbec-b1b9-4736-8e00-ba5be98954ab"
+                },
+                {
+                    "description": "PTH pad 1 [col6] of MX7",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 64.77
+                    },
+                    "uuid": "9fa58e42-4d1f-4e7f-a5a2-6fc9857446e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX8",
+                    "pos": {
+                        "x": 203.67625,
+                        "y": 69.85
+                    },
+                    "uuid": "2e0f69a6-955c-44f2-af4d-b4ad566ef54b"
+                },
+                {
+                    "description": "NPTH pad of MX8",
+                    "pos": {
+                        "x": 203.25625,
+                        "y": 69.85
+                    },
+                    "uuid": "927b1eb6-e6f4-412f-9a58-8dc81a4889a0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX8",
+                    "pos": {
+                        "x": 213.83625,
+                        "y": 69.85
+                    },
+                    "uuid": "296ded40-ed53-4798-8db4-dad7b794226b"
+                },
+                {
+                    "description": "NPTH pad of MX8",
+                    "pos": {
+                        "x": 214.25625,
+                        "y": 69.85
+                    },
+                    "uuid": "f364b99f-4502-4cba-a96d-4ed35ad108b5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX8",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 64.77
+                    },
+                    "uuid": "245a6fb4-6361-4438-82ca-8861d43ca7f5"
+                },
+                {
+                    "description": "PTH pad 1 [col7] of MX8",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 65.35
+                    },
+                    "uuid": "f205e125-3760-485b-b76a-dc2502dc5679"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX9",
+                    "pos": {
+                        "x": 222.72625,
+                        "y": 69.85
+                    },
+                    "uuid": "aaf0fd50-bb22-4408-be5a-88f5ba4193be"
+                },
+                {
+                    "description": "NPTH pad of MX9",
+                    "pos": {
+                        "x": 222.30625,
+                        "y": 69.85
+                    },
+                    "uuid": "acfcaba7-a8b8-4c21-a793-d3e0373f34dc"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX9",
+                    "pos": {
+                        "x": 232.88625,
+                        "y": 69.85
+                    },
+                    "uuid": "3b19a97f-624a-48d9-8072-15bdeede0fff"
+                },
+                {
+                    "description": "NPTH pad of MX9",
+                    "pos": {
+                        "x": 233.30625,
+                        "y": 69.85
+                    },
+                    "uuid": "6ae901e7-3f37-4fdc-9fbb-f82666744826"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX9",
+                    "pos": {
+                        "x": 230.30625,
+                        "y": 65.35
+                    },
+                    "uuid": "d9198b20-68ab-4f03-9039-95a74aeba0d6"
+                },
+                {
+                    "description": "PTH pad 1 [col8] of MX9",
+                    "pos": {
+                        "x": 230.34625,
+                        "y": 64.77
+                    },
+                    "uuid": "e6cd2cdd-d49b-4491-8a15-4c46254b5c0a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX10",
+                    "pos": {
+                        "x": 241.77625,
+                        "y": 69.85
+                    },
+                    "uuid": "18208121-3872-4be3-a687-40854be3e1c8"
+                },
+                {
+                    "description": "NPTH pad of MX10",
+                    "pos": {
+                        "x": 241.35625,
+                        "y": 69.85
+                    },
+                    "uuid": "a353a360-a1da-42d3-a5f2-38aafc184a50"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX10",
+                    "pos": {
+                        "x": 251.93625,
+                        "y": 69.85
+                    },
+                    "uuid": "3768cce7-1e64-480e-bb38-0c6794a852ac"
+                },
+                {
+                    "description": "NPTH pad of MX10",
+                    "pos": {
+                        "x": 252.35625,
+                        "y": 69.85
+                    },
+                    "uuid": "3dfbccca-f469-4a6f-a8bd-5f55435b5cfa"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX10",
+                    "pos": {
+                        "x": 249.35625,
+                        "y": 65.35
+                    },
+                    "uuid": "9a458d6a-a84c-4faf-913e-90bab231d3f8"
+                },
+                {
+                    "description": "PTH pad 1 [col9] of MX10",
+                    "pos": {
+                        "x": 249.39625,
+                        "y": 64.77
+                    },
+                    "uuid": "a4a80e68-9a9c-4dac-84a7-a9f3c47a0961"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX11",
+                    "pos": {
+                        "x": 260.82625,
+                        "y": 69.85
+                    },
+                    "uuid": "1020b588-7eb0-4b70-bbff-c77a867c3142"
+                },
+                {
+                    "description": "NPTH pad of MX11",
+                    "pos": {
+                        "x": 260.40625,
+                        "y": 69.85
+                    },
+                    "uuid": "67d6d490-a9a4-4ec7-8744-7c7abc821282"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX11",
+                    "pos": {
+                        "x": 271.40625,
+                        "y": 69.85
+                    },
+                    "uuid": "36210d52-4f9a-42bc-a022-019a63c67fc2"
+                },
+                {
+                    "description": "NPTH pad of MX11",
+                    "pos": {
+                        "x": 270.98625,
+                        "y": 69.85
+                    },
+                    "uuid": "5bb32dcb-8a97-4374-8a16-bc17822d4db3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX11",
+                    "pos": {
+                        "x": 268.44625,
+                        "y": 64.77
+                    },
+                    "uuid": "0b43a8fb-b3d3-4444-a4b0-cf952c07dcfe"
+                },
+                {
+                    "description": "PTH pad 1 [col10] of MX11",
+                    "pos": {
+                        "x": 268.40625,
+                        "y": 65.35
+                    },
+                    "uuid": "aa0e7fe7-e9c2-477f-bcb2-53a1ebd9e3a6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX12",
+                    "pos": {
+                        "x": 32.22625,
+                        "y": 88.9
+                    },
+                    "uuid": "4b534cd1-c414-4029-9164-e46766faf60e"
+                },
+                {
+                    "description": "NPTH pad of MX12",
+                    "pos": {
+                        "x": 31.80625,
+                        "y": 88.9
+                    },
+                    "uuid": "8aa8d47e-f495-4049-8ac9-7f2ac3205412"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX12",
+                    "pos": {
+                        "x": 42.80625,
+                        "y": 88.9
+                    },
+                    "uuid": "47957453-fce7-4d98-833c-e34bb8a852a5"
+                },
+                {
+                    "description": "NPTH pad of MX12",
+                    "pos": {
+                        "x": 42.38625,
+                        "y": 88.9
+                    },
+                    "uuid": "d33c6077-a8ec-48ca-b0e0-97f3539ef54c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col0] of MX12",
+                    "pos": {
+                        "x": 39.84625,
+                        "y": 83.82
+                    },
+                    "uuid": "19a5aacd-255a-4bf3-89c1-efd2ab61016c"
+                },
+                {
+                    "description": "PTH pad 1 [col0] of MX12",
+                    "pos": {
+                        "x": 39.80625,
+                        "y": 84.4
+                    },
+                    "uuid": "a25ec672-f935-4d0c-ae67-7c3ebe078d85"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX13",
+                    "pos": {
+                        "x": 50.85625,
+                        "y": 88.9
+                    },
+                    "uuid": "909d0bdd-8a15-40f2-9dfd-be4a5d2d6b25"
+                },
+                {
+                    "description": "NPTH pad of MX13",
+                    "pos": {
+                        "x": 51.27625,
+                        "y": 88.9
+                    },
+                    "uuid": "a43f2e19-4e11-4e86-a12a-58a691d6df28"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX13",
+                    "pos": {
+                        "x": 61.43625,
+                        "y": 88.9
+                    },
+                    "uuid": "64269ac3-771b-4c0d-91e0-eafc3dc4a07f"
+                },
+                {
+                    "description": "NPTH pad of MX13",
+                    "pos": {
+                        "x": 61.85625,
+                        "y": 88.9
+                    },
+                    "uuid": "a46a2b22-69cf-45fb-b1d2-32ac89bbd3c8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of MX13",
+                    "pos": {
+                        "x": 58.89625,
+                        "y": 83.82
+                    },
+                    "uuid": "25625d99-d45f-4b2f-9e62-009a122611f4"
+                },
+                {
+                    "description": "PTH pad 1 [col1] of MX13",
+                    "pos": {
+                        "x": 58.85625,
+                        "y": 84.4
+                    },
+                    "uuid": "f931f973-5615-451c-bb04-9a02aede6e6f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX14",
+                    "pos": {
+                        "x": 69.90625,
+                        "y": 88.9
+                    },
+                    "uuid": "926b329f-cd0d-410a-bc4a-e36446f8965a"
+                },
+                {
+                    "description": "NPTH pad of MX14",
+                    "pos": {
+                        "x": 70.32625,
+                        "y": 88.9
+                    },
+                    "uuid": "f7758f2a-e5c9-405c-960a-353b36eaf72d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX14",
+                    "pos": {
+                        "x": 80.48625,
+                        "y": 88.9
+                    },
+                    "uuid": "868b5d0d-f911-4724-9580-d9e69eb9f709"
+                },
+                {
+                    "description": "NPTH pad of MX14",
+                    "pos": {
+                        "x": 80.90625,
+                        "y": 88.9
+                    },
+                    "uuid": "f5a3f95b-1a53-41b4-b208-bf168c9d9c6d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX14",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 83.82
+                    },
+                    "uuid": "28d267fd-6d61-43bb-9705-8d59d7a44e81"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of MX14",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 84.4
+                    },
+                    "uuid": "583b0bf3-0699-44db-b975-a241ad040fa4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX15",
+                    "pos": {
+                        "x": 89.37625,
+                        "y": 88.9
+                    },
+                    "uuid": "a7c83b25-afbd-4974-8870-387db8f81a5c"
+                },
+                {
+                    "description": "NPTH pad of MX15",
+                    "pos": {
+                        "x": 88.95625,
+                        "y": 88.9
+                    },
+                    "uuid": "f1c2e9b0-6f9f-485b-b482-d408df476d0f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX15",
+                    "pos": {
+                        "x": 99.53625,
+                        "y": 88.9
+                    },
+                    "uuid": "c7db4903-f95a-49f5-bcce-c52f0ca8defc"
+                },
+                {
+                    "description": "NPTH pad of MX15",
+                    "pos": {
+                        "x": 99.95625,
+                        "y": 88.9
+                    },
+                    "uuid": "e6bf257d-5112-423c-b70a-adf8446f29da"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX15",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 83.82
+                    },
+                    "uuid": "784e3230-2053-4bc9-a786-5ac2bd0df0f5"
+                },
+                {
+                    "description": "PTH pad 1 [col3] of MX15",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 84.4
+                    },
+                    "uuid": "a04f8542-6c38-4d5c-bdbb-c8e0311a0936"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX16",
+                    "pos": {
+                        "x": 108.00625,
+                        "y": 88.9
+                    },
+                    "uuid": "a819bf9a-0c8b-443a-b488-e5f1395d77ad"
+                },
+                {
+                    "description": "NPTH pad of MX16",
+                    "pos": {
+                        "x": 108.42625,
+                        "y": 88.9
+                    },
+                    "uuid": "d70bfdec-de0f-45e5-9452-2cd5d12b83b9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX16",
+                    "pos": {
+                        "x": 118.58625,
+                        "y": 88.9
+                    },
+                    "uuid": "5c1d6842-15a5-4f73-b198-8836681840a1"
+                },
+                {
+                    "description": "NPTH pad of MX16",
+                    "pos": {
+                        "x": 119.00625,
+                        "y": 88.9
+                    },
+                    "uuid": "e29e8d7d-cee8-47d4-8444-1d7032daf03c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX16",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 83.82
+                    },
+                    "uuid": "50a799a7-f8f3-4f13-9288-b10696e9a7da"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of MX16",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 84.4
+                    },
+                    "uuid": "71a9f036-1f13-462e-ac9e-81caaaa7f807"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX17",
+                    "pos": {
+                        "x": 165.15625,
+                        "y": 88.9
+                    },
+                    "uuid": "b5cea0b5-192f-476b-a3c8-0c26e2231699"
+                },
+                {
+                    "description": "NPTH pad of MX17",
+                    "pos": {
+                        "x": 165.57625,
+                        "y": 88.9
+                    },
+                    "uuid": "bc01f3e7-a131-4f66-8abc-cc13e855d5e5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX17",
+                    "pos": {
+                        "x": 176.15625,
+                        "y": 88.9
+                    },
+                    "uuid": "524d7aa8-362f-459a-b2ae-4ca2a0b1612b"
+                },
+                {
+                    "description": "NPTH pad of MX17",
+                    "pos": {
+                        "x": 175.73625,
+                        "y": 88.9
+                    },
+                    "uuid": "fd34aa56-ded2-4e97-965a-a39457716f0c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX17",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 83.82
+                    },
+                    "uuid": "86143bb0-7899-4df8-b1df-baa3c0ac7889"
+                },
+                {
+                    "description": "PTH pad 1 [col5] of MX17",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 84.4
+                    },
+                    "uuid": "90d503cf-92b2-4120-a4b0-03a2eddde893"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX18",
+                    "pos": {
+                        "x": 184.62625,
+                        "y": 88.9
+                    },
+                    "uuid": "9e18f8b3-9e1a-4022-9224-10c12ca8a28d"
+                },
+                {
+                    "description": "NPTH pad of MX18",
+                    "pos": {
+                        "x": 184.20625,
+                        "y": 88.9
+                    },
+                    "uuid": "f879c0e8-5893-4eb4-8e59-2292a632100f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX18",
+                    "pos": {
+                        "x": 194.78625,
+                        "y": 88.9
+                    },
+                    "uuid": "10fa1a8c-62cb-4b8f-b916-b18d737ff71b"
+                },
+                {
+                    "description": "NPTH pad of MX18",
+                    "pos": {
+                        "x": 195.20625,
+                        "y": 88.9
+                    },
+                    "uuid": "7114de55-86d9-46c1-a412-07f5eb895435"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX18",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 83.82
+                    },
+                    "uuid": "19515fa4-c166-4b6e-837d-c01a89e98000"
+                },
+                {
+                    "description": "PTH pad 1 [col6] of MX18",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 84.4
+                    },
+                    "uuid": "f48f1d12-9008-4743-81e2-bdec45db64a1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX19",
+                    "pos": {
+                        "x": 203.67625,
+                        "y": 88.9
+                    },
+                    "uuid": "2938bf2d-2d32-4cb0-9d4d-563ea28ffffa"
+                },
+                {
+                    "description": "NPTH pad of MX19",
+                    "pos": {
+                        "x": 203.25625,
+                        "y": 88.9
+                    },
+                    "uuid": "f030cfe8-f922-4a12-a58d-2ff6e60a9bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX19",
+                    "pos": {
+                        "x": 214.25625,
+                        "y": 88.9
+                    },
+                    "uuid": "6fd21292-6577-40e1-bbda-18906b5e9f6f"
+                },
+                {
+                    "description": "NPTH pad of MX19",
+                    "pos": {
+                        "x": 213.83625,
+                        "y": 88.9
+                    },
+                    "uuid": "929c74c0-78bf-4efe-a778-fa328e951865"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX19",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 83.82
+                    },
+                    "uuid": "87a0ffb1-5477-4b20-a3ac-fef5af129a33"
+                },
+                {
+                    "description": "PTH pad 1 [col7] of MX19",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 84.4
+                    },
+                    "uuid": "b9c0c276-e6f1-47dd-b072-0f92904248ca"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX20",
+                    "pos": {
+                        "x": 222.30625,
+                        "y": 88.9
+                    },
+                    "uuid": "55cff608-ab38-48d9-ac09-2d0a877ceca1"
+                },
+                {
+                    "description": "NPTH pad of MX20",
+                    "pos": {
+                        "x": 222.72625,
+                        "y": 88.9
+                    },
+                    "uuid": "9c8eae28-a7c3-4e6a-bd81-98cf70031070"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX20",
+                    "pos": {
+                        "x": 233.30625,
+                        "y": 88.9
+                    },
+                    "uuid": "0fc912fd-5036-4a55-b598-a9af40810824"
+                },
+                {
+                    "description": "NPTH pad of MX20",
+                    "pos": {
+                        "x": 232.88625,
+                        "y": 88.9
+                    },
+                    "uuid": "6b69fc79-c78f-4df1-9a05-c51d4173705f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col8] of MX20",
+                    "pos": {
+                        "x": 230.34625,
+                        "y": 83.82
+                    },
+                    "uuid": "a67dbe3b-ec7d-4ea5-b0e5-715c5263d8da"
+                },
+                {
+                    "description": "PTH pad 1 [col8] of MX20",
+                    "pos": {
+                        "x": 230.30625,
+                        "y": 84.4
+                    },
+                    "uuid": "bc1d5740-b0c7-4566-95b0-470ac47a1fb3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX21",
+                    "pos": {
+                        "x": 241.35625,
+                        "y": 88.9
+                    },
+                    "uuid": "2151a218-87ec-4d43-b5fa-736242c52602"
+                },
+                {
+                    "description": "NPTH pad of MX21",
+                    "pos": {
+                        "x": 241.77625,
+                        "y": 88.9
+                    },
+                    "uuid": "64256223-cf3b-4a78-97d3-f1dca769968f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX21",
+                    "pos": {
+                        "x": 252.35625,
+                        "y": 88.9
+                    },
+                    "uuid": "a6dc1180-19c4-432b-af49-fc9179bb4519"
+                },
+                {
+                    "description": "NPTH pad of MX21",
+                    "pos": {
+                        "x": 251.93625,
+                        "y": 88.9
+                    },
+                    "uuid": "df93f76b-86da-45ae-87e2-4b691af12b00"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col9] of MX21",
+                    "pos": {
+                        "x": 249.39625,
+                        "y": 83.82
+                    },
+                    "uuid": "2d4d8c24-5b38-445b-8733-2a81ba21d33e"
+                },
+                {
+                    "description": "PTH pad 1 [col9] of MX21",
+                    "pos": {
+                        "x": 249.35625,
+                        "y": 84.4
+                    },
+                    "uuid": "a6891c49-3648-41ce-811e-fccb4c4653af"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX22",
+                    "pos": {
+                        "x": 260.82625,
+                        "y": 88.9
+                    },
+                    "uuid": "37728c8e-efcc-462c-a749-47b6bfcbaf37"
+                },
+                {
+                    "description": "NPTH pad of MX22",
+                    "pos": {
+                        "x": 260.40625,
+                        "y": 88.9
+                    },
+                    "uuid": "5698a460-6e24-4857-84d8-4a43acd2325d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX22",
+                    "pos": {
+                        "x": 271.40625,
+                        "y": 88.9
+                    },
+                    "uuid": "dde4c43d-f33e-48ba-86f3-779fdfce00c2"
+                },
+                {
+                    "description": "NPTH pad of MX22",
+                    "pos": {
+                        "x": 270.98625,
+                        "y": 88.9
+                    },
+                    "uuid": "fbb5e77c-4b41-4796-ad13-1b9e2bbc3c81"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col10] of MX22",
+                    "pos": {
+                        "x": 268.40625,
+                        "y": 84.4
+                    },
+                    "uuid": "444b2eaf-241d-42e5-8717-27a83d099c5b"
+                },
+                {
+                    "description": "PTH pad 1 [col10] of MX22",
+                    "pos": {
+                        "x": 268.44625,
+                        "y": 83.82
+                    },
+                    "uuid": "469f89fd-f629-46b7-b106-a0088168c9ec"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX23",
+                    "pos": {
+                        "x": 69.90625,
+                        "y": 127.0
+                    },
+                    "uuid": "2e36ce87-4661-4b8f-956a-16dc559e1b50"
+                },
+                {
+                    "description": "NPTH pad of MX23",
+                    "pos": {
+                        "x": 70.32625,
+                        "y": 127.0
+                    },
+                    "uuid": "b66731e7-61d5-4447-bf6a-e91a62b82298"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX23",
+                    "pos": {
+                        "x": 80.90625,
+                        "y": 127.0
+                    },
+                    "uuid": "2d617fad-47fe-4db9-836a-4bceb9c31c3b"
+                },
+                {
+                    "description": "NPTH pad of MX23",
+                    "pos": {
+                        "x": 80.48625,
+                        "y": 127.0
+                    },
+                    "uuid": "c56bbebe-0c9a-418d-911e-b8ba7c53125d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of MX23",
+                    "pos": {
+                        "x": 77.94625,
+                        "y": 121.92
+                    },
+                    "uuid": "004b7456-c25a-480f-88f6-723c1bcd9939"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of MX23",
+                    "pos": {
+                        "x": 77.90625,
+                        "y": 122.5
+                    },
+                    "uuid": "b55dabdc-b790-4740-9349-75159cff975a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX24",
+                    "pos": {
+                        "x": 88.95625,
+                        "y": 127.0
+                    },
+                    "uuid": "09c6ca89-863f-42d4-867e-9a769c316610"
+                },
+                {
+                    "description": "NPTH pad of MX24",
+                    "pos": {
+                        "x": 89.37625,
+                        "y": 127.0
+                    },
+                    "uuid": "5bbde4f9-fcdb-4d27-a2d6-3847fcdd87ba"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX24",
+                    "pos": {
+                        "x": 99.95625,
+                        "y": 127.0
+                    },
+                    "uuid": "28b01cd2-da3a-46ec-8825-b0f31a0b8987"
+                },
+                {
+                    "description": "NPTH pad of MX24",
+                    "pos": {
+                        "x": 99.53625,
+                        "y": 127.0
+                    },
+                    "uuid": "300aa512-2f66-4c26-a530-50c091b3a099"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of MX24",
+                    "pos": {
+                        "x": 96.99625,
+                        "y": 121.92
+                    },
+                    "uuid": "2295a793-dfca-4b86-a3e5-abf1834e2790"
+                },
+                {
+                    "description": "PTH pad 1 [col3] of MX24",
+                    "pos": {
+                        "x": 96.95625,
+                        "y": 122.5
+                    },
+                    "uuid": "e80b0e91-f15f-4e36-9a9c-b2cfd5a01d2a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX26",
+                    "pos": {
+                        "x": 165.57625,
+                        "y": 127.0
+                    },
+                    "uuid": "9b07d532-5f76-4469-8dbf-25ac27eef589"
+                },
+                {
+                    "description": "NPTH pad of MX26",
+                    "pos": {
+                        "x": 165.15625,
+                        "y": 127.0
+                    },
+                    "uuid": "ea28e946-b74f-4ba8-ac7b-b1884c5e7296"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX26",
+                    "pos": {
+                        "x": 175.73625,
+                        "y": 127.0
+                    },
+                    "uuid": "a26bdee6-0e16-4ea6-87f7-fb32c714896e"
+                },
+                {
+                    "description": "NPTH pad of MX26",
+                    "pos": {
+                        "x": 176.15625,
+                        "y": 127.0
+                    },
+                    "uuid": "d6040293-95f0-436a-938c-ad69875a4be8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col5] of MX26",
+                    "pos": {
+                        "x": 173.19625,
+                        "y": 121.92
+                    },
+                    "uuid": "3d416885-b8b5-4f5c-bc29-39c6376095e8"
+                },
+                {
+                    "description": "PTH pad 1 [col5] of MX26",
+                    "pos": {
+                        "x": 173.15625,
+                        "y": 122.5
+                    },
+                    "uuid": "7eb32ed1-4320-49ba-8487-1c88e4824fe3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX27",
+                    "pos": {
+                        "x": 184.62625,
+                        "y": 127.0
+                    },
+                    "uuid": "3934b2e9-06c8-499c-a6df-4d7b35cfb894"
+                },
+                {
+                    "description": "NPTH pad of MX27",
+                    "pos": {
+                        "x": 184.20625,
+                        "y": 127.0
+                    },
+                    "uuid": "41b4f8c6-4973-4fc7-9118-d582bc7f31e7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX27",
+                    "pos": {
+                        "x": 195.20625,
+                        "y": 127.0
+                    },
+                    "uuid": "34a11a07-8b7f-45d2-96e3-89fd43e62756"
+                },
+                {
+                    "description": "NPTH pad of MX27",
+                    "pos": {
+                        "x": 194.78625,
+                        "y": 127.0
+                    },
+                    "uuid": "73f40fda-e6eb-4f93-9482-56cf47d84a87"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col6] of MX27",
+                    "pos": {
+                        "x": 192.20625,
+                        "y": 122.5
+                    },
+                    "uuid": "18d3014d-7089-41b5-ab03-53cc0a265580"
+                },
+                {
+                    "description": "PTH pad 1 [col6] of MX27",
+                    "pos": {
+                        "x": 192.24625,
+                        "y": 121.92
+                    },
+                    "uuid": "662bafcb-dcfb-4471-a8a9-f5c777fdf249"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX25",
+                    "pos": {
+                        "x": 108.00625,
+                        "y": 127.0
+                    },
+                    "uuid": "6b8c153e-62fe-42fb-aa7f-caef740ef6fd"
+                },
+                {
+                    "description": "NPTH pad of MX25",
+                    "pos": {
+                        "x": 108.42625,
+                        "y": 127.0
+                    },
+                    "uuid": "765684c2-53b3-4ef7-bd1b-7a4a73d87b76"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX25",
+                    "pos": {
+                        "x": 118.58625,
+                        "y": 127.0
+                    },
+                    "uuid": "5a390647-51ba-4684-b747-9001f749ff71"
+                },
+                {
+                    "description": "NPTH pad of MX25",
+                    "pos": {
+                        "x": 119.00625,
+                        "y": 127.0
+                    },
+                    "uuid": "6b6d35dc-fa1d-46c5-87c0-b0652011059d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of MX25",
+                    "pos": {
+                        "x": 116.00625,
+                        "y": 122.5
+                    },
+                    "uuid": "42ecdba3-f348-4384-8d4b-cd21e56f3613"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of MX25",
+                    "pos": {
+                        "x": 116.04625,
+                        "y": 121.92
+                    },
+                    "uuid": "a22bec73-a69c-4ab7-8d8d-f6a6b09f925f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX28",
+                    "pos": {
+                        "x": 203.25625,
+                        "y": 127.0
+                    },
+                    "uuid": "6762c669-2824-49a2-8bd4-3f19091dd75a"
+                },
+                {
+                    "description": "NPTH pad of MX28",
+                    "pos": {
+                        "x": 203.67625,
+                        "y": 127.0
+                    },
+                    "uuid": "e04b8c10-725b-4bde-8cbf-66bfea5053e6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of MX28",
+                    "pos": {
+                        "x": 214.25625,
+                        "y": 127.0
+                    },
+                    "uuid": "0b110cbc-e477-4bdc-9c81-26a3d588d354"
+                },
+                {
+                    "description": "NPTH pad of MX28",
+                    "pos": {
+                        "x": 213.83625,
+                        "y": 127.0
+                    },
+                    "uuid": "df5c9f6b-a62e-44ba-997f-b2cf3279c7d4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col7] of MX28",
+                    "pos": {
+                        "x": 211.29625,
+                        "y": 121.92
+                    },
+                    "uuid": "2028d85e-9e27-4758-8c0b-559fad072813"
+                },
+                {
+                    "description": "PTH pad 1 [col7] of MX28",
+                    "pos": {
+                        "x": 211.25625,
+                        "y": 122.5
+                    },
+                    "uuid": "e0d7c1d9-102e-4758-a8b7-ff248f1ce315"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D4 on B.Silkscreen",
+                    "pos": {
+                        "x": 97.65625,
+                        "y": 73.4125
+                    },
+                    "uuid": "000b46d6-b833-4804-8f56-56d539f76d09"
+                },
+                {
+                    "description": "Reference field of MX4",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 73.025
+                    },
+                    "uuid": "df1435bb-8018-455d-9925-63e774164119"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX5",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 73.025
+                    },
+                    "uuid": "401b5a0c-f502-4551-9d61-fa50a303707e"
+                },
+                {
+                    "description": "Segment of D5 on B.Silkscreen",
+                    "pos": {
+                        "x": 116.70625,
+                        "y": 73.4125
+                    },
+                    "uuid": "94d24676-7ae3-483c-8bd6-88d31adf00b4"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D15 on B.Silkscreen",
+                    "pos": {
+                        "x": 97.65625,
+                        "y": 92.4625
+                    },
+                    "uuid": "8aeae536-fd36-430e-be47-1a856eced2fc"
+                },
+                {
+                    "description": "Reference field of MX15",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 92.075
+                    },
+                    "uuid": "905b154b-e92b-469d-b2e2-340d67daddb7"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D16 on B.Silkscreen",
+                    "pos": {
+                        "x": 116.70625,
+                        "y": 92.4625
+                    },
+                    "uuid": "799e761c-1426-40e9-a069-1f4cb353bfaa"
+                },
+                {
+                    "description": "Reference field of MX16",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 92.075
+                    },
+                    "uuid": "8efe6411-1919-4082-b5b8-393585e068c8"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D1 on B.Silkscreen",
+                    "pos": {
+                        "x": 40.50625,
+                        "y": 73.4125
+                    },
+                    "uuid": "a239fd1d-dfbb-49fd-b565-8c3de9dcf42b"
+                },
+                {
+                    "description": "Reference field of MX1",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 73.025
+                    },
+                    "uuid": "e5f06cd2-492e-41b2-8ded-13a3fa1042bb"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D2 on B.Silkscreen",
+                    "pos": {
+                        "x": 59.55625,
+                        "y": 73.4125
+                    },
+                    "uuid": "49fec31e-3712-4229-8142-b191d90a97d0"
+                },
+                {
+                    "description": "Reference field of MX2",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 73.025
+                    },
+                    "uuid": "f8db64f8-1695-46e3-9667-49f16b5c734b"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D13 on B.Silkscreen",
+                    "pos": {
+                        "x": 59.55625,
+                        "y": 92.4625
+                    },
+                    "uuid": "17ff35b3-d658-499b-9a46-ea36063fed4e"
+                },
+                {
+                    "description": "Reference field of MX13",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 92.075
+                    },
+                    "uuid": "9e5fe65d-f158-4eb5-af93-2b5d0b9a0d55"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX12",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 92.075
+                    },
+                    "uuid": "02289c61-13df-495e-a809-03e3a71bb201"
+                },
+                {
+                    "description": "Segment of D12 on B.Silkscreen",
+                    "pos": {
+                        "x": 40.50625,
+                        "y": 92.4625
+                    },
+                    "uuid": "f33ec0db-ef0f-4576-8054-2833161a8f30"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX3",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 73.025
+                    },
+                    "uuid": "3a568413-17bd-4a87-b1ac-928e77fa1b6a"
+                },
+                {
+                    "description": "Segment of D3 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.49375,
+                        "y": 73.4125
+                    },
+                    "uuid": "456c5e47-d71e-4708-b061-1e61634d8648"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX14",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 92.075
+                    },
+                    "uuid": "dbbbcbf5-ed09-4c20-902c-70f108158aba"
+                },
+                {
+                    "description": "Segment of D14 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.60625,
+                        "y": 92.4625
+                    },
+                    "uuid": "dd1edfbb-5fb6-42cd-b740-fd54ab3ef1f1"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX23",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 130.175
+                    },
+                    "uuid": "d1817a81-d444-4cd9-95f6-174ec9e2a60e"
+                },
+                {
+                    "description": "Segment of D23 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.60625,
+                        "y": 130.5625
+                    },
+                    "uuid": "dc1d84c8-33da-4489-be8e-2a1de3001779"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D25 on B.Silkscreen",
+                    "pos": {
+                        "x": 116.70625,
+                        "y": 130.5625
+                    },
+                    "uuid": "7a879184-fad8-4feb-afb5-86fe8d34f1f7"
+                },
+                {
+                    "description": "Reference field of MX25",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 130.175
+                    },
+                    "uuid": "f284b1e2-75a4-4a3f-a5f4-6f05f15fb4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D24 on B.Silkscreen",
+                    "pos": {
+                        "x": 97.65625,
+                        "y": 130.5625
+                    },
+                    "uuid": "6cb535a7-247d-4f99-997d-c21b160eadfa"
+                },
+                {
+                    "description": "Reference field of MX24",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 130.175
+                    },
+                    "uuid": "8615dae0-65cf-4932-8e6f-9a0f32429a5e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX9",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 73.025
+                    },
+                    "uuid": "4aee84d1-0859-48ac-a053-5a981ee1b24a"
+                },
+                {
+                    "description": "Segment of D9 on B.Silkscreen",
+                    "pos": {
+                        "x": 231.00625,
+                        "y": 73.4125
+                    },
+                    "uuid": "c210293b-1d7a-4e96-92e9-058784106727"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 231.00625,
+                        "y": 92.4625
+                    },
+                    "uuid": "4a7e3849-3bc9-4bb3-b16a-fab2f5cee0e5"
+                },
+                {
+                    "description": "Reference field of MX20",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 92.075
+                    },
+                    "uuid": "7b75907b-b2ae-4362-89fa-d520339aaa5c"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D7 on B.Silkscreen",
+                    "pos": {
+                        "x": 192.90625,
+                        "y": 73.4125
+                    },
+                    "uuid": "402c62e6-8d8e-473a-a0cf-2b86e4908cd7"
+                },
+                {
+                    "description": "Reference field of MX7",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 73.025
+                    },
+                    "uuid": "f8e9fc00-8f60-4688-b1c9-6de1e4c0c204"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D8 on B.Silkscreen",
+                    "pos": {
+                        "x": 211.95625,
+                        "y": 73.4125
+                    },
+                    "uuid": "d3dd7cdb-b730-487d-804d-99150ba318ef"
+                },
+                {
+                    "description": "Reference field of MX8",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 73.025
+                    },
+                    "uuid": "ea8efd53-9e19-4e37-86f5-e6c0c681f735"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D18 on B.Silkscreen",
+                    "pos": {
+                        "x": 192.90625,
+                        "y": 92.4625
+                    },
+                    "uuid": "4344bc11-e822-474b-8d61-d12211e719b1"
+                },
+                {
+                    "description": "Reference field of MX18",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 92.075
+                    },
+                    "uuid": "d5c86a84-6c8b-48b5-b583-2fe7052421ab"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D17 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.85625,
+                        "y": 92.4625
+                    },
+                    "uuid": "1c052668-6749-425a-9a77-35f046c8aa39"
+                },
+                {
+                    "description": "Reference field of MX17",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 92.075
+                    },
+                    "uuid": "d7df1f01-3f56-437b-a452-e88ad90a9805"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX19",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 92.075
+                    },
+                    "uuid": "9e427954-2486-4c91-89b5-6af73a073442"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 211.95625,
+                        "y": 92.4625
+                    },
+                    "uuid": "be6b17f9-34f5-44e9-a4c7-725d2e274a9d"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D6 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.85625,
+                        "y": 73.4125
+                    },
+                    "uuid": "4970ec6e-3725-4619-b57d-dc2c2cb86ed0"
+                },
+                {
+                    "description": "Reference field of MX6",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 73.025
+                    },
+                    "uuid": "85ec87eb-bb51-43f3-adf5-d04ca264762d"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX28",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 130.175
+                    },
+                    "uuid": "74012f9c-57f0-452a-9ea1-1e3437e264b8"
+                },
+                {
+                    "description": "Segment of D28 on B.Silkscreen",
+                    "pos": {
+                        "x": 211.95625,
+                        "y": 130.5625
+                    },
+                    "uuid": "8cdc8ef9-532e-4bf5-9998-7213b9e692a2"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D26 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.85625,
+                        "y": 130.5625
+                    },
+                    "uuid": "5e7c3a32-8dda-4e6a-9838-c94d1f165575"
+                },
+                {
+                    "description": "Reference field of MX26",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 130.175
+                    },
+                    "uuid": "b8e1a8b8-63f0-4e53-a6cb-c8edf9a649c4"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D27 on B.Silkscreen",
+                    "pos": {
+                        "x": 192.90625,
+                        "y": 130.5625
+                    },
+                    "uuid": "14094ad2-b562-4efa-8c6f-51d7a3134345"
+                },
+                {
+                    "description": "Reference field of MX27",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 130.175
+                    },
+                    "uuid": "9505be36-b21c-4db8-9484-dd0861395d26"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX10",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 73.025
+                    },
+                    "uuid": "4c717b47-484c-4d70-8fcd-83c406ff2d17"
+                },
+                {
+                    "description": "Segment of D10 on B.Silkscreen",
+                    "pos": {
+                        "x": 250.05625,
+                        "y": 73.4125
+                    },
+                    "uuid": "af186015-d283-4209-aade-a247e5de01df"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D11 on B.Silkscreen",
+                    "pos": {
+                        "x": 269.10625,
+                        "y": 73.4125
+                    },
+                    "uuid": "465137b4-f6f7-4d51-9b40-b161947d5cc1"
+                },
+                {
+                    "description": "Reference field of MX11",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 73.025
+                    },
+                    "uuid": "4c4b4317-29d0-438a-b331-525ede18773a"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MX21",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 92.075
+                    },
+                    "uuid": "b2001159-b6cb-4000-85f5-34f6c410920f"
+                },
+                {
+                    "description": "Segment of D21 on B.Silkscreen",
+                    "pos": {
+                        "x": 250.05625,
+                        "y": 92.4625
+                    },
+                    "uuid": "df2a6036-7274-4398-9365-148b6ddab90d"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D22 on B.Silkscreen",
+                    "pos": {
+                        "x": 269.10625,
+                        "y": 92.4625
+                    },
+                    "uuid": "cbde200f-1075-469a-89f8-abbdcf30e36a"
+                },
+                {
+                    "description": "Reference field of MX22",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 92.075
+                    },
+                    "uuid": "df9a1242-2d73-4343-b170-237bc9a8080f"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [col9] on B.Cu, length 1.5584 mm",
+                    "pos": {
+                        "x": 228.600002,
+                        "y": 76.537519
+                    },
+                    "uuid": "75988eb8-205c-457f-b8aa-66d8521d7685"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track (arc) [col9] on B.Cu, length 0.0000 mm",
+                    "pos": {
+                        "x": 209.804047,
+                        "y": 76.537521
+                    },
+                    "uuid": "3a88d551-875b-45d6-bfaa-c506878160bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [col10] on B.Cu, length 1.414e-06 mm",
+                    "pos": {
+                        "x": 230.981249,
+                        "y": 76.08751
+                    },
+                    "uuid": "6c02707e-3306-4a25-a44e-73213e2c58c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [col10] on B.Cu, length 18.4136 mm",
+                    "pos": {
+                        "x": 230.34485,
+                        "y": 76.08751
+                    },
+                    "uuid": "86cb2c69-141c-4b60-9ddc-a64d5f90bc72"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

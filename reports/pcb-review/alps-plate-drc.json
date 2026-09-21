@@ -1,0 +1,205 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T16:25:39",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "alps-plate.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 132.95
+                    },
+                    "uuid": "955a6b97-a550-4da6-9cf0-6839a307135b"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 180.18125,
+                        "y": 79.375
+                    },
+                    "uuid": "013b98ac-94d1-43e1-9e72-742ff9543239"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 197.35,
+                        "y": 132.95
+                    },
+                    "uuid": "3ed3807e-60dd-4fdb-881c-1a0a69e225ec"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 180.18125,
+                        "y": 79.375
+                    },
+                    "uuid": "013b98ac-94d1-43e1-9e72-742ff9543239"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1392 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 239.5,
+                        "y": 76.3
+                    },
+                    "uuid": "e8205c00-4151-4fa7-8839-4a7a2d9704ab"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 180.18125,
+                        "y": 79.375
+                    },
+                    "uuid": "013b98ac-94d1-43e1-9e72-742ff9543239"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1290 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 177.8,
+                        "y": 83.05
+                    },
+                    "uuid": "a613a85d-2001-4632-b54d-ce850af6fc01"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 180.18125,
+                        "y": 79.375
+                    },
+                    "uuid": "013b98ac-94d1-43e1-9e72-742ff9543239"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1392 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 87.1,
+                        "y": 76.3
+                    },
+                    "uuid": "68c942a3-1c09-4b49-a1e2-2843bb0fbac6"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 103.98125,
+                        "y": 79.375
+                    },
+                    "uuid": "9fa09eaa-5ae0-4487-bd7b-b14db64d6e1d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1392 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 29.95,
+                        "y": 76.3
+                    },
+                    "uuid": "10dcb9d9-7af5-407d-8234-535837a7e758"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 46.83125,
+                        "y": 79.375
+                    },
+                    "uuid": "05c3d596-6fe7-43b6-87df-18fcaf12b4a5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [<no net>] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 275.43125,
+                        "y": 98.425
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006046bd11"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [<no net>] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 275.43125,
+                        "y": 98.425
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006046bd11"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        }
+    ]
+}

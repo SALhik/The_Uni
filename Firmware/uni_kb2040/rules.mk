@@ -1,0 +1,2 @@
+# Native RP2040 pins; KB2040 uses W25Q64 flash.
+BOARD = GENERIC_RP_RP2040

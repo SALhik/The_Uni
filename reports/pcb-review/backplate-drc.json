@@ -1,0 +1,144 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T16:24:19",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "back-plate.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [<no net>] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 27.78125,
+                        "y": 98.425
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006046bd11"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [<no net>] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 27.78125,
+                        "y": 98.425
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006046bd11"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 234.95,
+                        "y": 136.525
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000600bba91"
+                },
+                {
+                    "description": "Polygon of Ref** on F.Silkscreen",
+                    "pos": {
+                        "x": 183.187391,
+                        "y": 132.558628
+                    },
+                    "uuid": "ee8e196c-6ad2-4527-98cf-5843a6e97249"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 234.95,
+                        "y": 136.525
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000600bba91"
+                },
+                {
+                    "description": "Polygon of Ref** on F.Silkscreen",
+                    "pos": {
+                        "x": 181.749228,
+                        "y": 123.566971
+                    },
+                    "uuid": "db8127a6-0e96-4bb9-979e-1eb7b1ba4317"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 30.1625,
+                        "y": 60.325
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000600b669b"
+                },
+                {
+                    "description": "Polygon of Ref** on F.Silkscreen",
+                    "pos": {
+                        "x": 156.603332,
+                        "y": 60.323439
+                    },
+                    "uuid": "cb21d634-b606-4eaf-9003-abfbb4b5501f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

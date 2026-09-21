@@ -1,2 +1,20 @@
+# Local OS/editor state
 .DS_Store
 .history/
+__pycache__/
+
+# KiCad local state, locks and automatic backups
+*.kicad_prl
+fp-info-cache
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.bak
+
+# CAD application recovery copies
+*.blend1
+*.FCStd1
+
+# Reproducible temporary build/check output
+build/

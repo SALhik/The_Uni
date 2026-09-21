@@ -1,0 +1,2117 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T16:25:21",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "mx-choc-plate.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "2150e35f-bddb-46e5-a853-9afc71c0830d"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "ebeeec6e-78d4-4657-a845-c0d00b5092fb"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "90b5f0fb-eb50-4949-93cf-674e0442b296"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "eab317b4-aac9-4a2f-a816-ca73cb6bd2bc"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "eb150cc4-5079-4cc4-9e36-71218f2123dd"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "0e37befa-9212-4f4b-bddd-f8ab4d263749"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "e50f83f3-b364-481b-8758-572a54abc17b"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "db830987-2214-4e36-a213-39ff4cd787cf"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 258.90625,
+                        "y": 62.85
+                    },
+                    "uuid": "db761f18-059a-476e-96bf-77a7d1b0c263"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 69.85
+                    },
+                    "uuid": "9a4f2410-f69c-4a83-ba00-00b0351bca24"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 258.90625,
+                        "y": 62.85
+                    },
+                    "uuid": "db761f18-059a-476e-96bf-77a7d1b0c263"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 69.85
+                    },
+                    "uuid": "aecd8bbb-67a8-4ab6-9059-d21ccf5e4206"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 239.85625,
+                        "y": 62.85
+                    },
+                    "uuid": "9291be3e-f07e-489b-8cee-2fa887e19ffd"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 69.85
+                    },
+                    "uuid": "f7a55392-2387-4bef-b4ec-97b1901e4826"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 239.85625,
+                        "y": 62.85
+                    },
+                    "uuid": "9291be3e-f07e-489b-8cee-2fa887e19ffd"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 69.85
+                    },
+                    "uuid": "0bea6075-0d53-4edf-85e1-a44be8783b42"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 30.30625,
+                        "y": 81.9
+                    },
+                    "uuid": "0b059e08-48b7-4333-b01d-cdf123e12b69"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 88.9
+                    },
+                    "uuid": "95cc270b-7f08-4ea2-9ec5-598d642c2120"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 30.30625,
+                        "y": 81.9
+                    },
+                    "uuid": "0b059e08-48b7-4333-b01d-cdf123e12b69"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 88.9
+                    },
+                    "uuid": "6bc118e0-0ba2-41b5-b194-aa4c301a21fa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 101.45625,
+                        "y": 76.85
+                    },
+                    "uuid": "6ba09acc-98f1-48e4-bbc2-2b3e8d01ace7"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 69.85
+                    },
+                    "uuid": "777373b6-39b2-4574-afde-52150cdad405"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 101.45625,
+                        "y": 76.85
+                    },
+                    "uuid": "6ba09acc-98f1-48e4-bbc2-2b3e8d01ace7"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 69.85
+                    },
+                    "uuid": "acf81f41-e953-4bf3-a109-1c59a82f6fa5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 81.9
+                    },
+                    "uuid": "2e924d2d-94f7-4a0f-8528-9d6e8f6bb0eb"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 88.9
+                    },
+                    "uuid": "94ebab51-a200-451b-80c5-4a6910538d4b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 81.9
+                    },
+                    "uuid": "2e924d2d-94f7-4a0f-8528-9d6e8f6bb0eb"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 88.9
+                    },
+                    "uuid": "60108ae7-ffef-4936-bf39-c8dd84762005"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 81.9
+                    },
+                    "uuid": "48e8d634-1608-4cd1-814c-418fcd84837c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 88.9
+                    },
+                    "uuid": "0e31ffcf-99fb-4275-800d-d27579fe3735"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 81.9
+                    },
+                    "uuid": "48e8d634-1608-4cd1-814c-418fcd84837c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 88.9
+                    },
+                    "uuid": "fe202bbd-94bd-4c8c-9c9b-6c8c8bf4cae1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 95.9
+                    },
+                    "uuid": "4525ae04-c30a-4c84-af19-511fb2ef01b1"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 88.9
+                    },
+                    "uuid": "51b52f9a-eb87-4a9b-a404-e36eea1d2bd5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 95.9
+                    },
+                    "uuid": "4525ae04-c30a-4c84-af19-511fb2ef01b1"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 88.9
+                    },
+                    "uuid": "34be3258-1216-4434-84a1-ac0d1b4e9247"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 81.9
+                    },
+                    "uuid": "ceac91c3-af64-4ba0-b5a6-2d0e1d64c41c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 88.9
+                    },
+                    "uuid": "eed24a92-678d-4b27-83b6-926ed7cb778f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 81.9
+                    },
+                    "uuid": "ceac91c3-af64-4ba0-b5a6-2d0e1d64c41c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 88.9
+                    },
+                    "uuid": "70cc1738-c1dd-42c7-b617-487c943651dc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 220.80625,
+                        "y": 62.85
+                    },
+                    "uuid": "fac4059d-8c6c-49b6-af4c-aa836999c541"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 69.85
+                    },
+                    "uuid": "ce9f22c6-5cf9-49f9-93e7-eee91fc8e787"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 220.80625,
+                        "y": 62.85
+                    },
+                    "uuid": "fac4059d-8c6c-49b6-af4c-aa836999c541"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 69.85
+                    },
+                    "uuid": "7ad6feb3-63ea-46ec-b067-a29f12685067"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 82.40625,
+                        "y": 120.0
+                    },
+                    "uuid": "50f20aa4-bc05-4527-8c1e-fd8ec6fd7785"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "90b5f0fb-eb50-4949-93cf-674e0442b296"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 82.40625,
+                        "y": 120.0
+                    },
+                    "uuid": "50f20aa4-bc05-4527-8c1e-fd8ec6fd7785"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "eab317b4-aac9-4a2f-a816-ca73cb6bd2bc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 68.40625,
+                        "y": 81.9
+                    },
+                    "uuid": "b5da5fea-2f84-4148-9c58-7ebce2a23220"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 88.9
+                    },
+                    "uuid": "703f0412-fd3d-452a-9a1e-d660beacff96"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 68.40625,
+                        "y": 81.9
+                    },
+                    "uuid": "b5da5fea-2f84-4148-9c58-7ebce2a23220"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 88.9
+                    },
+                    "uuid": "d618548f-a200-4619-96bb-6d3c613c7ef6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 49.35625,
+                        "y": 95.9
+                    },
+                    "uuid": "5e4caf29-9a12-4f75-a8fa-7da0ee273177"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 88.9
+                    },
+                    "uuid": "6ab4c4d6-d725-40d0-88ed-760cd2295b33"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 49.35625,
+                        "y": 95.9
+                    },
+                    "uuid": "5e4caf29-9a12-4f75-a8fa-7da0ee273177"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 88.9
+                    },
+                    "uuid": "7971072e-a92c-48d5-b888-05b4188e9d14"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 120.0
+                    },
+                    "uuid": "0f0206cf-2d8e-4577-887b-0cfe0e613291"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "2150e35f-bddb-46e5-a853-9afc71c0830d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 120.0
+                    },
+                    "uuid": "0f0206cf-2d8e-4577-887b-0cfe0e613291"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "ebeeec6e-78d4-4657-a845-c0d00b5092fb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 120.0
+                    },
+                    "uuid": "fb029c22-7d39-4981-a13e-e10ef0fdc1f4"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 127.0
+                    },
+                    "uuid": "8ed86da9-91c5-4159-bec7-07dc491fa279"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 120.0
+                    },
+                    "uuid": "fb029c22-7d39-4981-a13e-e10ef0fdc1f4"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 127.0
+                    },
+                    "uuid": "d71c39ef-e72b-4588-87df-46785802e4ef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 49.35625,
+                        "y": 76.85
+                    },
+                    "uuid": "abfff7e4-4e89-4e2d-816e-624233b98cb4"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 69.85
+                    },
+                    "uuid": "d771e94e-0f74-4731-86f5-86187afaa8f6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 49.35625,
+                        "y": 76.85
+                    },
+                    "uuid": "abfff7e4-4e89-4e2d-816e-624233b98cb4"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 69.85
+                    },
+                    "uuid": "5f0f4914-432d-4e36-8115-2a8f3e154413"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 258.90625,
+                        "y": 81.9
+                    },
+                    "uuid": "c19d2924-d975-404d-a72e-317851bf72a8"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 88.9
+                    },
+                    "uuid": "8b9aa3b3-4c13-491e-80b6-635cc48493af"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 258.90625,
+                        "y": 81.9
+                    },
+                    "uuid": "c19d2924-d975-404d-a72e-317851bf72a8"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 88.9
+                    },
+                    "uuid": "8ce951c3-2931-4a58-9fb8-f5b5f2a53e54"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 68.40625,
+                        "y": 62.85
+                    },
+                    "uuid": "9f6e2397-6fb1-48d7-b3be-a371c7937a78"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 69.85
+                    },
+                    "uuid": "4944e3b2-9e46-4c16-825a-60bb3167f857"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 68.40625,
+                        "y": 62.85
+                    },
+                    "uuid": "9f6e2397-6fb1-48d7-b3be-a371c7937a78"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 69.85
+                    },
+                    "uuid": "5e469914-4ac0-4213-b750-176640cfc2ad"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 239.85625,
+                        "y": 81.9
+                    },
+                    "uuid": "5a00e098-5192-4540-9073-e27d5447e879"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 88.9
+                    },
+                    "uuid": "51922447-0f45-435c-b8a0-d8ab8fabb438"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 239.85625,
+                        "y": 81.9
+                    },
+                    "uuid": "5a00e098-5192-4540-9073-e27d5447e879"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 88.9
+                    },
+                    "uuid": "c4e5571b-e0e7-44dc-941b-697e7ab08cff"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 62.85
+                    },
+                    "uuid": "0702dee1-f861-4e50-8252-7cb53e6d3259"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 69.85
+                    },
+                    "uuid": "38a93a09-6a8b-4819-ac8e-9c6f13062e58"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 182.70625,
+                        "y": 62.85
+                    },
+                    "uuid": "0702dee1-f861-4e50-8252-7cb53e6d3259"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 69.85
+                    },
+                    "uuid": "2dc8a6e4-736f-4427-8361-884de6f5a80b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 120.0
+                    },
+                    "uuid": "23ccef44-4fac-4320-80b8-733634334a7a"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "eb150cc4-5079-4cc4-9e36-71218f2123dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 120.0
+                    },
+                    "uuid": "23ccef44-4fac-4320-80b8-733634334a7a"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "0e37befa-9212-4f4b-bddd-f8ab4d263749"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 220.80625,
+                        "y": 81.9
+                    },
+                    "uuid": "0fc94264-4f85-4bd0-bf70-5fc86541c23b"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 88.9
+                    },
+                    "uuid": "8e2a452e-44d4-4748-a255-ed61b35a9a2c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 220.80625,
+                        "y": 81.9
+                    },
+                    "uuid": "0fc94264-4f85-4bd0-bf70-5fc86541c23b"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 88.9
+                    },
+                    "uuid": "12728481-4f6b-4b9f-a3cf-5fe5a4933fca"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 62.85
+                    },
+                    "uuid": "959a520e-05e4-488b-a17d-dfb714eea3cc"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 69.85
+                    },
+                    "uuid": "aef028c9-bd4b-4984-aea9-019dcc39d7ec"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 201.75625,
+                        "y": 62.85
+                    },
+                    "uuid": "959a520e-05e4-488b-a17d-dfb714eea3cc"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 69.85
+                    },
+                    "uuid": "54c8435a-0b4b-47ec-b2ba-919fa8bf92bd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 120.0
+                    },
+                    "uuid": "b979a594-ac0c-4624-9034-5d9b823c7234"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 127.0
+                    },
+                    "uuid": "6ba81f5c-b31b-47f8-a9a3-5f6079f5e5ce"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 120.0
+                    },
+                    "uuid": "b979a594-ac0c-4624-9034-5d9b823c7234"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 127.0
+                    },
+                    "uuid": "fbcf4427-f530-4045-84ee-05aa657351f4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 87.45625,
+                        "y": 120.0
+                    },
+                    "uuid": "5f8faae4-ef37-4fd2-bda1-cf2eb8cb91b1"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "e50f83f3-b364-481b-8758-572a54abc17b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 87.45625,
+                        "y": 120.0
+                    },
+                    "uuid": "5f8faae4-ef37-4fd2-bda1-cf2eb8cb91b1"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "db830987-2214-4e36-a213-39ff4cd787cf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 62.85
+                    },
+                    "uuid": "ec757e41-9112-4773-80bb-3ad613ac7c07"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 69.85
+                    },
+                    "uuid": "2bcbcaea-3caf-4690-a136-2989fa8ddd84"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 106.50625,
+                        "y": 62.85
+                    },
+                    "uuid": "ec757e41-9112-4773-80bb-3ad613ac7c07"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 69.85
+                    },
+                    "uuid": "4400a03f-43f5-4fdb-be50-2ac899677f37"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 30.30625,
+                        "y": 62.85
+                    },
+                    "uuid": "7a0dea2f-98b5-4afe-8d5d-f39ea5db6892"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 69.85
+                    },
+                    "uuid": "3397e828-549f-4d19-910c-989534dfee84"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 30.30625,
+                        "y": 62.85
+                    },
+                    "uuid": "7a0dea2f-98b5-4afe-8d5d-f39ea5db6892"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 69.85
+                    },
+                    "uuid": "55d86872-e23e-4870-a2e5-31f924442b2e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 87.45625,
+                        "y": 81.9
+                    },
+                    "uuid": "fa52629e-3ea5-4a5e-a7dc-9119b807e272"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 88.9
+                    },
+                    "uuid": "25022057-82b0-4c49-907e-d0a6b68009ef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 87.45625,
+                        "y": 81.9
+                    },
+                    "uuid": "fa52629e-3ea5-4a5e-a7dc-9119b807e272"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 88.9
+                    },
+                    "uuid": "de780387-a4c5-4304-93a8-4511117cdb7f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 62.85
+                    },
+                    "uuid": "824b4b92-8ae6-4ac2-b730-a8f5fa54180c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 69.85
+                    },
+                    "uuid": "bd7aa977-0679-474b-8d61-d81fd6aed2f9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.0100 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of REF** on Edge.Cuts",
+                    "pos": {
+                        "x": 163.65625,
+                        "y": 62.85
+                    },
+                    "uuid": "824b4b92-8ae6-4ac2-b730-a8f5fa54180c"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 69.85
+                    },
+                    "uuid": "71c40540-5eb3-4635-a2af-1b72a7c74567"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 69.85
+                    },
+                    "uuid": "00e4ff99-836d-45e1-bf44-9ede0f47c204"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 69.85
+                    },
+                    "uuid": "086ca953-977d-4699-95a4-445af35df2d6"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 88.9
+                    },
+                    "uuid": "18fb3775-02d7-4bbd-8b21-eff9f0c6fdef"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 69.85
+                    },
+                    "uuid": "203f4ce3-c884-42de-9cdb-aced29342910"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 88.9
+                    },
+                    "uuid": "39145082-825f-48b4-964e-958e59a83d09"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 88.9
+                    },
+                    "uuid": "4a1889be-7ec6-405b-ae5a-773fc21e97e9"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 88.9
+                    },
+                    "uuid": "53907a33-96d9-4658-bd39-fbdd6cafef4e"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 88.9
+                    },
+                    "uuid": "5d8fd938-9cc8-4d40-b06b-fb3604b9bd2d"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 69.85
+                    },
+                    "uuid": "63775781-01d0-47bd-b139-79a50fca0217"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "7f0fc557-811b-4813-b8b3-d23614e43c26"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 88.9
+                    },
+                    "uuid": "8b624943-8a07-4643-8235-6403850bf4e3"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 88.9
+                    },
+                    "uuid": "8bb352fe-5b3d-4124-a7b4-72612a8bc725"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "8d27b85f-540e-422a-aa65-a64a058f30d4"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 127.0
+                    },
+                    "uuid": "9040301e-2db7-4539-a395-c3c3a6578f1c"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 56.35625,
+                        "y": 69.85
+                    },
+                    "uuid": "9e885b90-070c-44ee-a862-66cb7a82bcb6"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 265.90625,
+                        "y": 88.9
+                    },
+                    "uuid": "a9ad3f18-a86d-46e7-a8a3-03be4beada9a"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 69.85
+                    },
+                    "uuid": "b68fda76-0f5e-4a36-bcab-5b3584fae8f4"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 246.85625,
+                        "y": 88.9
+                    },
+                    "uuid": "bff71930-d437-4ec7-9c82-2227cb83239a"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 69.85
+                    },
+                    "uuid": "c3c7db9b-65b6-4cc9-8b22-92d84a96181d"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "d481e0bc-bdea-4b8c-be39-6da97fcff11b"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 227.80625,
+                        "y": 88.9
+                    },
+                    "uuid": "dea83fa6-d8fd-4b2d-92ed-580f5767e39d"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 69.85
+                    },
+                    "uuid": "e10a8197-feb1-49a8-8ce1-531c3527f182"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 127.0
+                    },
+                    "uuid": "e773a4ed-f610-4998-8401-17bf0c0be47c"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "e7929458-8a46-427f-993b-013f276b81fb"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 113.50625,
+                        "y": 69.85
+                    },
+                    "uuid": "f09990f5-d050-407b-a16e-286afcf6ec3b"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 37.30625,
+                        "y": 69.85
+                    },
+                    "uuid": "f3fc3ce5-4efa-4006-8983-46e918c0de75"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 88.9
+                    },
+                    "uuid": "fca4ec6e-796a-45e7-89d9-55d88a463990"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 170.65625,
+                        "y": 69.85
+                    },
+                    "uuid": "ff29d671-98a4-4862-895e-468b5261580f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "2150e35f-bddb-46e5-a853-9afc71c0830d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "eab317b4-aac9-4a2f-a816-ca73cb6bd2bc"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "eb150cc4-5079-4cc4-9e36-71218f2123dd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 208.75625,
+                        "y": 127.0
+                    },
+                    "uuid": "0e37befa-9212-4f4b-bddd-f8ab4d263749"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 189.70625,
+                        "y": 127.0
+                    },
+                    "uuid": "ebeeec6e-78d4-4657-a845-c0d00b5092fb"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 199.23125,
+                        "y": 127.0
+                    },
+                    "uuid": "2c10cbb6-bb66-42f5-8d9b-60929154543b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 75.40625,
+                        "y": 127.0
+                    },
+                    "uuid": "90b5f0fb-eb50-4949-93cf-674e0442b296"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "e50f83f3-b364-481b-8758-572a54abc17b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 94.45625,
+                        "y": 127.0
+                    },
+                    "uuid": "db830987-2214-4e36-a213-39ff4cd787cf"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 84.93125,
+                        "y": 127.0
+                    },
+                    "uuid": "a0e869d7-248c-47f1-9ad2-ae615ac9e86e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-09-10",
+  "kicad_version": "10.0.5",
+  "source_sha256": {
+    "unisplit_orthosteno.kicad_pcb": "5559c0943bdd8776c3b2418c612690dc7b51ca70353b6610517a830c58281df2",
+    "unisplit_orthosteno.kicad_sch": "d67bb399b86f063bfe6a54bd8f49cf7d5058cf7643f9f4a58f62c01a1a69eeeb",
+    "unisplit_orthosteno.kicad_pro": "8486355f96cf15a4ae68d6f3b10fc0ba89358801885d4793d87c48afdba2ec12",
+    "uni-symbols.kicad_sym": "f2ed1509167da2574e3612b89a6205d5d51c8988a5cd5ca9a9b97b2d0a6a1928"
+  }
+}

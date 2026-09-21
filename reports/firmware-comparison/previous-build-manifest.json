@@ -1,0 +1,28 @@
+{
+  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
+  "hardware_tested": false,
+  "files": {
+    "uni_kb2040_default.uf2": {
+      "sha256": "dc0e631ecf940d6cb7b1052cb666542014cd7af68177940cdb4a3da1536a9730",
+      "bytes": 57856,
+      "uf2_family": "RP2040",
+      "blocks": 113
+    },
+    "uni_kb2040_qwerty.uf2": {
+      "sha256": "3f491d6b9a583fd15e0f36ad1473d12f6a62e46f195123c95837c897b7365584",
+      "bytes": 53760,
+      "uf2_family": "RP2040",
+      "blocks": 105
+    }
+  },
+  "source_sha256": {
+    "uni_kb2040/config.h": "89571a0a6af89831bc5d4558c8a0148271f12283d4bb9ebd63a813671a6627b4",
+    "uni_kb2040/keyboard.json": "baa71057fbe78c3e1517a4c1e7370fb4a4aa02c962e14b297fbea07cc9d647d0",
+    "uni_kb2040/rules.mk": "ea7a20d01ed4cd52449e989a84872866c11a34d5ccb050e349a69a4953b352bc",
+    "uni_kb2040/keymaps/qwerty/keymap.c": "7f729998144dce1b57a3bdc162aa54b388af8dec4809b884e15d3c5a077945ed",
+    "uni_kb2040/keymaps/qwerty/rules.mk": "75abcd53c8c1bcced4839ca538de5f2bd366a742d6967ada414e21736772123a",
+    "uni_kb2040/keymaps/default/keymap.c": "35c42e1c74bf3c48b81e867a5ad8192669d4e4a9cb232c93509bcae11f9d85a6",
+    "uni_kb2040/keymaps/default/rules.mk": "2e10643f2a9407861e1983cc0d8503a1f4b89d3834f5e7f40821527801ca2102"
+  }
+}

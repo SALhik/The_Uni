@@ -1,0 +1,46 @@
+{
+  "source": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/5302%20KB2040",
+  "model_sha256": "c4266eb3952900621f0f7c5b34fffe8f0deefa834c4d6e2cc7b36704160af6d8",
+  "units": "mm",
+  "board": {
+    "object_id": "1",
+    "name": "Board",
+    "bounds": {
+      "x": [
+        0.0,
+        33.02
+      ],
+      "y": [
+        0.0,
+        17.78
+      ],
+      "z": [
+        0.0,
+        1.57
+      ]
+    }
+  },
+  "usb_receptacle": {
+    "object_id": "3",
+    "name": "Body2",
+    "bounds": {
+      "x": [
+        -1.152901,
+        6.747098
+      ],
+      "y": [
+        4.405522,
+        13.345522
+      ],
+      "z": [
+        0.57,
+        4.77
+      ]
+    }
+  },
+  "assumed_module_spacing": 2.54,
+  "assumed_backplate_spacing": 12,
+  "nominal_component_clearance": 4.69,
+  "maximum_assumed_plug_overmold_height": 8,
+  "scope": "Dimensional allowance for an open-sided sandwich; not a collision test, chosen-parts fit test or qualification of existing enclosure STL files."
+}
