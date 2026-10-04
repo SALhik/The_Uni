@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.6"
     },
-    "CreationDate": "2026-09-21T08:55:03+08:00"
+    "CreationDate": "2026-09-23T09:10:00+08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "alps-plate",
       "GUID": "616c7073-2d70-46c6-9174-652e6b696361",
-      "Revision": "rev?"
+      "Revision": "A"
     },
     "Size": {
       "X": 247.7,

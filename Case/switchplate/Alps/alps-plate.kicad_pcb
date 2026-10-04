@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "UNI2-PLATE-ALPS - The Uni v2 Alps switch plate")
+		(date "2026-09-22")
+		(rev "A")
+		(company "The Uni community")
+		(comment 1 "Mounts to UNI2-CARRIER rev A")
+		(comment 2 "Copper-free mechanical plate; thickness per approved AVL entry")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -83,12 +91,12 @@
 			(outputdirectory "Gerbers/")
 		)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "1b898ff0-b8cb-46e4-9354-b39f6486b290")
-		(at 84.93125 127)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(at 84.93125 116)
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M1"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -101,7 +109,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "7bb4aebf-ec8f-4ccb-bc54-2d3bc408fc2d")
@@ -171,19 +179,19 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "013b98ac-94d1-43e1-9e72-742ff9543239")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "37cef0dd-73ee-4ebe-a843-35c5cf3e1024")
-		(at 199.23125 127)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(at 199.23125 116)
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M2"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -196,7 +204,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "7bb4aebf-ec8f-4ccb-bc54-2d3bc408fc2d")
@@ -266,19 +274,19 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "013b98ac-94d1-43e1-9e72-742ff9543239")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "50e357d8-ac44-44b2-8c14-a6ccd73bb5a8")
 		(at 256.38125 79.375)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M3"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -291,7 +299,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "7bb4aebf-ec8f-4ccb-bc54-2d3bc408fc2d")
@@ -361,19 +369,19 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "013b98ac-94d1-43e1-9e72-742ff9543239")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "8d3f3d3b-6353-478e-a01b-4241ae23f5cf")
 		(at 180.18125 79.375)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M4"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -386,7 +394,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "7bb4aebf-ec8f-4ccb-bc54-2d3bc408fc2d")
@@ -456,19 +464,19 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "013b98ac-94d1-43e1-9e72-742ff9543239")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "ccd63d4c-0ab4-45ca-a651-2c11967f785f")
 		(at 103.98125 79.375)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M5"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -481,7 +489,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "bf900112-5806-4a6e-a6f4-cfa4e6374d66")
@@ -551,19 +559,19 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "9fa09eaa-5ae0-4487-bd7b-b14db64d6e1d")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mechanical_MountingHole_4.3mm_M4_DIN965_Pad"
+	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "ef6f3cca-23b4-4946-8795-e1c22b2c4a82")
 		(at 46.83125 79.375)
-		(descr "Mounting Hole 4.3mm, M4, DIN965")
-		(tags "mounting hole 4.3mm m4 din965")
+		(descr "Mounting Hole 2.2mm, M2, DIN965")
+		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M6"
 			(at 0 -4.750003 0)
 			(layer "F.SilkS")
@@ -576,7 +584,7 @@
 				)
 			)
 		)
-		(property "Value" "m4"
+		(property "Value" "m2"
 			(at 0 4.750003 0)
 			(layer "F.Fab")
 			(uuid "39d1770d-bc09-4a31-8003-2f4a00a609a5")
@@ -646,8 +654,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
-			(size 4.3 4.3)
-			(drill 4.3)
+			(size 2.2 2.2)
+			(drill 2.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "05c3d596-6fe7-43b6-87df-18fcaf12b4a5")
 		)

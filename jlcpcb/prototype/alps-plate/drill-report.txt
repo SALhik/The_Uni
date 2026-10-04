@@ -1,5 +1,5 @@
 Drill report for alps-plate.kicad_pcb
-Created on 2026-09-21T08:55:04
+Created on 2026-09-23T09:10:00
 
 Copper Layer Stackup:
     =============================================================
@@ -17,6 +17,6 @@ Drill file 'alps-plate-PTH.drl' contains
 Drill file 'alps-plate-NPTH.drl' contains
     unplated through holes:
     =============================================================
-    T1  4.300mm  0.1693"  (6 holes))
+    T1  2.200mm  0.0866"  (6 holes))
 
     Total unplated holes count 6

@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "UNI2-BACKPLATE - The Uni v2 back plate")
+		(date "2026-09-22")
+		(rev "A")
+		(company "The Uni community")
+		(comment 1 "Mounts to UNI2-CARRIER rev A; assembled flipped")
+		(comment 2 "Copper-free mechanical plate; 12 mm M2 standoffs")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -352,7 +360,7 @@
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-0000603ef262")
-		(at 218.28125 127 180)
+		(at 218.28125 116 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "M4"
@@ -451,7 +459,7 @@
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-0000603ef270")
-		(at 103.98125 127 180)
+		(at 103.98125 116 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "M5"

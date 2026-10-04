@@ -1,5 +1,7 @@
 # Implemented fixes - KB2040 prototype R1
 
+> **Superseded historical record.** Not release authority: its geometry, firmware and package statements predate the [2026-09-22 design review](uni-v2-design-review-2026-09-22.md) fixes. Current state: [resolution record](uni-v2-design-review-2026-09-22-resolution.md), [acceptance guide](uni-v2-kb2040-hardware-test-and-acceptance.md) and `jlcpcb/prototype/manifest.json`.
+
 The main board now passes KiCad **10.0.6** DRC and native schematic parity with **zero errors, warnings or unrouted connections**. Its schematic passes ERC. The KB2040 firmware now adapts the official Uni v4 QMK source, with Gemini PR, Plover HID and QWERTY variants; see the [firmware comparison](firmware-comparison.md) for current build verification. The logical check confirms all 28 keys, 138 electrical pins, 50 nets, firmware GPIO/layout mapping and 29 assembly positions.
 
 The files are suitable for a **small prototype after fabricator CAM review**, not a production-qualified design. No board was powered, no switches were fitted, and no enclosure was physically tested. The earlier findings remain available in [the original review](review-2026-09-10.md); its reports and geometry-preservation claim describe the earlier migration, before these intentional repairs.
@@ -9,7 +11,7 @@ The files are suitable for a **small prototype after fabricator CAM review**, no
 | Finding | Implemented fix |
 | --- | --- |
 | Overlapping switch locator holes | Replaced each pair with one 2.17 x 1.75 mm NPTH slot, preserving coverage of both original hole positions. |
-| Overlapping plated holes and zero annular rings | Replaced the overlapping pad-1 pair with one diagonal 2.051378 x 1.47 mm plated slot; copper land is 2.831378 x 2.25 mm, giving 0.39 mm nominal annular copper. |
+| Overlapping plated holes and zero annular rings | Shared pad 1 now uses a 2.06 mm round plated hole and 2.84 mm copper land (0.39 mm annulus); the prior short-slot revision is superseded. See the September 21 remediation notes. |
 | Embedded switch differed from library | Saved the repaired geometry in the project footprint library and pointed all 28 board/schematic switches to it. MX/Alps/Choc support is retained by geometry; physical switch fit still requires a prototype. |
 | Two arc clearance failures | Adjusted their curvature and width to 0.20 mm while retaining connected endpoints. |
 | Permissive manufacturing rules | Set 0.20 mm copper clearance/track width, 0.30 mm edge clearance, 0.25 mm hole clearance, 0.15 mm via annular width and silk clearance. Rerouted nearby copper to clear the new slots under these rules. |

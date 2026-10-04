@@ -5,9 +5,9 @@
 	(uuid "70ebe477-1e0a-4b89-81cc-39182c34e443")
 	(paper "A4")
 	(title_block
-		(title "The Uni v2 - KB2040 modification")
-		(date "2026-09-20")
-		(rev "R1 prototype")
+		(title "UNI2-CARRIER - The Uni v2 KB2040 carrier")
+		(date "2026-09-22")
+		(rev "A")
 		(comment 1 "D1-D28: SOD-123 switching diodes; MX1-MX28: normally-open key switches")
 		(comment 2 "Prototype: ERC/DRC checked; physical build test pending")
 	)
@@ -5374,7 +5374,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 62.23 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5431,6 +5431,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5466,7 +5468,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 62.23 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -5523,6 +5525,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5558,7 +5562,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 74.93 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5615,6 +5619,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5650,7 +5656,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 74.93 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -5707,6 +5713,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5742,7 +5750,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 87.63 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5799,6 +5807,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5834,7 +5844,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 87.63 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -5880,6 +5890,10 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
+
+	(property "LCSC" "C81598" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -5915,7 +5929,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 100.33 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5972,6 +5986,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6007,7 +6023,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 100.33 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6064,6 +6080,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6099,7 +6117,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 113.03 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6156,6 +6174,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6191,7 +6211,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 113.03 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6248,6 +6268,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6283,7 +6305,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 151.13 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6340,6 +6362,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6375,7 +6399,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 151.13 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6432,6 +6456,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6467,7 +6493,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 163.83 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6524,6 +6550,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6559,7 +6587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 163.83 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6616,6 +6644,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6651,7 +6681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 176.53 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6708,6 +6738,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6743,7 +6775,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 176.53 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6800,6 +6832,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6835,7 +6869,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 189.23 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6892,6 +6926,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -6927,7 +6963,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 189.23 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -6984,6 +7020,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7019,7 +7057,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 201.93 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -7076,6 +7114,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7111,7 +7151,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 201.93 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -7168,6 +7208,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7203,7 +7245,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 214.63 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -7260,6 +7302,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7295,7 +7339,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 214.63 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -7352,6 +7396,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7387,7 +7433,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 87.63 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -7444,6 +7490,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7479,7 +7527,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 100.33 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -7536,6 +7584,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7571,7 +7621,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 151.13 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -7628,6 +7678,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:D_Small-Device")
@@ -7663,7 +7715,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 163.83 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -7720,6 +7772,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:MX-NoLED")
@@ -7834,7 +7888,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 113.03 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -7891,6 +7945,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:MX-NoLED")
@@ -8005,7 +8061,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Keebio-Parts:D_SOD123"
+		(property "Footprint" "uni-footprints:D_SOD123"
 			(at 176.53 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -8062,6 +8118,8 @@
 				)
 			)
 		)
+
+	(property "MPN" "1N4148W" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:GND-power")
@@ -8444,6 +8502,10 @@
 				)
 			)
 		)
+
+	(property "MPN" "TS-1187A-B-A-B" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
+
+	(property "LCSC" "C318884" (at 0 0 0) (hide yes) (effects (font (size 1 1))))
 	)
 	(symbol
 		(lib_id "uni-symbols:PWR_FLAG")

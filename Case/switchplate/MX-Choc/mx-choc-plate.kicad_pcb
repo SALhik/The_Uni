@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "UNI2-PLATE-MXCHOC - The Uni v2 MX/Choc switch plate")
+		(date "2026-09-22")
+		(rev "A")
+		(company "The Uni community")
+		(comment 1 "Mounts to UNI2-CARRIER rev A")
+		(comment 2 "Copper-free mechanical plate; thickness per approved AVL entry")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -488,7 +496,7 @@
 	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "1b898ff0-b8cb-46e4-9354-b39f6486b290")
-		(at 84.93125 127)
+		(at 84.93125 116)
 		(descr "Mounting Hole 2.2mm, M2, DIN965")
 		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M4"
@@ -717,7 +725,7 @@
 	(footprint "Mechanical_MountingHole_2.2mm_M2_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "37cef0dd-73ee-4ebe-a843-35c5cf3e1024")
-		(at 199.23125 127)
+		(at 199.23125 116)
 		(descr "Mounting Hole 2.2mm, M2, DIN965")
 		(tags "mounting hole 2.2mm m2 din965")
 		(property "Reference" "M6"

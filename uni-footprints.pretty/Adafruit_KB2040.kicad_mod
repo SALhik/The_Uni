@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Adafruit KB2040 - RP2040, Pro Micro form factor, USB-C")
+	(descr "Adafruit KB2040 - RP2040, Pro Micro form factor, USB-C; position 24 (RAW, unused) undrilled so only the correct face and end can seat: remove header pin 24")
 	(tags "RP2040 KB2040 promicro usb-c")
 	(property "Reference" "REF**"
 		(at 0 1.625 0)
@@ -1049,12 +1049,10 @@
 		(remove_unused_layers no)
 		(uuid "0d8ec1f8-e1f6-4352-b173-e300272e7fa8")
 	)
-	(pad "24" thru_hole circle
+	(pad "24" smd circle
 		(at -13.97 -7.62)
 		(size 1.7526 1.7526)
-		(drill 1.0922)
-		(layers "*.Cu" "*.SilkS" "*.Mask")
-		(remove_unused_layers no)
+		(layers "F.Cu")
 		(uuid "9dd294a7-df3c-4a06-b148-6e01c6933db8")
 	)
 	(embedded_fonts no)

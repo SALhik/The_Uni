@@ -2,14 +2,14 @@
 <export version="E">
   <design>
     <source>/Users/huang/Documents/The_Uni/unisplit_orthosteno.kicad_sch</source>
-    <date>2026-09-21T08:54:45</date>
+    <date>2026-09-23T09:09:52</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>The Uni v2 - KB2040 modification</title>
+        <title>UNI2-CARRIER - The Uni v2 KB2040 carrier</title>
         <company/>
-        <rev>KB2040-R1 prototype</rev>
-        <date>2026-09-20</date>
+        <rev>A</rev>
+        <date>2026-09-22</date>
         <source>unisplit_orthosteno.kicad_sch</source>
         <comment number="1" value="D1-D28: SOD-123 switching diodes; MX1-MX28: normally-open key switches"/>
         <comment number="2" value="Prototype: ERC/DRC checked; physical build test pending"/>
@@ -26,15 +26,17 @@
   <components>
     <comp ref="D1">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -51,15 +53,17 @@
     </comp>
     <comp ref="D2">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -76,15 +80,17 @@
     </comp>
     <comp ref="D3">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -101,15 +107,17 @@
     </comp>
     <comp ref="D4">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -126,15 +134,17 @@
     </comp>
     <comp ref="D5">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -151,15 +161,17 @@
     </comp>
     <comp ref="D6">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -176,15 +188,17 @@
     </comp>
     <comp ref="D7">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -201,15 +215,17 @@
     </comp>
     <comp ref="D8">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -226,15 +242,17 @@
     </comp>
     <comp ref="D9">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -251,15 +269,17 @@
     </comp>
     <comp ref="D10">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -276,15 +296,17 @@
     </comp>
     <comp ref="D11">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -301,15 +323,17 @@
     </comp>
     <comp ref="D12">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -326,15 +350,17 @@
     </comp>
     <comp ref="D13">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -351,13 +377,17 @@
     </comp>
     <comp ref="D14">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="LCSC" value="C81598"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -374,15 +404,17 @@
     </comp>
     <comp ref="D15">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -399,15 +431,17 @@
     </comp>
     <comp ref="D16">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -424,15 +458,17 @@
     </comp>
     <comp ref="D17">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -449,15 +485,17 @@
     </comp>
     <comp ref="D18">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -474,15 +512,17 @@
     </comp>
     <comp ref="D19">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -499,15 +539,17 @@
     </comp>
     <comp ref="D20">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -524,15 +566,17 @@
     </comp>
     <comp ref="D21">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -549,15 +593,17 @@
     </comp>
     <comp ref="D22">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -574,15 +620,17 @@
     </comp>
     <comp ref="D23">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -599,15 +647,17 @@
     </comp>
     <comp ref="D24">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -624,15 +674,17 @@
     </comp>
     <comp ref="D25">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -649,15 +701,17 @@
     </comp>
     <comp ref="D26">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -674,15 +728,17 @@
     </comp>
     <comp ref="D27">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -699,15 +755,17 @@
     </comp>
     <comp ref="D28">
       <value>SOD-123</value>
-      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <footprint>uni-footprints:D_SOD123</footprint>
       <fields>
         <field name="LCSC">C81598</field>
-        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
       <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
@@ -1342,11 +1400,15 @@
       <value>SW_SPST</value>
       <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
       <fields>
+        <field name="MPN">TS-1187A-B-A-B</field>
+        <field name="LCSC">C318884</field>
         <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="uni-symbols" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="MPN" value="TS-1187A-B-A-B"/>
+      <property name="LCSC" value="C318884"/>
       <property name="Sheetname" value="unisplit_orthosteno"/>
       <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
       <property name="ki_keywords" value="switch lever"/>

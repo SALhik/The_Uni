@@ -233,5 +233,5 @@
     ]
   },
   "assembly_parts_checked": 29,
-  "scope": "Logical pad nets and assembly coordinates only; not a DRC or physical build test."
+  "scope": "Logical pad nets, approved part identities and assembly placement; not a DRC or physical build test."
 }

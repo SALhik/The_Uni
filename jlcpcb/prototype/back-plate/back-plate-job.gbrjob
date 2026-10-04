@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.6"
     },
-    "CreationDate": "2026-09-21T08:54:48+08:00"
+    "CreationDate": "2026-09-23T09:09:55+08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "back-plate",
       "GUID": "6261636b-2d70-46c6-9174-652e6b696361",
-      "Revision": "rev?"
+      "Revision": "A"
     },
     "Size": {
       "X": 247.7,

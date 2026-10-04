@@ -6,7 +6,7 @@
     "usb": {
         "vid": "0x2353",
         "pid": "0x0001",
-        "device_version": "2.0.1"
+        "device_version": "2.1.0"
     },
     "host": {
         "default": {

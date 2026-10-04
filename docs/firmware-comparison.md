@@ -12,23 +12,23 @@ The manufacturer's [download repository](https://github.com/petercpark/stenokeyb
 
 | Area | Earlier KB2040 build | Upstream v4 source / official offerings | Updated KB2040 build |
 | --- | --- | --- | --- |
-| MCU and engine | RP2040, standard QMK | RP2040, standard QMK | Same pinned QMK engine |
+| MCU and engine | RP2040, standard QMK | RP2040, standard QMK | Pinned QMK plus reviewed ChibiOS HID queue patch |
 | 28-key steno assignments | Original Uni layout | Identical assignments | Official assignments retained |
 | QWERTY assignments | 28 distinct keys | Identical assignments | Official keymap source copied unchanged |
 | Matrix and diodes | 3 × 11, 28 populated positions, COL2ROW | Identical logical layout and direction | Retained; checked against this PCB |
 | Physical GPIO wiring | Matches KB2040 PCB | Different GPIO wiring | Keeps the verified KB2040 mapping |
-| Debounce | Explicit 5 ms, standard `sym_defer_g` | QMK defaults: 5 ms, `sym_defer_g` | Same behavior, explicit 5 ms |
+| Debounce | Explicit 5 ms, standard `sym_defer_g` | QMK defaults: 5 ms, `sym_defer_g` | Explicit 5 ms `sym_defer_pk`; noisy keys isolated |
 | NKRO default | Legacy C configuration macro | `host.default.nkro` configuration | Uses upstream data configuration |
 | Recovery | Bootmagic and 500 ms double-tap reset | Same features | Upstream `config.h` copied unchanged |
 | Gemini PR | Only Gemini PR compiled | Both serial protocols enabled by QMK default; keymap selects Gemini at startup | Only Gemini PR compiled; removes the redundant runtime selection callback |
-| Plover HID | Not supplied | Available as an official v4 download | Separate build using standard QMK Plover HID and the same steno assignments |
+| Plover HID | Not supplied | Available as an official v4 download | Separate build with delivery-aware queueing/session resync and the same assignments |
 | Extra/media key support | Disabled | Enabled | Enabled to match upstream; no keys reassigned |
 | QWERTY USB interfaces | Steno disabled | Board-wide steno setting is inherited | Steno disabled for the dedicated diagnostic build |
-| Utility belt / embedded translation | Not supplied | Separate offerings | Not included in these three builds |
+| Utility belt / embedded translation | Not supplied | Separate offerings | Not included in these four builds |
 
-Matching v4's physical pins would require a hardware change because the KB2040 does not expose all of them. There is no need to change the PCB to use its logical layout or the QMK engine. The adapted firmware keeps the existing independent board identity and USB VID/PID, with device version raised from `2.0.0` to `2.0.1` to identify this revision. It uses generic RP2040 support with native GPIO names and the KB2040-compatible Winbond flash bootloader, as before.
+Matching v4's physical pins would require a hardware change because the KB2040 does not expose all of them. There is no need to change the PCB to use its logical layout or the QMK engine. The adapted firmware keeps the existing independent board identity and USB VID/PID, with device version now `2.1.0` (after `2.0.0`-`2.0.2`) to identify the KB2040 board-configuration fix. It uses generic RP2040 support with native GPIO names, the KB2040-compatible Winbond flash bootloader, and the official Adafruit KB2040 SDK constants (64x crystal start-up, 8 MiB flash) that the generic board omits; see [the firmware README](../Firmware/README.md#kb2040-board-configuration-device-version-210).
 
-The v4's runtime `steno_set_mode()` call assumes multiple serial protocols are compiled. Our Gemini-only build has no protocol to switch, so it omits that callback and uses QMK's Gemini default. The HID build also omits it and explicitly disables `STENO_ENABLE`: QMK makes serial steno and Plover HID mutually exclusive. Neither build modifies QMK's protocol implementation.
+The v4's runtime `steno_set_mode()` call assumes multiple serial protocols are compiled. Our Gemini-only build has no protocol to switch, so it omits that callback and uses QMK's Gemini default. The HID build also omits it and explicitly disables `STENO_ENABLE`: QMK makes serial steno and Plover HID mutually exclusive. The HID build now applies the [reviewed QMK patch](../Firmware/patches/README.md); Gemini PR's protocol implementation is unchanged.
 
 ## Which one is better?
 
@@ -41,8 +41,8 @@ Start physical testing with the QWERTY build, then use HID or Gemini PR accordin
 - [Source comparison](../reports/firmware-comparison/source-comparison.json) records equality of all 28 steno and QWERTY assignments, logical layout and diode direction before modification.
 - [Previous build manifest](../reports/firmware-comparison/previous-build-manifest.json) preserves the earlier source/binary fingerprints.
 - [Upstream provenance](../Firmware/upstream.json) pins the official QMK sources and their hashes.
-- [Current build manifest](../Firmware/builds/manifest.json) records all three clean builds, dependency revisions, source/binary fingerprints and protocol-symbol checks.
+- [Current build manifest](../Firmware/builds/manifest.json) records all four clean builds, dependency revisions, source/binary fingerprints and protocol-symbol checks.
 - [Fresh design check](../reports/firmware-comparison/design-check/connectivity.json) verifies the firmware's GPIO and matrix mapping against the schematic/PCB audit.
-- `scripts/build_firmware.py` verifies key assignments and upstream configuration, selected protocol code in each ELF, all UF2 block headers, RP2040 family ID and flash address bounds. These checks do not exercise live USB, electrical timing, debounce or physical switches.
+- `scripts/build_firmware.py` verifies key assignments and upstream configuration, selected protocol code in each ELF, all UF2 block headers, RP2040 family ID and flash address bounds. Host fault tests exercise debounce and HID queue behavior. These checks do not exercise live USB, electrical timing or physical switches.
 
 References: [upstream Uni v4 definition](https://github.com/qmk/qmk_firmware/tree/08c662f286ddfd12a985f57b584b02eca5af0ae6/keyboards/stenokeyboards/the_uni), [manufacturer firmware guidance](https://docs.stenokeyboards.com/customize/firmware), [QMK steno/HID documentation](https://docs.qmk.fm/features/stenography), [KB2040 pinout](https://learn.adafruit.com/adafruit-kb2040/pinouts).

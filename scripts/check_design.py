@@ -4,6 +4,7 @@
 Uses Python's standard library and KiCad 10's kicad-cli. This checks logical
 connectivity and placement data; use KiCad DRC separately for physical copper.
 """
+from collections import Counter
 import argparse
 import csv
 import json
@@ -14,6 +15,11 @@ import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def read_csv(path):
+    with path.open(newline='') as stream:
+        return list(csv.DictReader(stream))
 
 
 def sexpr(path):
@@ -71,7 +77,13 @@ def audit(netlist):
             if key in pads:
                 check(pads[key] == name, f'Inconsistent duplicated pad {key}')
             pads[key] = name
-    check(len(mechanical_pads) == 6 and set(mechanical_pads.values()) == {'GND'}, 'Expected six grounded mounting pads')
+    groups = {prefix: {k: v for k, v in mechanical_pads.items() if k[0].rstrip('0123456789') == prefix}
+              for prefix in ('H', 'TP', 'FID')}
+    check(sum(map(len, groups.values())) == len(mechanical_pads), 'Unexpected board-only footprint on the carrier')
+    check(len(groups['H']) == 6 and set(groups['H'].values()) == {'GND'}, 'Expected six grounded mounting pads')
+    probed = {'GND', '+3V3', 'reset', 'row0', 'row1', 'row2'} | {f'col{i}' for i in range(11)}
+    check(len(groups['TP']) == 17 and set(groups['TP'].values()) == probed, 'Expected one test pad per probed net')
+    check(len(groups['FID']) == 3 and set(groups['FID'].values()) == {''}, 'Expected three netless assembly fiducials')
     check(set(pads) == set(nodes), 'PCB and schematic pin sets differ')
     for key, name in nodes.items():
         check(pads.get(key) == name, f'{key}: PCB {pads.get(key)!r}, schematic {name!r}')
@@ -105,25 +117,73 @@ def audit(netlist):
     check(nodes.get(('SW1', '2')) == 'GND', 'Reset switch must pull to GND')
     for pin in ('1', '2', '5', '6', '24'):
         check(nodes.get(('U1', pin), '').startswith('unconnected-'), f'U1 pad {pin} should be unused')
-    expected_assembly = {f'D{i}' for i in range(1, 29)} | {'SW1'}
-    bom = list(csv.DictReader((ROOT / 'jlcpcb/assembly/BOM-unisplit_orthosteno.csv').open()))
-    check({r.strip() for row in bom for r in row['Designator'].split(',')} == expected_assembly, 'BOM reference set differs')
-    pos = list(csv.DictReader((ROOT / 'jlcpcb/assembly/POS-unisplit_orthosteno.csv').open()))
-    check({row['Designator'] for row in pos} == expected_assembly and len(pos) == 29, 'Position reference set differs')
-    for row in pos:
-        fp = footprints[row['Designator']]
-        at = first(fp, 'at')
-        check(abs(float(at[1]) - float(row['Mid X'])) < 1e-5 and
-              abs(float(at[2]) + float(row['Mid Y'])) < 1e-5,
-              f"Assembly position differs: {row['Designator']}")
-        angle = float(at[3]) if len(at) > 3 else 0
-        check(abs((angle - float(row['Rotation']) + 180) % 360 - 180) < 1e-5,
-              f"Assembly rotation differs: {row['Designator']}")
-        check(first(fp, 'layer')[1] == 'B.Cu' and row['Layer'] == 'bottom', 'Assembly side differs')
+    errors.extend(audit_assembly(ROOT / 'jlcpcb/assembly', footprints, root))
+    pos = read_csv(ROOT / 'jlcpcb/assembly/POS-unisplit_orthosteno.csv')
     return {'passed': not errors, 'errors': errors, 'net_count': len(root.findall('./nets/net')),
             'logical_pin_count': len(nodes), 'switch_count': len(matrix), 'matrix': matrix,
             'gpio_map': pin_map, 'assembly_parts_checked': len(pos),
-            'scope': 'Logical pad nets and assembly coordinates only; not a DRC or physical build test.'}
+            'scope': 'Logical pad nets, approved part identities and assembly placement; not a DRC or physical build test.'}
+
+
+def audit_assembly(folder, footprints=None, schematic=None):
+    """Validate both source and final supplier files without losing duplicate rows."""
+    errors = []
+    def check(condition, message):
+        if not condition:
+            errors.append(message)
+    approved = json.loads((ROOT / 'jlcpcb/assembly/approved-parts.json').read_text())
+    expected = {ref: part for part in approved.values() for ref in part['references']}
+    if footprints is None:
+        footprints = {next(p[2] for p in children(fp, 'property') if p[1] == 'Reference'): fp
+                      for fp in children(sexpr(ROOT / 'unisplit_orthosteno.kicad_pcb'), 'footprint')}
+    bom = read_csv(folder / 'BOM-unisplit_orthosteno.csv')
+    counts = Counter(ref.strip() for row in bom for ref in row['Designator'].split(','))
+    check(counts == Counter({ref: 1 for ref in expected}), 'BOM must contain each approved reference exactly once')
+    for row in bom:
+        for ref in row['Designator'].split(','):
+            ref = ref.strip()
+            if ref not in expected:
+                continue
+            part = expected[ref]
+            for field, value in [('LCSC', part['LCSC']), ('Footprint', part['footprint'].split(':')[-1]), ('Comment', part['value'])]:
+                check(row.get(field) == value, f'{ref}: BOM {field} differs from approved part')
+    pos = read_csv(folder / 'POS-unisplit_orthosteno.csv')
+    check(Counter(row['Designator'] for row in pos) == Counter({ref: 1 for ref in expected}), 'Position file must contain each approved reference exactly once')
+    components = {comp.get('ref'): comp for comp in schematic.findall('./components/comp')} if schematic is not None else {}
+    for ref, part in expected.items():
+        fp = footprints.get(ref)
+        if fp is None:
+            errors.append(f'{ref}: missing footprint')
+            continue
+        props = {x[1]: x[2] for x in children(fp, 'property')}
+        check(fp[1] == part['footprint'], f'{ref}: PCB footprint differs from approved part')
+        check(props.get('Value') == part['value'], f'{ref}: PCB value differs')
+        for field in ('LCSC', 'MPN'):
+            check(props.get(field) == part[field], f'{ref}: PCB {field} differs')
+        if schematic is not None:
+            comp = components.get(ref)
+            if comp is None:
+                errors.append(f'{ref}: missing schematic component')
+            else:
+                check(comp.findtext('footprint') == part['footprint'], f'{ref}: schematic footprint differs')
+                fields = {f.get('name'): f.text for f in comp.findall('./fields/field')}
+                for field in ('LCSC', 'MPN'):
+                    check(fields.get(field) == part[field], f'{ref}: schematic {field} differs')
+    for row in pos:
+        ref = row['Designator']
+        if ref not in expected or ref not in footprints:
+            continue
+        part, fp = expected[ref], footprints[ref]
+        check(row.get('Package') == part['footprint'].split(':')[-1] and row.get('Val') == part['value'], f'{ref}: position part identity differs')
+        at = first(fp, 'at')
+        try:
+            check(abs(float(at[1]) - float(row['Mid X'])) < 1e-5 and abs(float(at[2]) + float(row['Mid Y'])) < 1e-5, f'{ref}: assembly position differs')
+            angle = float(at[3]) if len(at) > 3 else 0
+            check(abs((angle - float(row['Rotation']) + 180) % 360 - 180) < 1e-5, f'{ref}: assembly rotation differs')
+        except (ValueError, KeyError):
+            errors.append(f'{ref}: malformed position coordinates')
+        check(first(fp, 'layer') == ['layer', 'B.Cu'] and row['Layer'] == part['side'], f'{ref}: assembly side differs')
+    return errors
 
 
 def main():

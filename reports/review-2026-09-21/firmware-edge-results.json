@@ -1,0 +1,20 @@
+{
+  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "scope": "Unchanged C algorithms; mocked clock and USB transport",
+  "source_sha256": {
+    "quantum/debounce/sym_defer_g.c": "8d7bbf3bb958b40d12c7d6f6089397244dc16cdea0989c79031763b4537d0070",
+    "quantum/plover_hid.c": "394c0d5d38537f8a22439056aa92da608204231807c3064709ef14a0e839c987"
+  },
+  "debounce": {
+    "a_held_ms": 25,
+    "debounce_ms": 5,
+    "a_ever_reported": false,
+    "final_cooked_row": 0
+  },
+  "plover": {
+    "send_attempts": 2,
+    "delivered_reports": 1,
+    "receiver_key_still_down": true,
+    "dirty_after_drop": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "diode": {
+    "references": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12", "D13", "D14", "D15", "D16", "D17", "D18", "D19", "D20", "D21", "D22", "D23", "D24", "D25", "D26", "D27", "D28"],
+    "value": "SOD-123", "footprint": "uni-footprints:D_SOD123", "MPN": "1N4148W", "LCSC": "C81598", "side": "bottom"
+  },
+  "reset": {
+    "references": ["SW1"], "value": "SW_SPST", "footprint": "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A", "MPN": "TS-1187A-B-A-B", "LCSC": "C318884", "side": "bottom"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "jlcpcb/prototype/manifest.json": {
+    "source_sha256": {
+      "checked": 24,
+      "mismatches": []
+    },
+    "output_sha256": {
+      "checked": 62,
+      "mismatches": []
+    },
+    "binary_mismatches": []
+  },
+  "Firmware/builds/manifest.json": {
+    "source_sha256": {
+      "checked": 10,
+      "mismatches": []
+    },
+    "output_sha256": {
+      "checked": 0,
+      "mismatches": []
+    },
+    "binary_mismatches": []
+  }
+}
