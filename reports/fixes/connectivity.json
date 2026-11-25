@@ -1,8 +1,8 @@
 {
   "passed": true,
   "errors": [],
-  "net_count": 50,
-  "logical_pin_count": 138,
+  "net_count": 85,
+  "logical_pin_count": 270,
   "switch_count": 28,
   "matrix": [
     {
@@ -175,11 +175,11 @@
     }
   ],
   "gpio_map": {
-    "20": [
+    "41": [
       "row0",
       29
     ],
-    "14": [
+    "30": [
       "row1",
       19
     ],
@@ -187,23 +187,23 @@
       "row2",
       10
     ],
-    "19": [
+    "40": [
       "col0",
       28
     ],
-    "18": [
+    "39": [
       "col1",
       27
     ],
-    "17": [
+    "38": [
       "col2",
       26
     ],
-    "16": [
+    "29": [
       "col3",
       18
     ],
-    "15": [
+    "31": [
       "col4",
       20
     ],
@@ -215,23 +215,23 @@
       "col6",
       8
     ],
-    "10": [
+    "9": [
       "col7",
       7
     ],
-    "9": [
+    "8": [
       "col8",
       6
     ],
-    "8": [
+    "7": [
       "col9",
       5
     ],
-    "7": [
+    "6": [
       "col10",
       4
     ]
   },
-  "assembly_parts_checked": 29,
+  "assembly_parts_checked": 61,
   "scope": "Logical pad nets, approved part identities and assembly placement; not a DRC or physical build test."
 }

@@ -10,7 +10,8 @@
   ],
   "plated_shared_holes": 28,
   "plated_slots": 0,
+  "usb_shield_slots": 4,
   "npth_locator_slots": 56,
   "mounting_holes": 6,
-  "scope": "JLCPCB plated-slot ratio, M2 holes/registration, courtyard presence, shared-hole/NPTH-slot counts, U1 orientation key, TP/FID SMD-only enforcement and mounting-hole metadata agreement; physical fit still required."
+  "scope": "JLCPCB plated-slot ratio, M2 holes/registration, courtyard presence, shared-hole/NPTH-slot counts, SMT-only assembled parts, TP/FID SMD-only enforcement and mounting-hole metadata agreement; physical fit still required."
 }

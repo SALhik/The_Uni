@@ -1,0 +1,11 @@
+Designator,Net,Label,Mid X,Mid Y,Pad X,Pad Y,Layer
+FID1,,Fiducial,72,-111,1,1,bottom
+FID2,,Fiducial,203,-105,1,1,bottom
+FID3,,Fiducial,155,-123,1,1,bottom
+TP1,GND,GND,131,-107,1.5,2.5,bottom
+TP2,+3V3,+3V3,133.539999,-107,1.5,2.5,bottom
+TP3,+1V1,+1V1,143.7,-107,1.5,2.5,bottom
+TP4,+5V,+5V,146.24,-107,1.5,2.5,bottom
+TP5,reset,reset,136.08,-107,1.5,2.5,bottom
+TP6,/SWCLK,SWCLK,141.16,-107,1.5,2.5,bottom
+TP7,/SWDIO,SWDIO,138.62,-107,1.5,2.5,bottom
