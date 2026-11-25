@@ -12,24 +12,24 @@ The two thumb-area mounting holes moved from y = 127 to y = 116 mm. Carrier cent
 
 Use M2 fasteners and round spacers with a maximum 3.8 mm bearing/body diameter at the carrier and switch plate; larger screw heads, washers, or hex spacers need a separate clearance check. Do not countersink the plated carrier holes. The switch courtyard bounds a maximum 15.6 × 15.6 mm switch housing with 0.2 mm assembly allowance per side; oversized housings need a new footprint/clearance review. This is a component-body envelope, not the keycap or finger-access envelope. Thumb-area holes were moved to avoid housing interference. Verify keycap travel and fastener height in the actual stack.
 
-## KB2040 mounting allowance
+## Bottom-side component allowance (rev B)
 
-The bottom-mounted module's components face away from the keyboard PCB. Use through-hole headers with an insulating spacer, with header pin 24 (RAW) removed: that carrier position is undrilled so the module can seat only the correct way. Do not solder the castellations flat onto the carrier.
-
-Adafruit's official model gives a **33.02 x 17.78 mm board**, **1.57 mm board thickness**, and a **4.77 mm total height** from the module's underside to the top of its USB receptacle. The connector extends approximately 1.153 mm beyond the module's USB edge. Measurements and source hashes are recorded in [mechanical-allowance.json](../reports/fixes/mechanical-allowance.json).
-
-A conservative **open-sided sandwich prototype** can use:
+Rev B has no plug-in module: the RP2040 circuit, USB-C receptacle (J1) and RESET/BOOT switches are SMT parts soldered directly to the carrier's bottom face. There are no headers, sockets or insulating spacer to fit. The tallest bottom-side parts are J1 and the two tact switches; from their manufacturer drawings they are expected to be a few millimetres tall, well below the 7.31 mm the KB2040 module occupied, but this has not been measured on a built board.
 
 | Dimension | Design allowance |
 | --- | --- |
-| Carrier bottom to module underside | 2.54 mm insulating header spacing |
-| Carrier bottom to back-plate top | 12 mm M2 standoffs |
-| Module's furthest component from carrier | 7.31 mm |
-| Remaining nominal clearance to back plate | 4.69 mm |
-| USB plug overmold | At most 8 mm tall, centered on receptacle; open sides |
+| Carrier bottom to back-plate top | 12 mm M2 standoffs (unchanged from rev A) |
+| USB-C receptacle | J1 on the carrier bottom at the top board edge, so the cable now enters several millimetres closer to the carrier than rev A's module-mounted receptacle, which sat below the header spacer and module |
+| USB plug overmold | At most 8 mm tall, centered on J1; open sides |
 
-These dimensions define an assembly target, not a verified fit of purchased headers or cables. Confirm the actual gap, solder-tail protrusion and cable overmold before soldering. Keep the back plate removable for physical BOOT access; firmware double-tap reset provides normal bootloader access once running. Use a switch-appropriate upper plate and spacer height: MX, Alps and Choc do not share a universal plate-to-PCB stack height.
+Before ordering plates or an enclosure for rev B, re-check:
 
-The existing full 3D-printed enclosure is **not qualified for this stack**. Its different STL variants and unspecified header/cable choices prevent a reliable fit claim. Its KiCad outline files pass DRC, but that does not check a solid model or its vertical clearance. Do not assume the 12 mm sandwich spacing fits those STL files.
+- **Back-plate cutout.** SW2 (BOOT) sits at the top edge, and some controller parts lie outside the former KB2040 cutout. With 12 mm standoffs nothing touches the back plate, but BOOT is only reachable with the back plate removed unless a cutout is added over SW2.
+- **Cable opening.** The plug's centre line moved from below the module to just below the carrier, so any enclosure or plate opening sized for rev A must be moved to match J1.
+- **Plug overmold vs. switch plate.** A centred 8 mm overmold extends a little above the carrier's top surface outside the board edge. Confirm the switch plate outline does not overhang J1.
 
-Source: [Adafruit's official KB2040 CAD files](https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/5302%20KB2040), [PCB source](https://github.com/adafruit/Adafruit-KB2040-PCB).
+These dimensions define an assembly target, not a verified fit of a purchased cable. Firmware double-tap reset (SW1 twice within 500 ms) enters the bootloader once firmware is running; SW2 held at power-up is the recovery path. Use a switch-appropriate upper plate and spacer height: MX, Alps and Choc do not share a universal plate-to-PCB stack height.
+
+The existing full 3D-printed enclosure is **not qualified for this stack**. Its different STL variants and the moved USB-C position prevent a reliable fit claim. Its KiCad outline files pass DRC, but that does not check a solid model or its vertical clearance.
+
+Rev A's KB2040 allowance (module height, 2.54 mm header spacing) is recorded in [mechanical-allowance.json](../reports/fixes/mechanical-allowance.json) as history; it does not apply to rev B.
