@@ -25,7 +25,7 @@ Project symbol definitions are in `uni-symbols.kicad_sym`; library paths use `${
 | `uni-symbols.kicad_sym`, `uni-footprints.pretty/` | Project-owned libraries |
 | `Case/` | Checked plate sources and assembly-clearance guidance |
 | `Firmware/` | QMK source (`uni_kb2040/`, historical name), UF2 builds, and historical AVR files |
-| `jlcpcb/` | Current prototype package in `prototype/`; legacy exports retained separately |
+| `jlcpcb/` | Rev B order package in `rev-b/`; rev A package in `prototype/`; legacy exports retained separately |
 | `reports/fixes/` | Current ERC, DRC, manufacturing and connectivity evidence from the last export |
 | `reports/pcb-review/` | Historical pre-fix review evidence |
 | `scripts/check_design.py`, `scripts/check_manufacturing.py` | Repeatable matrix, pad-net, test-pad, approved-part, placement, drill-geometry and mounting checks |
