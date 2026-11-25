@@ -1,0 +1,26 @@
+{
+  "manifest_mismatches": [],
+  "assembly_errors": [],
+  "archives": {
+    "jlcpcb/prototype/mx-choc-plate-gerbers.zip": {
+      "crc_error": null,
+      "mismatches": [],
+      "members": 12
+    },
+    "jlcpcb/prototype/main-gerbers.zip": {
+      "crc_error": null,
+      "mismatches": [],
+      "members": 12
+    },
+    "jlcpcb/prototype/alps-plate-gerbers.zip": {
+      "crc_error": null,
+      "mismatches": [],
+      "members": 12
+    },
+    "jlcpcb/prototype/back-plate-gerbers.zip": {
+      "crc_error": null,
+      "mismatches": [],
+      "members": 12
+    }
+  }
+}

@@ -1,0 +1,19 @@
+test_approved_parts (test_design_checks.AssemblyChecks.test_approved_parts) ... ok
+test_faults_rejected (test_design_checks.AssemblyChecks.test_faults_rejected) ... ok
+test_pcb_identity_rejected (test_design_checks.AssemblyChecks.test_pcb_identity_rejected) ... ok
+test_clean_tree_controlled (test_design_checks.ExportProvenanceChecks.test_clean_tree_controlled) ... ok
+test_dirty_tree_allowed_with_flag (test_design_checks.ExportProvenanceChecks.test_dirty_tree_allowed_with_flag) ... ok
+test_dirty_tree_rejected_without_allow_dirty (test_design_checks.ExportProvenanceChecks.test_dirty_tree_rejected_without_allow_dirty) ... ok
+test_alps_stale_m4_metadata_rejected (test_design_checks.ManufacturingChecks.test_alps_stale_m4_metadata_rejected) ... ok
+test_current_geometry (test_design_checks.ManufacturingChecks.test_current_geometry) ... ok
+test_module_orientation_key_restored_rejected (test_design_checks.ManufacturingChecks.test_module_orientation_key_restored_rejected) ... ok
+test_no_stale_outputs (test_design_checks.ManufacturingChecks.test_no_stale_outputs) ... ok
+test_npth_locator_slot_missing_rejected (test_design_checks.ManufacturingChecks.test_npth_locator_slot_missing_rejected) ... ok
+test_original_slot_and_alps_hole_rejected (test_design_checks.ManufacturingChecks.test_original_slot_and_alps_hole_rejected) ... ok
+test_publish_rollback (test_design_checks.ManufacturingChecks.test_publish_rollback) ... ok
+test_shared_hole_land_altered_rejected (test_design_checks.ManufacturingChecks.test_shared_hole_land_altered_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 38.695s
+
+OK

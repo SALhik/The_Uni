@@ -1,0 +1,30 @@
+Drill report for unisplit_orthosteno.kicad_pcb
+Created on 2026-11-18T20:02:44
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'unisplit_orthosteno-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.400mm  0.0157"  (31 holes))
+    T2  1.092mm  0.0430"  (23 holes))
+    T3  1.200mm  0.0472"  (56 holes))
+    T4  1.470mm  0.0579"  (56 holes))
+    T5  2.060mm  0.0811"  (28 holes))
+    T6  2.200mm  0.0866"  (6 holes))
+
+    Total plated holes count 200
+
+
+Drill file 'unisplit_orthosteno-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  1.200mm  0.0472"  (28 holes))
+    T2  1.750mm  0.0689"  (56 holes)  (with 56 slots)
+    T3  3.988mm  0.1570"  (28 holes))
+
+    Total unplated holes count 112
