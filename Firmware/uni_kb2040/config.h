@@ -22,21 +22,23 @@
 //#define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_LED GP25
 #define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_TIMEOUT 500U
 
-/* Adafruit KB2040 board configuration.
+/* Uni rev B on-board RP2040 configuration.
  *
- * QMK selects the ChibiOS board GENERIC_RP_RP2040, whose Pico SDK bindings
- * resolve to boards/pico.h: a Raspberry Pi Pico with 2 MiB of flash and no
- * extra crystal-startup allowance. The KB2040 has 8 MiB of flash and, per the
- * official SDK definition, needs the 64x startup delay because some samples
- * stabilise slowly. QMK force-includes this file into every translation unit,
+ * The carrier now carries the RP2040, a 16 MiB W25Q128JV QSPI flash and a
+ * 12 MHz ABM8-272-T3 crystal directly (the directory and target keep the
+ * historical uni_kb2040 name). QMK selects the ChibiOS board
+ * GENERIC_RP_RP2040, whose Pico SDK bindings resolve to boards/pico.h: a
+ * Raspberry Pi Pico with 2 MiB of flash and no extra crystal-startup
+ * allowance. QMK force-includes this file into every translation unit,
  * including the Pico SDK sources, so these definitions win over the board
  * header's #ifndef defaults.
  *
- * Values mirror lib/pico-sdk/src/boards/include/boards/adafruit_kb2040.h at
- * the pinned submodule; scripts/build_firmware.py re-checks them against that
- * file and against the compiled artifacts. Stage-2 boot (W25Q080) and the
- * flash clock divider are identical on both boards and stay at the default.
+ * The 64x crystal-startup multiplier is the conservative value most
+ * third-party RP2040 boards ship with; it only lengthens the worst-case cold
+ * start wait. scripts/build_firmware.py re-checks these values against the
+ * compiled artifacts. Stage-2 boot (W25Q080) supports the W25Q128JV, and the
+ * flash clock divider stays at the default.
  */
 #define PICO_XOSC_STARTUP_DELAY_MULTIPLIER 64
-#define PICO_FLASH_SIZE_BYTES (8 * 1024 * 1024)
+#define PICO_FLASH_SIZE_BYTES (16 * 1024 * 1024)
 #define PICO_RP2040_B0_SUPPORTED 0
