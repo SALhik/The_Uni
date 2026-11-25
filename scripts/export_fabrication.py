@@ -59,7 +59,7 @@ def publish_package(staged, destination):
 
 
 def write_fixture_map(board, destination):
-    """Pogo-fixture map for the board-only test pads and fiducials, in the position file's axes."""
+    """Pogo-fixture map for the test pads and fiducials, in the position file's axes."""
     rows = []
     for fp in children(sexpr(board), 'footprint'):
         props = {x[1]: x[2] for x in children(fp, 'property')}
@@ -147,8 +147,8 @@ def main():
             for row in rows:
                 writer.writerow([row[k] for k in ['Ref', 'Val', 'Package', 'PosX', 'PosY', 'Rot', 'Side']])
         shutil.copy2(ROOT / 'jlcpcb/assembly/BOM-unisplit_orthosteno.csv', output)
-        if write_fixture_map(main_board, output / 'test-fixture-map.csv') != 20:
-            raise ValueError('Expected 17 test pads and 3 fiducials in the fixture map')
+        if write_fixture_map(main_board, output / 'test-fixture-map.csv') != 10:
+            raise ValueError('Expected 7 test pads and 3 fiducials in the fixture map')
         errors = audit_assembly(output)
         if errors:
             raise ValueError(errors)

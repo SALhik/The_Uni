@@ -104,22 +104,35 @@ class ManufacturingChecks(unittest.TestCase):
             self.assertFalse(result['passed'])
             self.assertTrue(any('claims' in e and '4.3' in e for e in result['errors']))
 
-    def test_module_orientation_key_restored_rejected(self):
+    def _controller_fault(self, footprint, old, new):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             shutil.copyfile(ROOT / 'unisplit_orthosteno.kicad_pcb', root / 'unisplit_orthosteno.kicad_pcb')
             shutil.copytree(ROOT / 'Case', root / 'Case', ignore=shutil.ignore_patterns('*.stl','*.FCStd','*.blend'))
             path = root / 'unisplit_orthosteno.kicad_pcb'
-            keyed = '(pad "24" smd circle\n\t\t\t(at -13.97 7.62 270)\n\t\t\t(size 1.7526 1.7526)\n\t\t\t(layers "B.Cu")'
-            drilled = ('(pad "24" thru_hole circle\n\t\t\t(at -13.97 7.62 270)\n\t\t\t(size 1.7526 1.7526)\n'
-                       '\t\t\t(drill 1.0922)\n\t\t\t(layers "*.Cu" "*.Mask")')
             text = path.read_text()
-            self.assertIn(keyed, text)
-            path.write_text(text.replace(keyed, drilled, 1))
+            start = text.index(f'(footprint "{footprint}"')
+            at = text.index(old, start)
+            path.write_text(text[:at] + new + text[at + len(old):])
             with patch.object(check_manufacturing, 'ROOT', root):
-                result = check_manufacturing.audit_manufacturing()
-            self.assertFalse(result['passed'])
-            self.assertTrue(any('orientation key' in e for e in result['errors']))
+                return check_manufacturing.audit_manufacturing()
+
+    def test_through_hole_controller_part_rejected(self):
+        result = self._controller_fault('uni-footprints:SOIC-8_5.3x5.3mm_P1.27mm', '(attr smd)', '(attr through_hole)')
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('U2: assembled part must be SMT' in e for e in result['errors']))
+
+    def test_drilled_pad_on_smt_part_rejected(self):
+        result = self._controller_fault('uni-footprints:SOT-23-5', '(pad "1" smd roundrect',
+                                        '(pad "1" thru_hole roundrect\n\t\t\t(drill 0.3)')
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('U3: unexpected drilled pads' in e for e in result['errors']))
+
+    def test_usb_shield_slot_missing_rejected(self):
+        result = self._controller_fault('uni-footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12',
+                                        '(drill oval 0.6 1.7)', '(drill 0.6)')
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('USB-C shield slots' in e for e in result['errors']))
 
     def test_no_stale_outputs(self):
         with tempfile.TemporaryDirectory() as tmp:

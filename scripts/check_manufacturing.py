@@ -14,9 +14,12 @@ MOUNTING_HOLE_DRILL_MM = 2.2
 EXPECTED_SHARED_HOLES = 28
 EXPECTED_NPTH_LOCATOR_SLOTS = 56
 EXPECTED_MOUNTING_HOLES = 6
-# F-02: position 24 (RAW, unused) is undrilled so a mirrored or end-reversed KB2040 cannot seat.
-MODULE_KEY_PAD = '24'
-MODULE_HEADER_HOLES = 23
+# Rev B carries the RP2040 circuit directly: everything except the key switches and the mounting
+# holes is machine-placed SMT. The only drilled pads allowed on assembled parts are the RP2040
+# exposed-pad thermal vias and the USB-C receptacle's shield tabs and locating pegs.
+HAND_SOLDERED_PREFIXES = ('MX', 'H', 'LOGO')
+ALLOWED_DRILLED_PADS = {'U1': {'57'}, 'J1': {'SH', ''}}
+USB_SHIELD_SLOTS = 4
 
 
 def _pad_size(pad):
@@ -41,6 +44,7 @@ def audit_manufacturing():
     refs = Counter()
     plated_shared_holes = 0
     plated_slots = 0
+    usb_shield_slots = 0
     npth_locator_slots = 0
     mounting_holes = 0
     for fp in children(board, 'footprint'):
@@ -56,16 +60,21 @@ def audit_manufacturing():
             for pad in children(fp, 'pad'):
                 if pad[2] != 'smd':
                     errors.append(f'{ref}: test pad/fiducial must be SMD-only, found {pad[2]} pad {pad[1]!r}')
-        if ref == 'U1':
+        if not ref.startswith(HAND_SOLDERED_PREFIXES) and not ref.startswith(('TP', 'FID')):
+            if 'smd' not in first(fp, 'attr'):
+                errors.append(f'{ref}: assembled part must be SMT, found {first(fp, "attr")[1:]}')
             drilled = {pad[1] for pad in children(fp, 'pad') if first(pad, 'drill')}
-            if MODULE_KEY_PAD in drilled or len(drilled) != MODULE_HEADER_HOLES:
-                errors.append(f'U1: orientation key lost; expected {MODULE_HEADER_HOLES} drilled header positions '
-                              f'with position {MODULE_KEY_PAD} undrilled, found {sorted(drilled, key=int)}')
+            unexpected = drilled - ALLOWED_DRILLED_PADS.get(ref, set())
+            if unexpected:
+                errors.append(f'{ref}: unexpected drilled pads {sorted(unexpected)} on an SMT-assembled part')
         for pad in children(fp, 'pad'):
             pad_type, pad_shape = pad[2], pad[3]
             drill = first(pad, 'drill')
             if pad_type == 'thru_hole' and drill and drill[1] == 'oval':
-                plated_slots += 1
+                if ref == 'J1' and pad[1] == 'SH':
+                    usb_shield_slots += 1
+                else:
+                    plated_slots += 1
                 axes = list(map(float, drill[2:4]))
                 if max(axes) / min(axes) < 2:
                     errors.append(f'{ref}.{pad[1]}: plated slot length must be at least twice width for JLCPCB')
@@ -93,7 +102,10 @@ def audit_manufacturing():
         errors.append(f'expected {EXPECTED_SHARED_HOLES} plated {SHARED_HOLE_DRILL_MM} mm circular shared switch holes '
                        f'with {SHARED_HOLE_LAND_MM} mm land, found {plated_shared_holes}')
     if plated_slots:
-        errors.append(f'expected zero plated (thru_hole) oval/slot drills on the carrier, found {plated_slots}')
+        errors.append(f'expected zero plated (thru_hole) oval/slot drills on the carrier outside the USB-C shield, '
+                      f'found {plated_slots}')
+    if usb_shield_slots != USB_SHIELD_SLOTS:
+        errors.append(f'expected {USB_SHIELD_SLOTS} plated USB-C shield slots on J1, found {usb_shield_slots}')
     if npth_locator_slots != EXPECTED_NPTH_LOCATOR_SLOTS:
         errors.append(f'expected {EXPECTED_NPTH_LOCATOR_SLOTS} routed NPTH locator slots of '
                        f'{NPTH_LOCATOR_SLOT_AXES_MM[0]} x {NPTH_LOCATOR_SLOT_AXES_MM[1]} mm, found {npth_locator_slots}')
@@ -128,10 +140,11 @@ def audit_manufacturing():
             checked.append(str(path.relative_to(ROOT)))
     return {'passed': not errors, 'errors': errors, 'mounting_boards_checked': checked,
             'plated_shared_holes': plated_shared_holes, 'plated_slots': plated_slots,
+            'usb_shield_slots': usb_shield_slots,
             'npth_locator_slots': npth_locator_slots, 'mounting_holes': mounting_holes,
             'scope': 'JLCPCB plated-slot ratio, M2 holes/registration, courtyard presence, shared-hole/NPTH-slot '
-                     'counts, U1 orientation key, TP/FID SMD-only enforcement and mounting-hole metadata agreement; '
-                     'physical fit still required.'}
+                     'counts, SMT-only assembled parts, TP/FID SMD-only enforcement and mounting-hole metadata '
+                     'agreement; physical fit still required.'}
 
 
 if __name__ == '__main__':

@@ -56,8 +56,8 @@ def audit(netlist):
     root = ET.parse(netlist).getroot()
     nodes = {(n.get('ref'), n.get('pin')): net.get('name')
              for net in root.findall('./nets/net') for n in net.findall('node')}
-    check(len(nodes) == 138, f'Expected 138 schematic pin nodes, found {len(nodes)}')
-    check(len(root.findall('./nets/net')) == 50, 'Expected 50 nets')
+    check(len(nodes) == 270, f'Expected 270 schematic pin nodes, found {len(nodes)}')
+    check(len(root.findall('./nets/net')) == 85, 'Expected 85 nets')
     board = sexpr(ROOT / 'unisplit_orthosteno.kicad_pcb')
     footprints, pads, mechanical_pads = {}, {}, {}
     for fp in children(board, 'footprint'):
@@ -78,12 +78,14 @@ def audit(netlist):
                 check(pads[key] == name, f'Inconsistent duplicated pad {key}')
             pads[key] = name
     groups = {prefix: {k: v for k, v in mechanical_pads.items() if k[0].rstrip('0123456789') == prefix}
-              for prefix in ('H', 'TP', 'FID')}
+              for prefix in ('H', 'FID')}
     check(sum(map(len, groups.values())) == len(mechanical_pads), 'Unexpected board-only footprint on the carrier')
     check(len(groups['H']) == 6 and set(groups['H'].values()) == {'GND'}, 'Expected six grounded mounting pads')
-    probed = {'GND', '+3V3', 'reset', 'row0', 'row1', 'row2'} | {f'col{i}' for i in range(11)}
-    check(len(groups['TP']) == 17 and set(groups['TP'].values()) == probed, 'Expected one test pad per probed net')
     check(len(groups['FID']) == 3 and set(groups['FID'].values()) == {''}, 'Expected three netless assembly fiducials')
+    # Bring-up / SWD test pads are schematic parts (TP1..TP7), so their nets come from the netlist.
+    test_pads = {'TP1': 'GND', 'TP2': '+3V3', 'TP3': '+1V1', 'TP4': '+5V', 'TP5': 'reset',
+                 'TP6': '/SWCLK', 'TP7': '/SWDIO'}
+    check({k[0]: v for k, v in nodes.items() if k[0].startswith('TP')} == test_pads, 'Test pad nets differ')
     check(set(pads) == set(nodes), 'PCB and schematic pin sets differ')
     for key, name in nodes.items():
         check(pads.get(key) == name, f'{key}: PCB {pads.get(key)!r}, schematic {name!r}')
@@ -104,18 +106,48 @@ def audit(netlist):
         check(nodes.get((d, '2')) == nodes.get((sw, '2')), f'{sw}: diode anode does not reach switch')
         matrix.append({'switch': sw, 'diode': d, 'row': row, 'column': col})
     check(len({(x['row'], x['column']) for x in matrix}) == 28, 'Matrix contains duplicate positions')
-    pin_map = {'20': ('row0', 29), '14': ('row1', 19), '13': ('row2', 10),
-               '19': ('col0', 28), '18': ('col1', 27), '17': ('col2', 26),
-               '16': ('col3', 18), '15': ('col4', 20), '12': ('col5', 9),
-               '11': ('col6', 8), '10': ('col7', 7), '9': ('col8', 6),
-               '8': ('col9', 5), '7': ('col10', 4)}
+    # U1 is the RP2040 QFN-56 itself; pad numbers follow the RP2040 datasheet pinout.
+    pin_map = {'41': ('row0', 29), '30': ('row1', 19), '13': ('row2', 10),
+               '40': ('col0', 28), '39': ('col1', 27), '38': ('col2', 26),
+               '29': ('col3', 18), '31': ('col4', 20), '12': ('col5', 9),
+               '11': ('col6', 8), '9': ('col7', 7), '8': ('col8', 6),
+               '7': ('col9', 5), '6': ('col10', 4)}
     for pin, (name, gpio) in pin_map.items():
         check(nodes.get(('U1', pin)) == name, f'U1 pad {pin} must be {name} / GP{gpio}')
-    check(nodes.get(('U1', '21')) == '+3V3', 'U1 pad 21 must be +3V3')
-    check(all(nodes.get(('U1', pin)) == 'GND' for pin in ('3', '4', '23')), 'Module grounds differ')
-    check(nodes.get(('SW1', '1')) == nodes.get(('U1', '22')) == 'reset', 'Reset signal differs')
+    def pins(ref, net):
+        return {p for (r, p), n in nodes.items() if r == ref and n == net}
+    # IOVDD 1/10/22/33/42/49, ADC_AVDD 43, VREG_IN 44, USB_VDD 48; DVDD 23/50 and VREG_VOUT 45; TESTEN 19 and EP 57
+    check(pins('U1', '+3V3') == {'1', '10', '22', '33', '42', '43', '44', '48', '49'}, 'RP2040 3V3 supply pins differ')
+    check(pins('U1', '+1V1') == {'23', '45', '50'}, 'RP2040 core supply pins differ')
+    check(pins('U1', 'GND') == {'19', '57'}, 'RP2040 TESTEN / exposed-pad grounds differ')
+    check(nodes.get(('U1', '20')) == nodes.get(('Y1', '1')) == '/XIN', 'Crystal XIN differs')
+    check(nodes.get(('U1', '21')) == nodes.get(('R7', '1')) == '/XOUT', 'Crystal XOUT series resistor differs')
+    check(nodes.get(('R7', '2')) == nodes.get(('Y1', '3')), 'Crystal XOUT side differs')
+    qspi = {'51': '7', '52': '6', '53': '5', '54': '3', '55': '2', '56': '1'}  # RP2040 pad -> W25Q128 pin
+    for pad, flash_pin in qspi.items():
+        check(nodes.get(('U1', pad), '').startswith('/QSPI_') and nodes.get(('U1', pad)) == nodes.get(('U2', flash_pin)),
+              f'QSPI U1 pad {pad} must reach U2 pin {flash_pin}')
+    check(nodes.get(('U2', '8')) == '+3V3' and nodes.get(('U2', '4')) == 'GND', 'Flash supply differs')
+    check(nodes.get(('U1', '46')) == '/RP_D-' and nodes.get(('U1', '47')) == '/RP_D+', 'RP2040 USB pads differ')
+    check({nodes.get(('R4', '1')), nodes.get(('R4', '2'))} == {'/USB_D-', '/RP_D-'}
+          and {nodes.get(('R3', '1')), nodes.get(('R3', '2'))} == {'/USB_D+', '/RP_D+'}, 'USB series resistors differ')
+    check(pins('J1', '/USB_D+') == {'A6', 'B6'} and pins('J1', '/USB_D-') == {'A7', 'B7'}, 'USB-C data pins differ')
+    check(pins('U4', '/USB_D+') == {'1', '6'} and pins('U4', '/USB_D-') == {'3', '4'}
+          and nodes.get(('U4', '2')) == 'GND' and nodes.get(('U4', '5')) == 'VBUS', 'USB ESD array differs')
+    check(pins('J1', 'VBUS') == {'A4', 'A9', 'B4', 'B9'} and pins('J1', 'GND') == {'A1', 'A12', 'B1', 'B12', 'SH'},
+          'USB-C power pins differ')
+    for cc, pad, res in (('/CC1', 'A5', 'R1'), ('/CC2', 'B5', 'R2')):
+        check(nodes.get(('J1', pad)) == cc and len(pins(res, cc)) == len(pins(res, 'GND')) == 1,
+              f'{cc} must have its 5.1k pull-down')
+    check(nodes.get(('F1', '1')) == 'VBUS' and nodes.get(('F1', '2')) == '+5V', 'VBUS fuse differs')
+    check(pins('U3', '+5V') == {'1', '3'} and nodes.get(('U3', '2')) == 'GND' and nodes.get(('U3', '5')) == '+3V3',
+          'LDO connections differ')
+    check(nodes.get(('SW1', '1')) == nodes.get(('U1', '26')) == 'reset', 'Reset switch must drive RUN (U1 pad 26)')
     check(nodes.get(('SW1', '2')) == 'GND', 'Reset switch must pull to GND')
-    for pin in ('1', '2', '5', '6', '24'):
+    check({nodes.get(('R5', '1')), nodes.get(('R5', '2'))} == {'+3V3', 'reset'}, 'RUN pull-up differs')
+    check(nodes.get(('R6', '1')) == '/QSPI_SS' and nodes.get(('R6', '2')) == nodes.get(('SW2', '1'))
+          and nodes.get(('SW2', '2')) == 'GND', 'BOOTSEL switch must pull QSPI_SS low through R6')
+    for pin in ('2', '3', '4', '5', '14', '15', '16', '17', '18', '27', '28', '32', '34', '35', '36', '37'):
         check(nodes.get(('U1', pin), '').startswith('unconnected-'), f'U1 pad {pin} should be unused')
     errors.extend(audit_assembly(ROOT / 'jlcpcb/assembly', footprints, root))
     pos = read_csv(ROOT / 'jlcpcb/assembly/POS-unisplit_orthosteno.csv')

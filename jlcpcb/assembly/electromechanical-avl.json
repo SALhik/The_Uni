@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "product": "Uni v2 KB2040",
-  "scope": "Every purchased or fabricated electromechanical item in one assembled Uni v2 KB2040 unit: carrier PCB, module, connectors, switches, plates, fasteners, keycaps, cable, insulation, and enclosure. Controlled per docs/uni-v2-electromechanical-bom-and-stackup.md.",
+  "product": "Uni v2 rev B (on-board RP2040)",
+  "scope": "Every purchased or fabricated electromechanical item in one assembled Uni v2 rev B unit: SMT-assembled carrier PCB, switches, plates, fasteners, keycaps, cable, and enclosure. Controlled per docs/uni-v2-electromechanical-bom-and-stackup.md.",
   "cross_reference": {
     "smt_approved_parts": "jlcpcb/assembly/approved-parts.json",
-    "note": "approved-parts.json remains the sole authority for diode and reset-switch MPN/LCSC identity, footprint, and BOM/POS export checks. This file references those identities; it does not restate or override them."
+    "note": "approved-parts.json is the sole authority for every SMT-assembled part on the carrier (RP2040, flash, LDO, ESD array, USB-C receptacle, crystal, fuse, passives, diodes and tact switches): MPN/LCSC identity, footprint, and BOM/POS export checks. This file references those identities; it does not restate or override them."
   },
   "qualification_states": {
     "qualified": "Identity, dimensions, and fit are confirmed against a purchased/measured sample or an official manufacturer source, and are current release authority.",
@@ -15,11 +15,11 @@
     {
       "id": "carrier-pcb",
       "category": "pcb",
-      "description": "Uni v2 KB2040 carrier PCB (unisplit_orthosteno): 2-layer passive switch-matrix board carrying the KB2040 connector, 28-diode matrix, reset switch, test pads, and fiducials.",
+      "description": "Uni v2 carrier PCB (unisplit_orthosteno), rev B: 2-layer board carrying the on-board RP2040 controller circuit (flash, LDO, USB-C receptacle, ESD, crystal), 28-diode matrix, RESET/BOOT switches, test pads, and fiducials. All electronic parts are JLCPCB SMT-assembled on the bottom side; only the key switches are hand soldered.",
       "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository, not a purchased catalog part)",
       "mpn": "UNI2-CARRIER (internal design; scheme in docs/uni-v2-release-control.md)",
       "approved_alternates": [],
-      "revision": "A (unisplit_orthosteno.kicad_pcb title block, exported as jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.Revision)",
+      "revision": "B (unisplit_orthosteno.kicad_pcb title block, exported as jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.Revision)",
       "critical_dimensions": [
         {
           "dimension": "board size",
@@ -63,7 +63,8 @@
       "qualification": "pending-physical-validation",
       "qualification_evidence_required": [
         "first-article measurement of finished drill/slot sizes and board thickness (design review section 9.2)",
-        "supplier CAM review for PTH/NPTH classification, solder mask registration, and fiducials/panel rails (design review section 9.2, F-11)"
+        "supplier CAM review for PTH/NPTH classification, solder mask registration, and fiducials/panel rails (design review section 9.2, F-11)",
+        "first-article power-up: 3V3/1V1 rails, crystal start-up, USB enumeration and RPI-RP2 boot via the BOOT switch (rev B has not been built)"
       ],
       "assembly_notes": "No order has been submitted (jlcpcb/README.md). Do not treat generated Gerbers/BOM/POS as a qualified release until docs/uni-v2-release-control.md release-provenance requirements are met."
     },
@@ -140,7 +141,7 @@
     {
       "id": "backplate",
       "category": "mechanical-plate",
-      "description": "Back plate closing the open-sided sandwich stack below the KB2040 module, mirrored mounting pattern relative to the carrier and switch plates.",
+      "description": "Back plate closing the open-sided sandwich stack below the carrier's bottom-side SMT controller circuit, mirrored mounting pattern relative to the carrier and switch plates.",
       "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository)",
       "mpn": "internal design; part-number/revision assigned per docs/uni-v2-release-control.md",
       "approved_alternates": [],
@@ -159,7 +160,7 @@
         {
           "dimension": "carrier-bottom-to-backplate-top spacing (design allowance)",
           "value": "12 mm M2 standoffs",
-          "source": "Case/README.md KB2040 mounting allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
         }
       ],
       "material_finish": "FR-4 substrate, 1.6 mm, no copper artwork retained (mechanical board only)",
@@ -168,86 +169,9 @@
       "qualification": "pending-physical-validation",
       "qualification_evidence_required": [
         "actual 12 mm backplate spacing, solder-tail clearance, and cable overmold verified in the real stack (docs/revision-acceptance.md)",
-        "removability and BOOT access confirmed with module, plate, and switches installed (Case/README.md; design review section 9.3)"
+        "backplate cutout re-checked for rev B: SW2 (BOOT) sits at the top edge and some controller parts lie outside the former KB2040 cutout; confirm clearance and BOOT access with the plate installed"
       ],
       "assembly_notes": "Must be flipped to match the mirrored pattern (Case/README.md). Do not mix with older carrier revisions."
-    },
-    {
-      "id": "kb2040-module",
-      "category": "electronics",
-      "description": "Adafruit KB2040 RP2040 microcontroller module, Pro Micro form factor, USB-C.",
-      "manufacturer": "Adafruit Industries",
-      "mpn": "Adafruit product 5302 (KB2040)",
-      "approved_alternates": [],
-      "revision": "not recorded in this repository; the source CAD model hash is pinned in reports/fixes/mechanical-allowance.json (model_sha256) and must be matched against the purchased unit's silkscreen/marking at receiving inspection",
-      "critical_dimensions": [
-        {
-          "dimension": "board size",
-          "value": "33.02 x 17.78 mm",
-          "source": "Case/README.md KB2040 mounting allowance; reports/fixes/mechanical-allowance.json board.bounds"
-        },
-        {
-          "dimension": "board thickness",
-          "value": "1.57 mm",
-          "source": "Case/README.md; reports/fixes/mechanical-allowance.json board.bounds.z"
-        },
-        {
-          "dimension": "total height, module underside to top of USB receptacle",
-          "value": "4.77 mm",
-          "source": "Case/README.md; reports/fixes/mechanical-allowance.json usb_receptacle.bounds.z"
-        },
-        {
-          "dimension": "USB receptacle overhang beyond module edge",
-          "value": "approximately 1.153 mm",
-          "source": "Case/README.md; reports/fixes/mechanical-allowance.json usb_receptacle.bounds.x"
-        },
-        {
-          "dimension": "module's furthest component from carrier (design allowance)",
-          "value": "7.31 mm",
-          "source": "Case/README.md KB2040 mounting allowance table"
-        }
-      ],
-      "material_finish": "N/A (purchased electronic module)",
-      "qty_per_assembly": 1,
-      "source_of_truth": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/5302%20KB2040 (cited in Case/README.md); reports/fixes/mechanical-allowance.json; uni-footprints.pretty/Adafruit_KB2040.kicad_mod",
-      "qualification": "pending-physical-validation",
-      "qualification_evidence_required": [
-        "Case/README.md states purchased parts have not verified these dimensions; confirm on a received sample before soldering headers",
-        "orientation-key check plus resistance/current-limited power check before first USB connection (design review F-02)"
-      ],
-      "assembly_notes": "Mount with components facing away from the carrier PCB, through-hole headers only, insulating spacer; do not solder castellations flat to the carrier (Case/README.md)."
-    },
-    {
-      "id": "kb2040-header-socket-pair",
-      "category": "connector",
-      "description": "Through-hole 2x12 header (module side, pin 24 removed), optionally with a matching carrier-side socket whose position-24 cavity is blocked, mounting the KB2040 with an insulating spacer, per Case/README.md KB2040 mounting allowance.",
-      "manufacturer": "decision-required",
-      "mpn": "decision-required",
-      "approved_alternates": [],
-      "revision": "decision-required",
-      "critical_dimensions": [
-        {
-          "dimension": "pitch/pattern",
-          "value": "2.54 mm, 2x12 grid with 23 positions: carrier position 24 (RAW, unused) is undrilled to key face and end",
-          "source": "unisplit_orthosteno.kicad_pcb U1 pad 24; uni-footprints.pretty/Adafruit_KB2040.kicad_mod"
-        },
-        {
-          "dimension": "carrier-bottom-to-module-underside spacing (design allowance)",
-          "value": "2.54 mm insulating header spacing",
-          "source": "Case/README.md KB2040 mounting allowance table; reports/fixes/mechanical-allowance.json assumed_module_spacing"
-        }
-      ],
-      "material_finish": "decision-required (contact plating, e.g. gold flash vs. tin, affects long-term contact reliability and is not chosen)",
-      "qty_per_assembly": 1,
-      "source_of_truth": "Case/README.md; unisplit_orthosteno.kicad_sch (U1 footprint)",
-      "qualification": "decision-required",
-      "qualification_evidence_required": [
-        "manufacturer and part number for both header and socket halves",
-        "measured stacked height to confirm the assumed 2.54 mm spacing (Case/README.md: 'not a verified fit of purchased headers')",
-        "insertion/retention force and solder-tail exposure measured in the actual stack",
-        "unpowered resistance check between 3.3 V and GND after fitting, before first power (design review F-02)"
-      ],
-      "assembly_notes": "Remove header pin 24 before fitting; with a socket, also block its position-24 cavity. The undrilled carrier position then blocks mirrored, end-reversed and mirrored+reversed insertion (design review F-02). A socket whose position 24 cannot be blocked is not approvable."
     },
     {
       "id": "switch-mx",
@@ -440,7 +364,7 @@
         {
           "dimension": "height (design allowance)",
           "value": "12 mm",
-          "source": "Case/README.md KB2040 mounting allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
         },
         {
           "dimension": "body diameter",
@@ -454,7 +378,7 @@
       "qualification": "decision-required",
       "qualification_evidence_required": [
         "exact manufacturer and part number",
-        "measured height confirms the assumed 12 mm spacing and the resulting 4.69 mm remaining clearance to the module's furthest component (Case/README.md; reports/fixes/mechanical-allowance.json nominal_component_clearance)"
+        "measured height confirms the assumed 12 mm spacing and clearance to the tallest bottom-side SMT part (J1 or a tact switch) in the built rev B stack (Case/README.md)"
       ],
       "assembly_notes": "Larger screw heads, washers, or hex spacers need a separate clearance check beyond the documented 3.8 mm envelope (Case/README.md)."
     },
@@ -486,7 +410,7 @@
     {
       "id": "usb-cable",
       "category": "cable",
-      "description": "USB-C data cable connecting the KB2040 receptacle to the host.",
+      "description": "USB-C data cable connecting the carrier's on-board USB-C receptacle (J1) to the host.",
       "manufacturer": "decision-required",
       "mpn": "decision-required",
       "approved_alternates": [],
@@ -495,7 +419,7 @@
         {
           "dimension": "plug overmold height (design allowance)",
           "value": "at most 8 mm tall, centered on the receptacle, open sides",
-          "source": "Case/README.md KB2040 mounting allowance table; reports/fixes/mechanical-allowance.json maximum_assumed_plug_overmold_height"
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json maximum_assumed_plug_overmold_height"
         },
         {
           "dimension": "data capability",
@@ -510,34 +434,9 @@
       "qualification_evidence_required": [
         "exact manufacturer and part number",
         "measured overmold height/width confirms clearance in the actual enclosure/backplate stack",
-        "insertion/removal force does not bend the module or carrier (design review section 9.3)"
+        "insertion/removal force does not lift J1 or flex the carrier (design review section 9.3)"
       ],
       "assembly_notes": "This is a design allowance, not a verified fit of a purchased cable (Case/README.md)."
-    },
-    {
-      "id": "module-mounting-insulator",
-      "category": "insulation",
-      "description": "Insulating spacer/layer between the KB2040 module underside and the carrier PCB, required because the module is mounted with its components facing away from the carrier.",
-      "manufacturer": "decision-required",
-      "mpn": "decision-required",
-      "approved_alternates": [],
-      "revision": "decision-required",
-      "critical_dimensions": [
-        {
-          "dimension": "spacer height (design allowance)",
-          "value": "2.54 mm, matching carrier-bottom-to-module-underside spacing",
-          "source": "Case/README.md KB2040 mounting allowance table; reports/fixes/mechanical-allowance.json assumed_module_spacing"
-        }
-      ],
-      "material_finish": "decision-required (must be electrically insulating and clear solder-tail protrusion; Case/README.md notes solder-tail clearance is unverified)",
-      "qty_per_assembly": 1,
-      "source_of_truth": "Case/README.md",
-      "qualification": "decision-required",
-      "qualification_evidence_required": [
-        "exact manufacturer and part number or material specification",
-        "confirmed solder-tail clearance and dielectric adequacy for the grounded mounting-hole/hardware system (design review F-07)"
-      ],
-      "assembly_notes": "Do not solder the KB2040 castellations flat onto the carrier; through-hole headers with this insulating spacer are required (Case/README.md)."
     },
     {
       "id": "enclosure",
@@ -550,7 +449,7 @@
       "critical_dimensions": [
         {
           "dimension": "qualification status",
-          "value": "explicitly not qualified for the current 2.54 mm module / 12 mm backplate stack",
+          "value": "explicitly not qualified for the rev B stack (12 mm backplate, USB-C moved to J1 on the carrier)",
           "source": "Case/README.md: 'The existing full 3D-printed enclosure is not qualified for this stack.'"
         }
       ],
@@ -591,15 +490,15 @@
       "qualification": "pending-physical-validation",
       "qualification_evidence_required": [
         "supplier visual placement preview approved against PCB cathode marks before ordering (design review F-14)",
-        "first-article diode-band inspection and diode-direction/matrix test before fitting module and switches (design review F-14)",
+        "first-article diode-band inspection and diode-direction/matrix test before fitting switches (design review F-14)",
         "one known-good annotated assembly image retained in the release package (design review F-14)"
       ],
       "assembly_notes": "MPN/LCSC identity, footprint, and BOM/POS placement are checked against jlcpcb/assembly/approved-parts.json by scripts/export_fabrication.py; this AVL entry exists only to place the diode in the full-stack view."
     },
     {
-      "id": "reset-switch",
+      "id": "tact-switch",
       "category": "electronics",
-      "description": "External reset push switch, SW1.",
+      "description": "RESET (SW1, drives RP2040 RUN) and BOOT (SW2, pulls QSPI_SS low) push switches.",
       "manufacturer": "see jlcpcb/assembly/approved-parts.json (authoritative)",
       "mpn": "TS-1187A-B-A-B (LCSC C318884) - value copied for readability only; approved-parts.json is authoritative",
       "approved_alternates": [],
@@ -612,14 +511,14 @@
         }
       ],
       "material_finish": "N/A (purchased electromechanical component)",
-      "qty_per_assembly": 1,
+      "qty_per_assembly": 2,
       "source_of_truth": "jlcpcb/assembly/approved-parts.json; jlcpcb/README.md",
       "qualification": "pending-physical-validation",
       "qualification_evidence_required": [
         "first-article placement/orientation inspection alongside the diode band check (design review F-14)",
-        "continuity check: open when released, closed only when pressed (docs/uni-v2-kb2040-hardware-test-and-acceptance.md)"
+        "continuity check: each switch open when released, closed only when pressed; BOOT held at power-up enters RPI-RP2"
       ],
-      "assembly_notes": "MPN/LCSC identity and footprint are checked against jlcpcb/assembly/approved-parts.json by scripts/export_fabrication.py; this AVL entry exists only to place the reset switch in the full-stack view."
+      "assembly_notes": "MPN/LCSC identity and footprint are checked against jlcpcb/assembly/approved-parts.json by scripts/export_fabrication.py; this AVL entry exists only to place the switches in the full-stack view."
     }
   ]
 }
