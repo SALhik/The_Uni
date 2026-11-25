@@ -26,9 +26,11 @@ _Static_assert(PICO_FLASH_SIZE_BYTES == 16u * 1024u * 1024u, "Uni rev B carries 
 _Static_assert(PICO_RP2040_B0_SUPPORTED == 0, "RP2040 B0 silicon is not supported");
 _Static_assert(UNI_EEPROM_BASE == 0x10FFE000u, "Wear-levelling storage must sit in the last 8 KiB of 16 MiB");
 
-// Retained (SHF_GNU_RETAIN) so --gc-sections keeps it without any code
-// referencing it at run time. scripts/build_firmware.py locates the symbol in
-// the ELF and reads these words back out of the published UF2.
+// Nothing references this at run time, so --gc-sections would drop its
+// section; `used` does not prevent that (the section is not SHF_GNU_RETAIN).
+// rules.mk keeps it with -Wl,--undefined=uni_board_identity, and
+// scripts/build_firmware.py locates the symbol in the ELF and reads these
+// words back out of the published UF2.
 __attribute__((used)) const uint32_t uni_board_identity[] = {
     0x554E4942u, // "UNIB"
     PICO_FLASH_SIZE_BYTES,

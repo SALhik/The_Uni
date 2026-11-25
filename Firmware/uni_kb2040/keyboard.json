@@ -2,11 +2,11 @@
     "keyboard_name": "The Uni RP2040",
     "manufacturer": "The Uni community",
     "url": "https://github.com/stenokeyboards/The_Uni",
-    "maintainer": "qmk",
+    "maintainer": "SALhik",
     "usb": {
         "vid": "0x2353",
         "pid": "0x0001",
-        "device_version": "2.1.0"
+        "device_version": "3.0.0"
     },
     "host": {
         "default": {
