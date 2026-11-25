@@ -26,7 +26,9 @@ BOARD_OVERRIDES = {'PICO_XOSC_STARTUP_DELAY_MULTIPLIER': 64,
 EEPROM_BASE = 0x10FFE000
 FLASH_END = 0x11000000
 XOSC_STARTUP_DELAY = 3008
+XOSC_STARTUP_REGISTER = 0x4002400C  # XOSC_BASE + STARTUP offset (RP2040 datasheet 2.16.7)
 IDENTITY_MAGIC = 0x554E4942
+HARDWARE_REVISION = 'B'
 
 
 def digest(path):
@@ -40,6 +42,11 @@ def require(condition, message):
 
 def output(args, cwd=None):
     return subprocess.check_output(args, cwd=cwd, text=True).strip()
+
+
+def require_clean(path, what):
+    clean = subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--'], cwd=path).returncode == 0
+    require(clean, f'{what} at {path} has uncommitted changes; use a clean checkout')
 
 
 def keys(path):
@@ -111,6 +118,42 @@ def flash_image(path):
     return read
 
 
+def xosc_startup_delay(elf):
+    """Evaluate the compiled SDK xosc_init up to its STARTUP register store.
+
+    The identity block only shows what uni_kb2040.c saw; this reads the value
+    the Pico SDK itself programs. Only the straight-line constant arithmetic
+    GCC emits for it is understood; anything else fails closed.
+    """
+    listing = output(['arm-none-eabi-objdump', '-d', '--disassemble=xosc_init', str(elf)])
+    rows = [line.split('\t') for line in listing.splitlines() if re.match(r'\s*[0-9a-f]+:\t', line)]
+    words = {int(r[0].strip(' :'), 16): int(r[3], 16) for r in rows if len(r) > 3 and r[2] == '.word'}
+    regs = {}
+    known = lambda r: r in regs
+    imm = lambda text: int(text.lstrip('#'), 0) if text.startswith('#') else None
+    for row in rows:
+        op, args, comment = row[2], row[3] if len(row) > 3 else '', row[4] if len(row) > 4 else ''
+        a = [x.strip() for x in args.replace('[', '').replace(']', '').split(',')]
+        if op == 'movs' and len(a) == 2 and imm(a[1]) is not None:
+            regs[a[0]] = imm(a[1])
+        elif op == 'lsls' and len(a) == 3 and known(a[1]) and imm(a[2]) is not None:
+            regs[a[0]] = (regs[a[1]] << imm(a[2])) & 0xFFFFFFFF
+        elif op == 'adds' and len(a) == 2 and known(a[0]) and imm(a[1]) is not None:
+            regs[a[0]] = (regs[a[0]] + imm(a[1])) & 0xFFFFFFFF
+        elif op == 'ldr' and a[1] == 'pc':
+            regs[a[0]] = words[int(re.search(r'\(([0-9a-f]+)', comment).group(1), 16)]
+        elif op == 'str':
+            offset = imm(a[2]) if len(a) == 3 else 0
+            if known(a[1]) and offset is not None and regs[a[1]] + offset == XOSC_STARTUP_REGISTER:
+                require(known(a[0]), 'xosc_init writes an unresolved STARTUP value')
+                return regs[a[0]]
+        elif op.startswith('b') or op in ('.word', 'pop'):
+            break
+        else:
+            regs.pop(a[0], None)
+    raise ValueError('Could not find the XOSC STARTUP store in xosc_init')
+
+
 def check_board_image(elf, uf2, boot2):
     """Read the linked flash model and the compiled board constants out of the shipped image."""
     symbols = {}
@@ -128,9 +171,12 @@ def check_board_image(elf, uf2, boot2):
     require(eeprom == EEPROM_BASE, f'Wear-levelling base is {eeprom:#x}, expected {EEPROM_BASE:#x}')
     require(multiplier == BOARD_OVERRIDES['PICO_XOSC_STARTUP_DELAY_MULTIPLIER'], 'Compiled crystal multiplier differs')
     require(delay == XOSC_STARTUP_DELAY, f'Compiled crystal startup delay is {delay}, expected {XOSC_STARTUP_DELAY}')
+    sdk_delay = xosc_startup_delay(elf)
+    require(sdk_delay == XOSC_STARTUP_DELAY, f'SDK xosc_init programs STARTUP = {sdk_delay}, expected {XOSC_STARTUP_DELAY}')
     require(read(0x10000000, 256) == boot2, 'Stage-2 boot loader differs from the pinned W25Q image')
     return {'flash_region_end': hex(FLASH_END), 'flash_size_bytes': flash_bytes, 'eeprom_base': hex(eeprom),
             'xosc_startup_delay_multiplier': multiplier, 'xosc_startup_delay': delay,
+            'xosc_init_startup_delay': sdk_delay,
             'stage2_sha256': hashlib.sha256(boot2).hexdigest()}
 
 
@@ -156,7 +202,7 @@ def main():
     qmk = args.qmk_dir.resolve()
     provenance = json.loads((FIRMWARE / 'upstream.json').read_text())
     require(output(['git', 'rev-parse', 'HEAD'], qmk) == provenance['qmk_commit'], 'Wrong QMK revision')
-    subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--'], cwd=qmk, check=True)
+    require_clean(qmk, 'QMK checkout')
     # Only the libraries needed for these RP2040 builds must be initialized.
     submodules = {}
     for name in ('chibios', 'chibios-contrib', 'pico-sdk', 'printf'):
@@ -164,7 +210,7 @@ def main():
         expected = output(['git', 'ls-tree', 'HEAD', rel], qmk).split()[2]
         actual = output(['git', 'rev-parse', 'HEAD'], qmk / rel)
         require(actual == expected, f'Wrong {rel} revision')
-        subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--'], cwd=qmk / rel, check=True)
+        require_clean(qmk / rel, f'QMK submodule {rel}')
         submodules[rel] = actual
     upstream = qmk / 'keyboards/stenokeyboards/the_uni'
     for name, sha in provenance['upstream_source_sha256'].items():
@@ -194,7 +240,9 @@ def main():
     reports.mkdir(parents=True, exist_ok=True)
     manifest = {'qmk_commit': provenance['qmk_commit'], 'upstream_keyboard': provenance['upstream_keyboard'],
                 'compiler': output(['arm-none-eabi-gcc', '--version']).splitlines()[0],
-                'submodules': submodules, 'hardware_tested': False, 'board': board, 'files': {}, 'source_sha256': {}}
+                'submodules': submodules, 'hardware_revision': HARDWARE_REVISION,
+                'device_version': ours['usb']['device_version'], 'hardware_tested': False, 'board': board,
+                'files': {}, 'source_sha256': {}}
     from test_firmware import run as test_firmware
     with patched_qmk(qmk):
         fault_tests = test_firmware(qmk)

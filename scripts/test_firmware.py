@@ -106,7 +106,7 @@ int main(void) {
 #define USB_ENDPOINT_IN_PLOVER_HID 0
 #define TIME_IMMEDIATE 0
 #define MSG_OK 0
-static int locked, state=USB_ACTIVE, reserves, posts;
+static int locked, state=USB_ACTIVE, reserves, posts, reserve_result=MSG_OK;
 typedef struct {bool suspended, full;uint8_t *ptr;uint8_t storage[9];} output_buffers_queue_t;
 typedef struct {struct {void *usbp;} config;output_buffers_queue_t obqueue;} usb_endpoint_in_t;
 usb_endpoint_in_t usb_endpoints_in[1];
@@ -114,7 +114,7 @@ static void osalSysLock(void){assert(!locked);locked=1;}
 static void osalSysUnlock(void){assert(locked);locked=0;}
 static int usbGetDriverStateI(void *p){(void)p;assert(locked);return state;}
 static bool obqIsFullI(output_buffers_queue_t *q){assert(locked);return q->full;}
-static int obqGetEmptyBufferTimeoutS(output_buffers_queue_t *q,int t){assert(locked && t==0);reserves++;q->ptr=q->storage;return 0;}
+static int obqGetEmptyBufferTimeoutS(output_buffers_queue_t *q,int t){assert(locked && t==0);reserves++;if(reserve_result!=MSG_OK)return reserve_result;q->ptr=q->storage;return MSG_OK;}
 static void obqPostFullBufferS(output_buffers_queue_t *q,size_t n){assert(locked && n==9);posts++;q->ptr=0;q->full=true;}
 #include "transport.c"
 int main(void){
@@ -127,7 +127,12 @@ int main(void){
  for(int i=0;i<100;i++)assert(!host_plover_hid_try_send(&r));
  assert(!locked && reserves==1 && posts==1 && q->storage[1]==128);
  q->full=false;assert(host_plover_hid_try_send(&r));assert(q->storage[1]==0);
- puts("ChibiOS sender inactive/suspended/full retry without queue reset: PASS");
+ // A buffer request can fail without the queue reporting full, e.g. MSG_RESET
+ // when a suspend resets the queue; the report must stay unsent and retryable.
+ int before=posts; q->full=false; reserve_result=-2;
+ assert(!host_plover_hid_try_send(&r));assert(!locked && posts==before);
+ reserve_result=MSG_OK;assert(host_plover_hid_try_send(&r));assert(!locked && posts==before+1);
+ puts("ChibiOS sender inactive/suspended/full/reset-reservation retry without queue reset: PASS");
 }
 ''')
         # Compile the actual ChibiOS event queue and task dispatcher, isolating
