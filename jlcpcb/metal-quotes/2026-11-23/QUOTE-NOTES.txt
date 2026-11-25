@@ -1,0 +1,65 @@
+UNI V2 METAL PLATE QUOTE FILES — 2026-11-23
+
+PURPOSE
+Price comparison only: CNC machining and sheet-metal/laser cutting. These
+are geometry exports, not an approved metal manufacturing release.
+No source PCB design or existing fabrication package was changed.
+
+UPLOAD
+CNC: upload each STEP as a separate part, with its identically named DXF
+as the accompanying 2D profile. The per-part ZIPs contain these two files.
+Sheet metal: JLCCNC also requires a STEP; attach the matching DXF.
+Other laser-cutting vendors may accept the DXF alone. DXF units are mm,
+scale 1:1. The DXFs are profiles, not dimensioned engineering drawings.
+The combined upload ZIP contains the two STEP/DXF pairs only.
+
+FILES AND QUOTE BASELINE
+uni-back-plate-1p6mm: 1.6 mm finished thickness, six 2.2 mm plain through
+mounting holes; no threads, countersinks, artwork or engraving.
+uni-mx-gpro-switch-plate-1p6mm: 1.6 mm finished thickness, six 2.2 mm
+plain through mounting holes and 28 nominal 14 x 14 mm switch openings;
+no threads, countersinks, artwork or engraving.
+Both overall envelopes: 247.65 x 76.20 mm.
+
+SOURCE AND CONVERSION
+STEP profiles exported with KiCad 10.0.6 from the current revision-A
+Case/backplate/back-plate.kicad_pcb and
+Case/switchplate/MX-Choc/mx-choc-plate.kicad_pcb.
+The KiCad dielectric-only body is thinner than nominal finished PCB
+thickness. Its planar face was re-extruded to exactly 1.6 mm for the metal
+quote solids, using FreeCAD 1.1.4. All planar geometry was retained.
+DXFs copied from the current jlcpcb/prototype exports, including the
+six mounting-hole circles. CAD kernel checks confirm one valid solid per
+STEP, exact finished thickness, six holes matching the DXF positions,
+28 square switch openings, and the mirrored backplate mounting pattern.
+The backplate must be flipped during assembly to match the carrier.
+
+QUOTE SETTINGS
+Use the same material, quantity and finish when comparing processes.
+For example, compare plain aluminium with no cosmetic finish at quantities
+1 and 5, where those options are offered. Supplier stock thickness may
+differ; ask for a separate quote rather than silently changing thickness.
+No PCBA, silkscreen, engraving, tapping or countersinking is included.
+
+FIT AND MANUFACTURABILITY BEFORE ORDERING
+The switch openings retain nominal sharp internal corners from the source.
+A milling cutter leaves a radius: obtain the supplier's proposed radius
+and any relief/tooling changes before accepting a CNC production quote.
+Do not accept arbitrary enlargement of the 14 x 14 mm openings.
+The 1.6 mm switch-plate baseline follows the existing PCB design; it is
+not evidence of Gateron G Pro clip fit in metal. Verify finished thickness,
+cutting tolerance, burrs and corner geometry against an actual switch.
+Request deburred edges; avoid changing clip engagement edges without review.
+Metal plates require assembly clearance and grounding/insulation review.
+
+SUPPLIER REMARK (CHINESE)
+仅用于金属键盘板件询价。单位为毫米，成品厚度 1.6 mm。
+6 个安装孔均为直径 2.2 mm 的普通通孔，不攻牙、不沉头，不含图案加工。
+定位板另有 28 个名义尺寸为 14 x 14 mm 的开关开孔。
+开关开孔内角在模型中为直角；如采用 CNC 铣削，请说明可实现的内角
+圆角半径及加工方案后报价，勿擅自扩大开孔或更改厚度。实际生产前
+需确认佳达隆 G Pro 轴的卡扣装配及边缘去毛刺要求。
+
+JLC REFERENCES
+https://jlccnc.com/help/article/cnc-machining-ordering-guidelines
+https://jlccnc.com/help/article/sheet-metal-fabrication-file-requirements
