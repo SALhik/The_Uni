@@ -1,6 +1,6 @@
 # KB2040 firmware (rev A, Adafruit KB2040 module)
 
-**Frozen snapshot of rev A (`device_version` 2.1.0), restored unchanged from commit `2f6d630`.** The sources, UF2 files and `builds/manifest.json` here are byte-identical to that commit. Use this folder when the carrier takes an Adafruit KB2040 module. For the rev B carrier with the RP2040 on the PCB, use [../rp2040/](../rp2040/README.md); do not flash those images to a KB2040.
+**Rev A firmware (`device_version` 2.1.0).** The sources are unchanged from commit `2f6d630`; the UF2 files and `builds/manifest.json` were rebuilt on QMK `261e936c` (see [Rebuild](#rebuild)) to pick up the USB control-transfer buffer fix. Use this folder when the carrier takes an Adafruit KB2040 module. For the rev B carrier with the RP2040 on the PCB, use [../rp2040/](../rp2040/README.md); do not flash those images to a KB2040.
 
 Use `uni_kb2040/`, an adaptation of the upstream Uni v4 QMK definition for this PCB. The v4 key assignments and recovery settings are retained with this board's KB2040 GPIO mapping, per-key debounce, and a pinned QMK HID reliability patch. See the [comparison and rationale](../../docs/firmware-comparison.md) and [pinned upstream sources](../upstream.json). These are independent builds, not official StenoKeyboards releases.
 
@@ -52,9 +52,7 @@ The definition uses native GPIO names, `COL2ROW`, 5 ms symmetric per-key debounc
 
 ## Rebuild
 
-`scripts/build_firmware.py` now builds only the rev B firmware in `../rp2040/`. To reproduce this rev A snapshot, check out commit `2f6d630` in a separate worktree (`git worktree add ../uni-rev-a 2f6d630`) and run the commands below there; its script and layout are the ones that produced these images. The rest of this section describes that commit.
-
-Install QMK's build prerequisites and an ARM embedded toolchain with newlib. These binaries were built with Arm GNU 14.3.Rel1 (`arm-gnu-toolchain-14.3.rel1`) and QMK commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`; Homebrew's bare `arm-none-eabi-gcc` lacks the C library headers and cannot build QMK.
+Install QMK's build prerequisites and an ARM embedded toolchain with newlib. These binaries were built with Arm GNU 14.3.Rel1 (`arm-gnu-toolchain-14.3.rel1`) and QMK commit `261e936c14c7b732a2fd6c9bd2a5ac4f405a987f`; Homebrew's bare `arm-none-eabi-gcc` lacks the C library headers and cannot build QMK.
 
 In a separate QMK checkout at that commit:
 
@@ -66,14 +64,16 @@ With `qmk` and the ARM toolchain on your PATH, run from this repository:
 
 ```sh
 python3 scripts/check_design.py
-python3 scripts/build_firmware.py --qmk-dir /path/to/qmk_firmware
+python3 scripts/build_firmware.py --qmk-dir /path/to/qmk_firmware --revision A
 ```
+
+Without `--revision` the script builds rev B. Rev A build logs are `reports/firmware-comparison/build-kb2040-*.log`.
 
 The build script verifies the pinned upstream sources and key assignments, checks that `config.h` is the upstream recovery configuration plus exactly the KB2040 overrides and that each override equals the pinned SDK's `boards/adafruit_kb2040.h`, copies the definition into the checkout's dedicated `keyboards/uni_kb2040/` directory (replacing its previous contents), temporarily applies the pinned patch and runs fault-injection tests, and clean-builds all four variants. For each image it checks the protocol symbols and every UF2 block, requires the ELF's linked flash region to end at `0x10800000`, reads the board identity words back out of the published UF2 (8 MiB flash, EEPROM base `0x107FE000`, crystal multiplier 64, start-up delay 3008), and requires the first 256 bytes to equal the pinned W25Q stage-2 loader. Only then does it update the builds and manifest. It restores the upstream patched files on completion or failure and refuses a dirty checkout or a tracked QMK keyboard. The patch is required: copying only the keyboard directory does not include the HID fix. Build logs are in `reports/firmware-comparison/`.
 
 The HID queue preserves 64 pending transitions across short backpressure. Overflow and USB session changes discard stale pending history and synchronize current state. A session event dropped because the 16-entry USB event queue was full still forces one resynchronization through an interrupt-safe latch, and dropped events are counted. This prevents a forgotten final release but cannot preserve every stroke through a long stall/disconnect; inspect Plover output after recovery. See the [queue policy](../patches/README.md).
 
-No `CONVERT_TO` option is needed for this native definition. Preserve the original GPL notices when redistributing firmware. QMK and its dependencies retain their upstream licenses; source for the bundled QMK build is available at the pinned [QMK revision](https://github.com/qmk/qmk_firmware/tree/08c662f286ddfd12a985f57b584b02eca5af0ae6).
+No `CONVERT_TO` option is needed for this native definition. Preserve the original GPL notices when redistributing firmware. QMK and its dependencies retain their upstream licenses; source for the bundled QMK build is available at the pinned [QMK revision](https://github.com/qmk/qmk_firmware/tree/261e936c14c7b732a2fd6c9bd2a5ac4f405a987f).
 
 Before relying on the keyboard, test all 28 individual keys with the QWERTY build, simultaneous chords, release/debounce behavior, Plover HID and Gemini PR output in Plover, USB reconnect and both bootloader recovery methods. After replacing an earlier build, use Bootmagic once if you need to clear saved settings and restore the defaults.
 

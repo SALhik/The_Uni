@@ -47,7 +47,7 @@ The definition uses native GPIO names, `COL2ROW`, 5 ms symmetric per-key debounc
 
 ## Rebuild
 
-Install QMK's build prerequisites and an ARM embedded toolchain with newlib. These binaries were built with Arm GNU 14.3.Rel1 (`arm-gnu-toolchain-14.3.rel1`) and QMK commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`; Homebrew's bare `arm-none-eabi-gcc` lacks the C library headers and cannot build QMK.
+Install QMK's build prerequisites and an ARM embedded toolchain with newlib. These binaries were built with Arm GNU 14.3.Rel1 (`arm-gnu-toolchain-14.3.rel1`) and QMK commit `261e936c14c7b732a2fd6c9bd2a5ac4f405a987f`; Homebrew's bare `arm-none-eabi-gcc` lacks the C library headers and cannot build QMK.
 
 In a separate QMK checkout at that commit:
 
@@ -64,9 +64,11 @@ python3 scripts/build_firmware.py --qmk-dir /path/to/qmk_firmware
 
 The build script verifies the pinned upstream sources and key assignments, checks that `config.h` is the upstream recovery configuration plus exactly the rev B board overrides with their expected values, copies the definition into the checkout's dedicated `keyboards/uni_kb2040/` directory (replacing its previous contents), temporarily applies the pinned patch and runs fault-injection tests, and clean-builds all four variants. For each image it checks the protocol symbols and every UF2 block, requires the ELF's linked flash region to end at `0x11000000`, reads the board identity words back out of the published UF2 (16 MiB flash, EEPROM base `0x10FFE000`, crystal multiplier 64, start-up delay 3008), and requires the first 256 bytes to equal the pinned W25Q stage-2 loader. Only then does it update the builds and manifest. It restores the upstream patched files on completion or failure and refuses a dirty checkout or a tracked QMK keyboard. The patch is required: copying only the keyboard directory does not include the HID fix. Build logs are in `reports/firmware-comparison/`.
 
+The pin moved from `08c662f2` to `261e936c` to pick up QMK PR #26570 (`ec8a1b654`, "Fix ChibiOS control OUT buffer sizing"). The RP2040 USB driver copies a whole control packet into the EP0 OUT buffer, and the older `usb_main.c` handed it a 2-byte buffer for HID `SET_REPORT` (keyboard LEDs) and a 7-byte one for CDC `SET_LINE_CODING` (the Gemini PR serial port), so a longer packet overran adjacent `.bss`. The upstream Uni sources, the four ChibiOS/Pico SDK submodule revisions and the HID patch are unchanged by the move. The rev A firmware in `../kb2040/` was rebuilt on the same commit. Plover 5.4.2 itself needed no firmware change: its release notes contain no HID protocol changes.
+
 The HID queue preserves 64 pending transitions across short backpressure. Overflow and USB session changes discard stale pending history and synchronize current state. A session event dropped because the 16-entry USB event queue was full still forces one resynchronization through an interrupt-safe latch, and dropped events are counted. This prevents a forgotten final release but cannot preserve every stroke through a long stall/disconnect; inspect Plover output after recovery. See the [queue policy](../patches/README.md).
 
-No `CONVERT_TO` option is needed for this native definition. Preserve the original GPL notices when redistributing firmware. QMK and its dependencies retain their upstream licenses; source for the bundled QMK build is available at the pinned [QMK revision](https://github.com/qmk/qmk_firmware/tree/08c662f286ddfd12a985f57b584b02eca5af0ae6).
+No `CONVERT_TO` option is needed for this native definition. Preserve the original GPL notices when redistributing firmware. QMK and its dependencies retain their upstream licenses; source for the bundled QMK build is available at the pinned [QMK revision](https://github.com/qmk/qmk_firmware/tree/261e936c14c7b732a2fd6c9bd2a5ac4f405a987f).
 
 Before relying on the keyboard, test all 28 individual keys with the QWERTY build, simultaneous chords, release/debounce behavior, Plover HID and Gemini PR output in Plover, USB reconnect and both bootloader recovery methods. After replacing an earlier build, use Bootmagic once if you need to clear saved settings and restore the defaults.
 

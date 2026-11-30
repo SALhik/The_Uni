@@ -4,7 +4,7 @@ Two independent firmware sets, one per hardware revision. Pick the folder that m
 
 | Folder | Hardware | `device_version` | Flash / settings base | Status |
 | --- | --- | --- | --- | --- |
-| [kb2040/](kb2040/README.md) | Rev A: Adafruit KB2040 module on the carrier | 2.1.0 | 8 MiB, `0x107FE000` | Frozen snapshot restored from `2f6d630`; not rebuilt by the current scripts |
+| [kb2040/](kb2040/README.md) | Rev A: Adafruit KB2040 module on the carrier | 2.1.0 | 8 MiB, `0x107FE000` | Current; rebuilt by `scripts/build_firmware.py --revision A` |
 | [rp2040/](rp2040/README.md) | Rev B: on-board RP2040 and 16 MiB W25Q128JV | 3.0.0 | 16 MiB, `0x10FFE000` | Current; rebuilt by `scripts/build_firmware.py` |
 
 Both are compiled prototype builds that have **not been tested on hardware** (`hardware_tested: false`).

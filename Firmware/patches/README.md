@@ -1,7 +1,7 @@
 # Pinned QMK patch
 
 `plover-hid-reliable-queue.patch` applies only to QMK commit
-`08c662f286ddfd12a985f57b584b02eca5af0ae6` and is qualified by the build script
+`261e936c14c7b732a2fd6c9bd2a5ac4f405a987f` and is qualified by the build script
 for the Uni KB2040 / ChibiOS target. Do not apply it as a general transport fix
 for other QMK platforms: the new weak transport hook returns failure until a
 platform implements queue acceptance.
