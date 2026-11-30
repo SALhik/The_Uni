@@ -38,9 +38,9 @@ No DRC exclusions were added, and no failing rule was disabled. The new minimum 
 | Logical matrix, rails, reset and unused pins | Pass |
 | Firmware GPIO map and 28 matrix positions | Pass |
 | Assembly references, positions, rotations and side | Pass; 29 parts |
-| Gemini PR, Plover HID and QWERTY firmware | See current three-build verification and hashes in `Firmware/builds/manifest.json` |
+| Gemini PR, Plover HID and QWERTY firmware | See current three-build verification and hashes in `Firmware/kb2040/builds/manifest.json` |
 
-Original hardware-fix evidence is in [reports/fixes](../reports/fixes/); current firmware build logs and the repeated GPIO/matrix audit are in [reports/firmware-comparison](../reports/firmware-comparison/). Firmware hashes, exact QMK commit and compiler version are in [Firmware/builds/manifest.json](../Firmware/builds/manifest.json). The fabrication manifest fingerprints every exported board, the main schematic/project, and local libraries.
+Original hardware-fix evidence is in [reports/fixes](../reports/fixes/); current firmware build logs and the repeated GPIO/matrix audit are in [reports/firmware-comparison](../reports/firmware-comparison/). Firmware hashes, exact QMK commit and compiler version are in [Firmware/kb2040/builds/manifest.json](../Firmware/kb2040/builds/manifest.json). The fabrication manifest fingerprints every exported board, the main schematic/project, and local libraries.
 
 ## Remaining physical work
 

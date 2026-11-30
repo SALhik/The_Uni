@@ -44,8 +44,8 @@ The review covered:
 - custom footprints under [`uni-footprints.pretty/`](../uni-footprints.pretty/)
 - plate, backplate, and enclosure sources under [`Case/`](../Case/)
 - fabrication and assembly outputs under [`jlcpcb/prototype/`](../jlcpcb/prototype/)
-- the KB2040 QMK target under [`Firmware/uni_kb2040/`](../Firmware/uni_kb2040/)
-- generated firmware under [`Firmware/builds/`](../Firmware/builds/)
+- the KB2040 QMK target under [`Firmware/kb2040/uni_kb2040/`](../Firmware/kb2040/uni_kb2040/)
+- generated firmware under [`Firmware/kb2040/builds/`](../Firmware/kb2040/builds/)
 - build, design, manufacturing, and firmware checks under [`scripts/`](../scripts/)
 - current review, acceptance, and manufacturing documentation under [`docs/`](./)
 
@@ -83,7 +83,7 @@ These are important positive findings, but they do not waive the open items late
 - The pin map and `COL2ROW` direction agree with the schematic/netlist.
 - The HID chord path uses a 5 ms deferred action, and the current host-side functional tests pass.
 - Source, build-script, and UF2 hashes agree with the current firmware manifest.
-- Double-tap reset bootloader entry is enabled in [`Firmware/uni_kb2040/config.h`](../Firmware/uni_kb2040/config.h).
+- Double-tap reset bootloader entry is enabled in [`Firmware/kb2040/uni_kb2040/config.h`](../Firmware/kb2040/uni_kb2040/config.h).
 
 ## 5. Prioritized findings
 
@@ -93,7 +93,7 @@ These are important positive findings, but they do not waive the open items late
 **Status:** confirmed  
 **Evidence:**
 
-- [`Firmware/uni_kb2040/rules.mk`](../Firmware/uni_kb2040/rules.mk) selects `BOARD = GENERIC_RP_RP2040`.
+- [`Firmware/kb2040/uni_kb2040/rules.mk`](../Firmware/kb2040/uni_kb2040/rules.mk) selects `BOARD = GENERIC_RP_RP2040`.
 - The pinned generic Pico SDK board configuration models 2 MiB of flash and leaves the crystal-startup multiplier at 1.
 - The official `adafruit_kb2040.h` definition specifies `PICO_XOSC_STARTUP_DELAY_MULTIPLIER 64`, explaining that some KB2040 samples start slowly, and specifies 8 MiB flash.
 - Inspection of all four current UF2 variants found the compiled crystal-delay literal `47`, corresponding to multiplier 1. In a diagnostic ELF, `xosc_init` loads `0x2f` at address `0x1000666c`.
@@ -378,7 +378,7 @@ Create a controlled top-level electromechanical BOM/AVL containing manufacturer,
 **Status:** confirmed documentation gap  
 **Evidence:**
 
-- [`Firmware/uni_kb2040/keyboard.json`](../Firmware/uni_kb2040/keyboard.json) uses USB VID/PID `0x2353:0x0001`.
+- [`Firmware/kb2040/uni_kb2040/keyboard.json`](../Firmware/kb2040/uni_kb2040/keyboard.json) uses USB VID/PID `0x2353:0x0001`.
 - The same identity is used by legacy local firmware, but the repository does not contain an authorization, allocation, or uniqueness record for the production product.
 - Multiple firmware personalities can therefore present the same base device identity unless product/version/interface descriptors are managed carefully.
 
@@ -440,7 +440,7 @@ Replace the metadata/footprint identity with an M2/2.2 mm NPTH part, regenerate 
 **Status:** confirmed  
 **Evidence:**
 
-- [`Firmware/builds/manifest.json`](../Firmware/builds/manifest.json) records `"hardware_tested": false`.
+- [`Firmware/kb2040/builds/manifest.json`](../Firmware/kb2040/builds/manifest.json) records `"hardware_tested": false`.
 - Host-side tests validate selected logic but cannot validate crystal startup, USB electrical behavior, flash persistence under power loss, physical matrix timing, or recovery paths.
 
 **Risk:**

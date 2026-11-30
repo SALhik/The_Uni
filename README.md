@@ -24,7 +24,7 @@ Project symbol definitions are in `uni-symbols.kicad_sym`; library paths use `${
 | `schematic.pdf` | Schematic reference drawing; `.kicad_sch` is authoritative |
 | `uni-symbols.kicad_sym`, `uni-footprints.pretty/` | Project-owned libraries |
 | `Case/` | Checked plate sources and assembly-clearance guidance |
-| `Firmware/` | QMK source (`uni_kb2040/`, historical name), UF2 builds, and historical AVR files |
+| `Firmware/` | `kb2040/` (rev A, Adafruit KB2040 module) and `rp2040/` (rev B, on-board RP2040), each with QMK source (`uni_kb2040/`, historical name) and UF2 builds; shared patches; historical AVR files |
 | `jlcpcb/` | Rev B order package in `rev-b/`; rev A package in `prototype/`; legacy exports retained separately |
 | `reports/fixes/` | Current ERC, DRC, manufacturing and connectivity evidence from the last export |
 | `reports/pcb-review/` | Historical pre-fix review evidence |
@@ -51,7 +51,7 @@ The board uses 28 switches, 28 SOD-123 diodes and an on-board RP2040 circuit, al
 
 The approved part numbers and LCSC codes are in [`jlcpcb/assembly/approved-parts.json`](jlcpcb/assembly/approved-parts.json). Order the board fully assembled on the bottom side, then solder only the 28 key switches from the top. Before first USB power, measure `3V3` and `5V` to `GND` unpowered at the test pads and power up current-limited.
 
-The matrix is 3 x 11, with six populated positions in the third row and `COL2ROW` diode orientation. The RP2040 GPIO assignment is unchanged from rev A, so the matrix firmware is unchanged; see [Firmware/README.md](Firmware/README.md).
+The matrix is 3 x 11, with six populated positions in the third row and `COL2ROW` diode orientation. The RP2040 GPIO assignment is unchanged from rev A, so the matrix firmware is unchanged; see [Firmware/README.md](Firmware/README.md) for both firmware sets and how to flash them.
 
 ## Repeat the checks
 

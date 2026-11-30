@@ -2,7 +2,7 @@
 
 > **Superseded historical record.** Not release authority: its geometry, firmware and package statements predate the [2026-09-22 design review](uni-v2-design-review-2026-09-22.md) fixes. Current state: [resolution record](uni-v2-design-review-2026-09-22-resolution.md), [acceptance guide](uni-v2-kb2040-hardware-test-and-acceptance.md) and `jlcpcb/prototype/manifest.json`.
 
-This implements the six findings in the [September 21 review](review-2026-09-21.md). Fabrication outputs are in `jlcpcb/prototype/`; firmware version **2.0.2** is in `Firmware/builds/`. These remain prototype releases requiring physical acceptance.
+This implements the six findings in the [September 21 review](review-2026-09-21.md). Fabrication outputs are in `jlcpcb/prototype/`; firmware version **2.0.2** is in `Firmware/kb2040/builds/`. These remain prototype releases requiring physical acceptance.
 
 | Finding | Implemented change | Verification |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ The build script temporarily applies the patch to a clean pinned QMK checkout, r
 - Independent audit: 50 nets, 138 logical pins, 28 matrix positions, and 29 exact assembly parts pass.
 - Seven Python regression tests cover approved parts, malformed supplier data, PCB part mismatch, the old slot/M4 hole regressions, stale-output exclusion and publishing rollback.
 - Actual per-key debounce, patched Plover C and the ChibiOS sender pass host fault injection. These are deterministic stubs, not a USB bus or RP2040 hardware simulation.
-- Four clean RP2040 builds, UF2 block/flash checks, protocol symbols, patch/test provenance and per-key debounce checks pass. Current hashes: `Firmware/builds/manifest.json`.
+- Four clean RP2040 builds, UF2 block/flash checks, protocol symbols, patch/test provenance and per-key debounce checks pass. Current hashes: `Firmware/kb2040/builds/manifest.json`.
 - Fresh Gerbers, separated PTH/NPTH drills, plate DXFs, BOM/POS and ZIPs generated. Current source/output hashes: `jlcpcb/prototype/manifest.json`.
 
 Final aggregate verification is recorded in [verification.json](../reports/review-fixes-2026-09-22/verification.json): 27 fabrication source hashes, 62 output hashes, 13 firmware source hashes and four UF2 hashes match. All 390 routed track segments and 14 vias remain unchanged; ground zones were refilled around the revised holes. The temporary QMK checkout is restored to its original tracked source state.

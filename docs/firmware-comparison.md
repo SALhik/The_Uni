@@ -4,7 +4,7 @@ Use the adapted Uni v4 QMK source as the maintained base for this PCB. It improv
 
 ## What was compared
 
-The earlier `Firmware/uni_kb2040` definition was compared against `keyboards/stenokeyboards/the_uni/rp_2040` and its inherited Uni keymaps at QMK commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`. This is the same QMK revision used for our earlier builds, allowing a source comparison without conflating changes in QMK itself.
+The earlier `Firmware/kb2040/uni_kb2040` definition was compared against `keyboards/stenokeyboards/the_uni/rp_2040` and its inherited Uni keymaps at QMK commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`. This is the same QMK revision used for our earlier builds, allowing a source comparison without conflating changes in QMK itself.
 
 The manufacturer's [download repository](https://github.com/petercpark/stenokeyboards-firmware) was inspected at `5c48c493819b1e41ce7ceae1519e6b4e8be105c9`. It supplies v4 default, QWERTY, utility-belt and HID binaries and directs source builds to QMK. Those distributed binaries do not establish which exact QMK revision and build settings produced them. This report compares the identified upstream source, not a reconstructed or hardware-tested equivalent of every manufacturer's binary.
 
@@ -26,7 +26,7 @@ The manufacturer's [download repository](https://github.com/petercpark/stenokeyb
 | QWERTY USB interfaces | Steno disabled | Board-wide steno setting is inherited | Steno disabled for the dedicated diagnostic build |
 | Utility belt / embedded translation | Not supplied | Separate offerings | Not included in these four builds |
 
-Matching v4's physical pins would require a hardware change because the KB2040 does not expose all of them. There is no need to change the PCB to use its logical layout or the QMK engine. The adapted firmware keeps the existing independent board identity and USB VID/PID, with device version `3.0.0` for the rev B on-board RP2040 carrier (rev A, the KB2040 module, used `2.1.0`). It uses generic RP2040 support with native GPIO names, the default Winbond W25Q stage-2 boot loader, and board overrides the generic board omits (64x crystal start-up, 16 MiB flash); see [the firmware README](../Firmware/README.md#board-configuration-rev-b-on-board-rp2040).
+Matching v4's physical pins would require a hardware change because the KB2040 does not expose all of them. There is no need to change the PCB to use its logical layout or the QMK engine. The adapted firmware keeps the existing independent board identity and USB VID/PID, with device version `3.0.0` for the rev B on-board RP2040 carrier (rev A, the KB2040 module, used `2.1.0`). It uses generic RP2040 support with native GPIO names, the default Winbond W25Q stage-2 boot loader, and board overrides the generic board omits (64x crystal start-up, 16 MiB flash); see [the firmware README](../Firmware/rp2040/README.md#board-configuration-rev-b-on-board-rp2040).
 
 The v4's runtime `steno_set_mode()` call assumes multiple serial protocols are compiled. Our Gemini-only build has no protocol to switch, so it omits that callback and uses QMK's Gemini default. The HID build also omits it and explicitly disables `STENO_ENABLE`: QMK makes serial steno and Plover HID mutually exclusive. The HID build now applies the [reviewed QMK patch](../Firmware/patches/README.md); Gemini PR's protocol implementation is unchanged.
 
@@ -41,7 +41,7 @@ Start physical testing with the QWERTY build, then use HID or Gemini PR accordin
 - [Source comparison](../reports/firmware-comparison/source-comparison.json) records equality of all 28 steno and QWERTY assignments, logical layout and diode direction before modification.
 - [Previous build manifest](../reports/firmware-comparison/previous-build-manifest.json) preserves the earlier source/binary fingerprints.
 - [Upstream provenance](../Firmware/upstream.json) pins the official QMK sources and their hashes.
-- [Current build manifest](../Firmware/builds/manifest.json) records all four clean builds, dependency revisions, source/binary fingerprints and protocol-symbol checks.
+- [Current (rev B) build manifest](../Firmware/rp2040/builds/manifest.json) and the [rev A manifest](../Firmware/kb2040/builds/manifest.json) record all four clean builds each, dependency revisions, source/binary fingerprints and protocol-symbol checks.
 - [Fresh design check](../reports/firmware-comparison/design-check/connectivity.json) verifies the firmware's GPIO and matrix mapping against the schematic/PCB audit.
 - `scripts/build_firmware.py` verifies key assignments and upstream configuration, selected protocol code in each ELF, all UF2 block headers, RP2040 family ID and flash address bounds. Host fault tests exercise debounce and HID queue behavior. These checks do not exercise live USB, electrical timing or physical switches.
 

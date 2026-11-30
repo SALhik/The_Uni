@@ -15,14 +15,14 @@ No controlled part-number/revision scheme existed anywhere in this repository be
 | Alps switch plate | `UNI2-PLATE-ALPS` | any mounting-pattern, courtyard, or thickness change |
 | Backplate | `UNI2-BACKPLATE` | any mounting-pattern, standoff-height, or thickness change |
 | Enclosure | `UNI2-ENCLOSURE` | any STL/print revision; no revision may be marked qualified until it passes the fit checks required by `docs/uni-v2-electromechanical-bom-and-stackup.md` (the existing full 3D-printed enclosure is explicitly unqualified per `Case/README.md`) |
-| Firmware image set | `UNI2-FW-<protocol>-<device_version>` | any change to `Firmware/uni_kb2040/` source, `keyboard.json` `usb.device_version`, or the pinned QMK/toolchain commit recorded in `Firmware/builds/manifest.json` |
+| Firmware image set | `UNI2-FW-<protocol>-<device_version>` | any change to `Firmware/rp2040/uni_kb2040/` source, `keyboard.json` `usb.device_version`, or the pinned QMK/toolchain commit recorded in `Firmware/rp2040/builds/manifest.json` |
 | Full assembly | `UNI2-ASSY-<carrier-rev>-<switch-family>-<fw-device_version>` | any change to a component of the assembly listed in the engineering-change rule in `docs/uni-v2-electromechanical-bom-and-stackup.md` |
 
 Carrier, plate, and backplate revisions are single uppercase letters starting at `A`. The carrier's revision letter is authoritative only as recorded in the `unisplit_orthosteno.kicad_pcb` title block and exported into `jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob` `GeneralSpecs.Revision`; the same rule applies to each plate's and the backplate's own `.kicad_pcb`/`-job.gbrjob` pair. At the time of the design review, `unisplit_orthosteno-job.gbrjob` recorded `"Revision": "rev?"` and `"Finish": "None"` (F-09). All four boards and the schematic now carry title blocks naming their part number, revision `A`, and compatible set; the regenerated carrier job file records `"Revision": "A"` and `"Finish": "ENIG"`, and the copper-free plates record `"Revision": "A"`. The rev B carrier package in `jlcpcb/rev-b/` records `"Revision": "B"` and `"Finish": "ENIG"` in `jlcpcb/rev-b/main/unisplit_orthosteno-job.gbrjob`; `jlcpcb/prototype/` remains the rev A package. A regenerated carrier `.gbrjob` with `Revision` equal to `"rev?"` or `Finish` equal to `"None"` is not release-controlled.
 
 ### Physical marking
 
-Each fabricated board carries its part number and revision in the exported title block. The rev B carrier additionally prints `UNI2-CARRIER REV B` and `MX / ALPS / CHOC PLATE SET REV A` on `B.Silkscreen`, a `TEST POINTS` legend with `GND 3V3 1V1 5V RST CLK DIO` labels at TP1-TP7, and `RST`/`BOOT` beside SW1/SW2. Rev A's module-orientation graphics (`KB2040 THIS FACE`, `NO PIN 24` and the front `KB2040 ON BACK FACE` instruction) were removed with the module footprint. The build identifier is the release tag recorded by the exporter (`git_describe` in the package `manifest.json`; `jlcpcb/rev-b/manifest.json` for rev B); it is marked on silkscreen only once a tag exists, because a commit cannot contain its own hash. Firmware images are identified by filename and the SHA-256 recorded in `Firmware/builds/manifest.json`, not by a physical mark.
+Each fabricated board carries its part number and revision in the exported title block. The rev B carrier additionally prints `UNI2-CARRIER REV B` and `MX / ALPS / CHOC PLATE SET REV A` on `B.Silkscreen`, a `TEST POINTS` legend with `GND 3V3 1V1 5V RST CLK DIO` labels at TP1-TP7, and `RST`/`BOOT` beside SW1/SW2. Rev A's module-orientation graphics (`KB2040 THIS FACE`, `NO PIN 24` and the front `KB2040 ON BACK FACE` instruction) were removed with the module footprint. The build identifier is the release tag recorded by the exporter (`git_describe` in the package `manifest.json`; `jlcpcb/rev-b/manifest.json` for rev B); it is marked on silkscreen only once a tag exists, because a commit cannot contain its own hash. Firmware images are identified by filename and the SHA-256 recorded in `Firmware/rp2040/builds/manifest.json`, not by a physical mark.
 
 ## Fabrication and order specification
 
@@ -41,9 +41,9 @@ Panel construction (rail width, breakaway tabs, global fiducial placement) is se
 
 ## USB identity
 
-`Firmware/uni_kb2040/keyboard.json` sets USB identity `vid: "0x2353"`, `pid: "0x0001"`, `device_version` `"3.0.0"` for rev B (on-board RP2040, 16 MiB flash); rev A used `"2.1.0"` after the KB2040 board-configuration fix (see `docs/uni-v2-design-review-2026-09-22.md` F-01), so a host can tell rev A and rev B firmware apart by `bcdDevice`. No serial-number string, and no explicit product/manufacturer descriptor override, is configured anywhere under `Firmware/uni_kb2040/`; QMK derives the USB Product and Manufacturer strings from `keyboard.json`'s `keyboard_name` ("The Uni RP2040" from rev B; "The Uni KB2040" for rev A) and `manufacturer` ("The Uni community") fields by default.
+`Firmware/rp2040/uni_kb2040/keyboard.json` sets USB identity `vid: "0x2353"`, `pid: "0x0001"`, `device_version` `"3.0.0"` for rev B (on-board RP2040, 16 MiB flash); rev A used `"2.1.0"` after the KB2040 board-configuration fix (see `docs/uni-v2-design-review-2026-09-22.md` F-01), so a host can tell rev A and rev B firmware apart by `bcdDevice`. No serial-number string, and no explicit product/manufacturer descriptor override, is configured anywhere under `Firmware/rp2040/uni_kb2040/`; QMK derives the USB Product and Manufacturer strings from `keyboard.json`'s `keyboard_name` ("The Uni RP2040" from rev B; "The Uni KB2040" for rev A) and `manufacturer` ("The Uni community") fields by default.
 
-This identity is **not** inherited from the upstream mainline QMK keyboard definition. The pinned upstream checkout at `/tmp/qmk_firmware/keyboards/stenokeyboards/the_uni/info.json` (commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`, the same commit recorded as `qmk_commit` in `Firmware/builds/manifest.json`) declares `vid: "0x9000"`, `pid: "0x0001"` for the upstream `stenokeyboards/the_uni` keyboard — a different VID from this repository's `0x2353`. The `0x2353:0x0001` identity instead matches this repository's own pre-existing legacy AVR firmware at `Firmware/legacy-avr/the_uni/config.h`, which defines `VENDOR_ID 0x2353`, `PRODUCT_ID 0x0001`, `DEVICE_VER 0x0001`, `MANUFACTURER stenokeyboards`. So `Firmware/uni_kb2040/keyboard.json` reuses this project's own legacy local identity, not an upstream-project or USB-IF-issued allocation record.
+This identity is **not** inherited from the upstream mainline QMK keyboard definition. The pinned upstream checkout at `/tmp/qmk_firmware/keyboards/stenokeyboards/the_uni/info.json` (commit `08c662f286ddfd12a985f57b584b02eca5af0ae6`, the same commit recorded as `qmk_commit` in `Firmware/rp2040/builds/manifest.json`) declares `vid: "0x9000"`, `pid: "0x0001"` for the upstream `stenokeyboards/the_uni` keyboard — a different VID from this repository's `0x2353`. The `0x2353:0x0001` identity instead matches this repository's own pre-existing legacy AVR firmware at `Firmware/legacy-avr/the_uni/config.h`, which defines `VENDOR_ID 0x2353`, `PRODUCT_ID 0x0001`, `DEVICE_VER 0x0001`, `MANUFACTURER stenokeyboards`. So `Firmware/rp2040/uni_kb2040/keyboard.json` reuses this project's own legacy local identity, not an upstream-project or USB-IF-issued allocation record.
 
 No allocation, authorization, or uniqueness record for VID `0x2353` exists anywhere in this repository. Shipping a KB2040-based product on this identity requires one of:
 
@@ -59,7 +59,7 @@ Once an identity is confirmed or reallocated, the release must fix and record:
 - **Product string**: stable across firmware personalities (Gemini PR / Plover HID / QWERTY / diagnostic) so the host does not see the device change identity when the UF2 changes; currently defaults to `keyboard.json` `keyboard_name`.
 - **Manufacturer string**: currently defaults to `keyboard.json` `manufacturer`.
 - **Serial number string**: not currently configured. A per-unit serial is required for the end-of-line record below and for host driver-cache disambiguation; add it to the QMK USB descriptor configuration as part of the same change that resolves the VID/PID decision.
-- **Interface descriptors**: must remain consistent across the four shipped UF2 variants (`uni_kb2040_default.uf2`, `uni_kb2040_hid.uf2`, `uni_kb2040_qwerty.uf2`, `uni_kb2040_diagnostic.uf2`, per `Firmware/builds/manifest.json`) so host-side driver binding does not depend on which personality is flashed.
+- **Interface descriptors**: must remain consistent across the four shipped UF2 variants (`uni_kb2040_default.uf2`, `uni_kb2040_hid.uf2`, `uni_kb2040_qwerty.uf2`, `uni_kb2040_diagnostic.uf2`, per `Firmware/rp2040/builds/manifest.json`) so host-side driver binding does not depend on which personality is flashed.
 - **Device-version descriptor**: `bcdDevice`, sourced from `keyboard.json` `usb.device_version` (`3.0.0` for rev B; `2.1.0` for rev A). Bump this on every firmware change that alters host-visible behavior, matching the release sequence in `docs/uni-v2-design-review-2026-09-22.md` F-01's recommended fix ("bump the device/build version").
 
 ### Coexistence test matrix
@@ -90,7 +90,7 @@ A release manifest whose recorded source hash for any tracked file does not matc
 
 ## Firmware release gate
 
-`Firmware/builds/manifest.json` currently records `"hardware_tested": false`. UF2 files under `Firmware/builds/` are not a production release while that field is `false`, regardless of how many host-side or file-based checks have passed (`docs/uni-v2-design-review-2026-09-22.md` F-15: "Users may interpret checked-in UF2 files as production-ready even though the repository explicitly records otherwise").
+`Firmware/rp2040/builds/manifest.json` and the rev A `Firmware/kb2040/builds/manifest.json` both currently record `"hardware_tested": false`. UF2 files under `Firmware/rp2040/builds/` are not a production release while that field is `false`, regardless of how many host-side or file-based checks have passed (`docs/uni-v2-design-review-2026-09-22.md` F-15: "Users may interpret checked-in UF2 files as production-ready even though the repository explicitly records otherwise").
 
 Flipping `hardware_tested` to `true` requires all of the following to be signed and recorded in the manifest, not merely completed informally:
 
@@ -99,10 +99,10 @@ Flipping `hardware_tested` to `true` requires all of the following to be signed 
 - the F-01 firmware/module-startup test matrix result (`docs/uni-v2-design-review-2026-09-22.md` section 9.1: cold-start count per module lot, VBUS ramp/hub/KVM matrix, temperature range, recovery-path confirmation, settings-retention confirmation);
 - the F-08 USB event-queue/resync test result (queue-saturation and dropped-session-event tests, per `docs/uni-v2-design-review-2026-09-22.md` F-08 recommended fix);
 - the section 9.4 electrical behavior/resilience results (scope measurements, protocol test matrix, ESD test);
-- the toolchain/QMK commit used to build the tested binaries (`Firmware/builds/manifest.json` `qmk_commit` and `submodules`);
+- the toolchain/QMK commit used to build the tested binaries (`Firmware/rp2040/builds/manifest.json` `qmk_commit` and `submodules`);
 - the approver's identity and date.
 
-Until all of the above are recorded, treat every UF2 in `Firmware/builds/` as a prototype/engineering artifact only, consistent with `docs/uni-v2-kb2040-hardware-test-and-acceptance.md`'s existing framing ("The current manifest explicitly identifies it as `prototype; not hardware-tested`").
+Until all of the above are recorded, treat every UF2 in `Firmware/rp2040/builds/` as a prototype/engineering artifact only, consistent with `docs/uni-v2-kb2040-hardware-test-and-acceptance.md`'s existing framing ("The current manifest explicitly identifies it as `prototype; not hardware-tested`").
 
 ## End-of-line record
 
@@ -113,7 +113,7 @@ Every assembled unit must have a signed record, at minimum, of:
 | Serial/lot number | assigned at final test; requires the serial-number USB descriptor described above |
 | Carrier PCB part number and revision | `UNI2-CARRIER-<rev>`, per the part-numbering scheme above |
 | KB2040 module lot/revision | read from the physical module at assembly; recorded per unit |
-| Firmware version/hash | the flashed UF2 filename and its SHA-256 from `Firmware/builds/manifest.json` |
+| Firmware version/hash | the flashed UF2 filename and its SHA-256 from `Firmware/rp2040/builds/manifest.json` (rev B) or `Firmware/kb2040/builds/manifest.json` (rev A) |
 | Test result | pass/fail per the fixture requirements in `docs/uni-v2-design-review-2026-09-22.md` section 9.5 (end-of-line production test), and the applicable sections of `docs/uni-v2-kb2040-hardware-test-and-acceptance.md` and `docs/revision-acceptance.md` |
 
 This table defines the required fields; the physical test record itself is `docs/uni-v2-kb2040-hardware-test-and-acceptance.md`'s "Test record header" and "Signed final test record" tables, which this document does not duplicate.

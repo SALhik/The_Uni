@@ -1,6 +1,6 @@
 # Acceptance additions for the repaired Uni v2
 
-Use with the [prototype acceptance guide](uni-v2-kb2040-hardware-test-and-acceptance.md). Record the PCB fabrication manifest hash and the flashed firmware UF2 SHA-256 exactly as recorded in the rev A `Firmware/builds/manifest.json` committed at `2f6d630` (firmware identity `device_version` 2.1.0, Adafruit KB2040 board configuration, EEPROM/wear-level base `0x107FE000`; the current `Firmware/builds/` holds rev B 3.0.0 images, which are not for this carrier) with each result. These firmware builds are not a production release until the firmware qualification plan in [the design review](uni-v2-design-review-2026-09-22.md) section 9 is executed and a manifest is signed off with hardware revision, module lot/revision, test matrix, results, toolchain/QMK commit, and approver. Blank or unperformed tests are not passes.
+Use with the [prototype acceptance guide](uni-v2-kb2040-hardware-test-and-acceptance.md). Record the PCB fabrication manifest hash and the flashed firmware UF2 SHA-256 exactly as recorded in the rev A `Firmware/kb2040/builds/manifest.json` (restored from `2f6d630`; firmware identity `device_version` 2.1.0, Adafruit KB2040 board configuration, EEPROM/wear-level base `0x107FE000`; `Firmware/rp2040/builds/` holds rev B 3.0.0 images, which are not for this carrier) with each result. These firmware builds are not a production release until the firmware qualification plan in [the design review](uni-v2-design-review-2026-09-22.md) section 9 is executed and a manifest is signed off with hardware revision, module lot/revision, test matrix, results, toolchain/QMK commit, and approver. Blank or unperformed tests are not passes.
 
 ## Assembly and hole qualification
 
@@ -45,7 +45,7 @@ Minimum end-of-line fixture checklist for this revision, from the design review 
 
 - [ ] Verify no +3V3-to-GND short before power (see the unpowered resistance check above).
 - [ ] Current-limit first power and record idle current for this unit.
-- [ ] Identify firmware version/hash and hardware revision (cite the firmware build hash from `Firmware/builds/manifest.json`).
+- [ ] Identify firmware version/hash and hardware revision (cite the firmware build hash from `Firmware/kb2040/builds/manifest.json` for rev A or `Firmware/rp2040/builds/manifest.json` for rev B).
 - [ ] Test reset and bootloader entry.
 - [ ] Exercise every row/column and every switch position.
 - [ ] Detect opens, shorts, reversed diodes, and impossible simultaneous activations.
