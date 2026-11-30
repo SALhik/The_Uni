@@ -89,7 +89,7 @@ def audit(netlist):
     check(set(pads) == set(nodes), 'PCB and schematic pin sets differ')
     for key, name in nodes.items():
         check(pads.get(key) == name, f'{key}: PCB {pads.get(key)!r}, schematic {name!r}')
-    firmware = json.loads((ROOT / 'Firmware/uni_kb2040/keyboard.json').read_text())
+    firmware = json.loads((ROOT / 'Firmware/rp2040/uni_kb2040/keyboard.json').read_text())
     check(firmware['processor'] == 'RP2040' and firmware['bootloader'] == 'rp2040', 'Firmware must target RP2040')
     check(firmware['diode_direction'] == 'COL2ROW', 'Firmware diode direction differs')
     expected_rows = ['GP29', 'GP19', 'GP10']

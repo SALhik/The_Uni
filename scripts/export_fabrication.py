@@ -115,7 +115,7 @@ def main():
     def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
     # Sources are hashed here, after DRC's own --save-board rewrite has settled, and re-hashed
     # just before publishing: any edit landing during the export window aborts the release.
-    sources = [*boards, main_board.with_suffix('.kicad_sch'), main_board.with_suffix('.kicad_pro'), ROOT/'uni-symbols.kicad_sym', ROOT/'Firmware/uni_kb2040/keyboard.json', ROOT/'jlcpcb/assembly/BOM-unisplit_orthosteno.csv', ROOT/'scripts/export_fabrication.py', ROOT/'scripts/check_design.py', ROOT/'scripts/check_manufacturing.py', ROOT/'jlcpcb/assembly/approved-parts.json', *sorted((ROOT/'uni-footprints.pretty').glob('*.kicad_mod'))]
+    sources = [*boards, main_board.with_suffix('.kicad_sch'), main_board.with_suffix('.kicad_pro'), ROOT/'uni-symbols.kicad_sym', ROOT/'Firmware/rp2040/uni_kb2040/keyboard.json', ROOT/'jlcpcb/assembly/BOM-unisplit_orthosteno.csv', ROOT/'scripts/export_fabrication.py', ROOT/'scripts/check_design.py', ROOT/'scripts/check_manufacturing.py', ROOT/'jlcpcb/assembly/approved-parts.json', *sorted((ROOT/'uni-footprints.pretty').glob('*.kicad_mod'))]
     initial_source_sha256 = {str(p.relative_to(ROOT)): digest(p) for p in sources}
     with tempfile.TemporaryDirectory(prefix='.uni-fabrication-', dir=destination.parent) as staging:
         output = Path(staging) / 'package'

@@ -16,6 +16,8 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 FIRMWARE = ROOT / 'Firmware'
+# The rev B build lives in Firmware/rp2040; Firmware/kb2040 is a frozen rev A snapshot this script does not rebuild.
+RP2040 = FIRMWARE / 'rp2040'
 VARIANTS = ('default', 'hid', 'qwerty', 'diagnostic')
 # The carrier's own RP2040 circuit (16 MiB W25Q128JV, 12 MHz crystal) the firmware
 # must be built with; there is no Pico SDK board header for it, so these are the
@@ -215,7 +217,7 @@ def main():
     upstream = qmk / 'keyboards/stenokeyboards/the_uni'
     for name, sha in provenance['upstream_source_sha256'].items():
         require(digest(upstream / name) == sha, f'Upstream source changed: {name}')
-    local = FIRMWARE / 'uni_kb2040'
+    local = RP2040 / 'uni_kb2040'
     for name in ('default', 'qwerty'):
         rel = f'keymaps/{name}/keymap.c'
         require(keys(local / rel) == keys(upstream / rel), f'{name} key assignments differ from upstream')
@@ -234,7 +236,7 @@ def main():
         require(not tracked, 'Refusing to overwrite a tracked QMK keyboard')
         shutil.rmtree(target)
     shutil.copytree(local, target)
-    builds = FIRMWARE / 'builds'
+    builds = RP2040 / 'builds'
     reports = ROOT / 'reports/firmware-comparison'
     builds.mkdir(exist_ok=True)
     reports.mkdir(parents=True, exist_ok=True)
@@ -270,7 +272,7 @@ def main():
             staged.append(binary)
         for path in sorted(local.rglob('*')):
             if path.is_file():
-                manifest['source_sha256'][str(path.relative_to(FIRMWARE))] = digest(path)
+                manifest['source_sha256'][str(path.relative_to(RP2040))] = digest(path)
         manifest['source_sha256']['upstream.json'] = digest(FIRMWARE / 'upstream.json')
         manifest['source_sha256']['patches/plover-hid-reliable-queue.patch'] = digest(FIRMWARE / 'patches/plover-hid-reliable-queue.patch')
         manifest['build_script_sha256'] = digest(Path(__file__))
