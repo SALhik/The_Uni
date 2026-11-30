@@ -1,0 +1,14 @@
+{
+  "default": {
+    "exit_code": 0,
+    "identical_to_shipped": true
+  },
+  "hid": {
+    "exit_code": 0,
+    "identical_to_shipped": true
+  },
+  "qwerty": {
+    "exit_code": 0,
+    "identical_to_shipped": true
+  }
+}

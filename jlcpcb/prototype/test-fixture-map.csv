@@ -1,0 +1,21 @@
+Designator,Net,Label,Mid X,Mid Y,Pad X,Pad Y,Layer
+FID1,,Fiducial,72,-111,1,1,bottom
+FID2,,Fiducial,203,-105,1,1,bottom
+FID3,,Fiducial,155,-123,1,1,bottom
+TP1,GND,GND,131,-107,1.5,2.5,bottom
+TP2,reset,RST,133.54,-107,1.5,2.5,bottom
+TP3,+3V3,3V3,136.08,-107,1.5,2.5,bottom
+TP4,row0,R0,138.62,-107,1.5,2.5,bottom
+TP5,col0,C0,141.16,-107,1.5,2.5,bottom
+TP6,col1,C1,143.7,-107,1.5,2.5,bottom
+TP7,col2,C2,146.24,-107,1.5,2.5,bottom
+TP8,col3,C3,148.78,-107,1.5,2.5,bottom
+TP9,col4,C4,151.32,-107,1.5,2.5,bottom
+TP10,row1,R1,153.86,-107,1.5,2.5,bottom
+TP11,row2,R2,156.4,-107,1.5,2.5,bottom
+TP12,col5,C5,158.94,-107,1.5,2.5,bottom
+TP13,col6,C6,161.48,-107,1.5,2.5,bottom
+TP14,col7,C7,164.02,-107,1.5,2.5,bottom
+TP15,col8,C8,166.56,-107,1.5,2.5,bottom
+TP16,col9,C9,169.1,-107,1.5,2.5,bottom
+TP17,col10,C10,171.64,-107,1.5,2.5,bottom

@@ -1,0 +1,1738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/huang/Documents/The_Uni/unisplit_orthosteno.kicad_sch</source>
+    <date>2026-09-10T17:09:38</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>The Uni v2 - KB2040 modification</title>
+        <company/>
+        <rev>REVIEW</rev>
+        <date>2026-09-10</date>
+        <source>unisplit_orthosteno.kicad_sch</source>
+        <comment number="1" value="D1-D28: SOD-123 switching diodes; MX1-MX28: normally-open key switches"/>
+        <comment number="2" value="Not released for fabrication; see docs/pcb-review.md"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D1">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600acfdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9c99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ba4e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bac6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bb38f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbaa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbeeb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bc31b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bcc93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd119</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd91b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9266</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9c9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ba4ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bac73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D16">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bb395</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D17">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbaaf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D18">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbef1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D19">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bc321</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D20">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bcc99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D21">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd11f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D22">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd921</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D23">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd975</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D24">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be1c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D25">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ef1fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D26">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be3c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D27">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be81c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D28">
+      <value>SOD-123</value>
+      <footprint>Keebio-Parts:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">Keebio-Parts:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600f4c34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX1">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006008e628</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX2">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006008f8f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX3">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060093776</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX4">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009497e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX5">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060094928</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX6">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a770</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX7">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a666</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX8">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a77a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX9">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a78e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX10">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a784</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX11">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600a326c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX12">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX13">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095b40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX14">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX15">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bdc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX16">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bd2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX17">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX18">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a798</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX19">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX20">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX21">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX22">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600a3466</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX23">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009990c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX24">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600999ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX25">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600eed95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX26">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX27">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX28">
+      <value>MX-NoLED</value>
+      <footprint>Keebio-Parts:MX-Alps-Choc-1U-NoLED</footprint>
+      <fields>
+        <field name="Footprint">Keebio-Parts:MX-Alps-Choc-1U-NoLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600f4962</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_SPST</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>156086d9-6f58-45c7-9e4f-d38c721f07c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>KB2040</value>
+      <footprint>uni-footprints:Adafruit_KB2040</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:Adafruit_KB2040</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="KB2040" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060091c15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="uni-symbols" part="D_Small-Device">
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Small-Device</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="KB2040">
+      <docs>https://learn.adafruit.com/adafruit-kb2040</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">KB2040</field>
+        <field name="Footprint">uni-footprints:Adafruit_KB2040</field>
+        <field name="Datasheet">https://learn.adafruit.com/adafruit-kb2040</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D0/TX/GPIO0" type="bidirectional"/>
+        <pin num="2" name="D1/RX/GPIO1" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="D2/GPIO2" type="bidirectional"/>
+        <pin num="6" name="D3/GPIO3" type="bidirectional"/>
+        <pin num="7" name="D4/GPIO4" type="bidirectional"/>
+        <pin num="8" name="D5/GPIO5" type="bidirectional"/>
+        <pin num="9" name="D6/GPIO6" type="bidirectional"/>
+        <pin num="10" name="D7/GPIO7" type="bidirectional"/>
+        <pin num="11" name="D8/GPIO8" type="bidirectional"/>
+        <pin num="12" name="D9/GPIO9" type="bidirectional"/>
+        <pin num="13" name="D10/GPIO10" type="bidirectional"/>
+        <pin num="14" name="MOSI/GPIO19" type="bidirectional"/>
+        <pin num="15" name="MISO/GPIO20" type="bidirectional"/>
+        <pin num="16" name="SCLK/GPIO18" type="bidirectional"/>
+        <pin num="17" name="A0/GPIO26" type="bidirectional"/>
+        <pin num="18" name="A1/GPIO27" type="bidirectional"/>
+        <pin num="19" name="A2/GPIO28" type="bidirectional"/>
+        <pin num="20" name="A3/GPIO29" type="bidirectional"/>
+        <pin num="21" name="3V3" type="power_out"/>
+        <pin num="22" name="RST" type="input"/>
+        <pin num="23" name="GND" type="power_in"/>
+        <pin num="24" name="RAW" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="MX-NoLED">
+      <fields>
+        <field name="Reference">MX</field>
+        <field name="Value">MX-NoLED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COL" type="passive"/>
+        <pin num="2" name="ROW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="SW_SPST">
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="uni-symbols">
+      <uri>${KIPRJMOD}/uni-symbols.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="U1" pin="21" pinfunction="3V3_21" pintype="power_out"/>
+    </net>
+    <net code="2" name="GND" class="Default">
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="GND_23" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+    </net>
+    <net code="3" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX1" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="4" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX2" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX3" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX4" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX5" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX6" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX7" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(D8-A)" class="Default">
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX8" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(D9-A)" class="Default">
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX9" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(D10-A)" class="Default">
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX10" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(D11-A)" class="Default">
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX11" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(D12-A)" class="Default">
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX12" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(D13-A)" class="Default">
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX13" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(D14-A)" class="Default">
+      <node ref="D14" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX14" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(D15-A)" class="Default">
+      <node ref="D15" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX15" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(D16-A)" class="Default">
+      <node ref="D16" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX16" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(D17-A)" class="Default">
+      <node ref="D17" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX17" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(D18-A)" class="Default">
+      <node ref="D18" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX18" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(D19-A)" class="Default">
+      <node ref="D19" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX19" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(D20-A)" class="Default">
+      <node ref="D20" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX20" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(D21-A)" class="Default">
+      <node ref="D21" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX21" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(D22-A)" class="Default">
+      <node ref="D22" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX22" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(D23-A)" class="Default">
+      <node ref="D23" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX23" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(D24-A)" class="Default">
+      <node ref="D24" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX24" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(D25-A)" class="Default">
+      <node ref="D25" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX25" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D26-A)" class="Default">
+      <node ref="D26" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX26" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(D27-A)" class="Default">
+      <node ref="D27" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX27" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(D28-A)" class="Default">
+      <node ref="D28" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX28" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="31" name="col0" class="Default">
+      <node ref="MX1" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX12" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="A2/GPIO28_19" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="col1" class="Default">
+      <node ref="MX13" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX2" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="A1/GPIO27_18" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="col2" class="Default">
+      <node ref="MX14" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX23" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX3" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="A0/GPIO26_17" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="col3" class="Default">
+      <node ref="MX15" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX24" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX4" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="SCLK/GPIO18_16" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="col4" class="Default">
+      <node ref="MX16" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX25" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX5" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="MISO/GPIO20_15" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="col5" class="Default">
+      <node ref="MX17" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX26" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX6" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="D9/GPIO9_12" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="col6" class="Default">
+      <node ref="MX18" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX27" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX7" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="D8/GPIO8_11" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="col7" class="Default">
+      <node ref="MX19" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX28" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX8" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="D7/GPIO7_10" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="col8" class="Default">
+      <node ref="MX20" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX9" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="D6/GPIO6_9" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="col9" class="Default">
+      <node ref="MX10" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX21" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="D5/GPIO5_8" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="col10" class="Default">
+      <node ref="MX11" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX22" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="D4/GPIO4_7" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="reset" class="Default">
+      <node ref="SW1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="RST_22" pintype="input"/>
+    </net>
+    <net code="43" name="row0" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="A3/GPIO29_20" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="row1" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D14" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D15" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D16" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D17" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D18" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D19" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D20" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D21" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D22" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="MOSI/GPIO19_14" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="row2" class="Default">
+      <node ref="D23" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D24" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D25" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D26" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D27" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D28" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="D10/GPIO10_13" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="unconnected-(U1-D0/TX/GPIO0-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="D0/TX/GPIO0_1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U1-D1/RX/GPIO1-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="D1/RX/GPIO1_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-D2/GPIO2-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="D2/GPIO2_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-D3/GPIO3-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="D3/GPIO3_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-RAW-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="RAW_24" pintype="power_out+no_connect"/>
+    </net>
+  </nets>
+</export>

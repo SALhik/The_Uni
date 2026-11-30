@@ -1,0 +1,404 @@
+{
+  "plated_slots": [
+    {
+      "ref": "MX1",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX2",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX3",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX4",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX5",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX6",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX7",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX8",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX9",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX10",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX11",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX12",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX13",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX14",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX15",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX16",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX17",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX18",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX19",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX20",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX21",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX22",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX23",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX24",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX26",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX27",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX25",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    },
+    {
+      "ref": "MX28",
+      "pad": "1",
+      "finished_mm": [
+        2.051378,
+        1.47
+      ],
+      "length_width_ratio": 1.3954952380952381
+    }
+  ],
+  "carrier_mounts": {
+    "H2": {
+      "center_mm": [
+        84.93125,
+        127.0
+      ],
+      "drill_mm": 2.2
+    },
+    "H3": {
+      "center_mm": [
+        103.98125,
+        79.375
+      ],
+      "drill_mm": 2.2
+    },
+    "H4": {
+      "center_mm": [
+        180.18125,
+        79.375
+      ],
+      "drill_mm": 2.2
+    },
+    "H6": {
+      "center_mm": [
+        256.38125,
+        79.375
+      ],
+      "drill_mm": 2.2
+    },
+    "H1": {
+      "center_mm": [
+        46.83125,
+        79.375
+      ],
+      "drill_mm": 2.2
+    },
+    "H5": {
+      "center_mm": [
+        199.23125,
+        127.0
+      ],
+      "drill_mm": 2.2
+    }
+  },
+  "alps_mounts": {
+    "M1": {
+      "center_mm": [
+        84.93125,
+        127.0
+      ],
+      "drill_mm": 4.3
+    },
+    "M2": {
+      "center_mm": [
+        199.23125,
+        127.0
+      ],
+      "drill_mm": 4.3
+    },
+    "M3": {
+      "center_mm": [
+        256.38125,
+        79.375
+      ],
+      "drill_mm": 4.3
+    },
+    "M4": {
+      "center_mm": [
+        180.18125,
+        79.375
+      ],
+      "drill_mm": 4.3
+    },
+    "M5": {
+      "center_mm": [
+        103.98125,
+        79.375
+      ],
+      "drill_mm": 4.3
+    },
+    "M6": {
+      "center_mm": [
+        46.83125,
+        79.375
+      ],
+      "drill_mm": 4.3
+    }
+  },
+  "footprints_without_courtyards": [
+    "MX1",
+    "MX2",
+    "MX3",
+    "MX4",
+    "MX5",
+    "MX6",
+    "MX7",
+    "MX8",
+    "MX9",
+    "MX10",
+    "MX11",
+    "MX12",
+    "MX13",
+    "MX14",
+    "MX15",
+    "MX16",
+    "MX17",
+    "MX18",
+    "MX19",
+    "MX20",
+    "MX21",
+    "MX22",
+    "MX23",
+    "MX24",
+    "MX26",
+    "MX27",
+    "MX25",
+    "MX28",
+    "LOGO1",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21",
+    "D22",
+    "D23",
+    "D24",
+    "D26",
+    "D27",
+    "D25",
+    "D28"
+  ],
+  "ground_vias": 14
+}

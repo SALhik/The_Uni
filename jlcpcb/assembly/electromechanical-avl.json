@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "product": "Uni v2 rev B (on-board RP2040)",
+  "scope": "Every purchased or fabricated electromechanical item in one assembled Uni v2 rev B unit: SMT-assembled carrier PCB, switches, plates, fasteners, keycaps, cable, and enclosure. Controlled per docs/uni-v2-electromechanical-bom-and-stackup.md.",
+  "cross_reference": {
+    "smt_approved_parts": "jlcpcb/assembly/approved-parts.json",
+    "note": "approved-parts.json is the sole authority for every SMT-assembled part on the carrier (RP2040, flash, LDO, ESD array, USB-C receptacle, crystal, fuse, passives, diodes and tact switches): MPN/LCSC identity, footprint, and BOM/POS export checks. This file references those identities; it does not restate or override them."
+  },
+  "qualification_states": {
+    "qualified": "Identity, dimensions, and fit are confirmed against a purchased/measured sample or an official manufacturer source, and are current release authority.",
+    "pending-physical-validation": "Identity/dimensions are recorded from a design or manufacturer source but have not been confirmed by dry-fit, sample order, or first-article inspection of this exact stack.",
+    "decision-required": "No manufacturer part number has been chosen. The item cannot be ordered or treated as production-ready until the listed fields are filled with a real, verifiable part and the qualification evidence is produced."
+  },
+  "items": [
+    {
+      "id": "carrier-pcb",
+      "category": "pcb",
+      "description": "Uni v2 carrier PCB (unisplit_orthosteno), rev B: 2-layer board carrying the on-board RP2040 controller circuit (flash, LDO, USB-C receptacle, ESD, crystal), 28-diode matrix, RESET/BOOT switches, test pads, and fiducials. All electronic parts are JLCPCB SMT-assembled on the bottom side; only the key switches are hand soldered.",
+      "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository, not a purchased catalog part)",
+      "mpn": "UNI2-CARRIER (internal design; scheme in docs/uni-v2-release-control.md)",
+      "approved_alternates": [],
+      "revision": "B (unisplit_orthosteno.kicad_pcb title block, exported as jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.Revision)",
+      "critical_dimensions": [
+        {
+          "dimension": "board size",
+          "value": "247.7 x 76.25 mm",
+          "source": "jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.Size"
+        },
+        {
+          "dimension": "board thickness",
+          "value": "1.6 mm",
+          "source": "jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.BoardThickness"
+        },
+        {
+          "dimension": "layer count",
+          "value": "2",
+          "source": "jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob GeneralSpecs.LayerNumber"
+        },
+        {
+          "dimension": "copper weight",
+          "value": "1 oz (0.035 mm F.Cu/B.Cu)",
+          "source": "jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob MaterialStackup; jlcpcb/README.md"
+        },
+        {
+          "dimension": "shared switch hole",
+          "value": "2.06 mm circular plated drill, 2.84 mm land, 0.39 mm nominal annulus, 28 places",
+          "source": "jlcpcb/README.md"
+        },
+        {
+          "dimension": "NPTH locator slots",
+          "value": "56 routed slots, approximately 1.75 x 2.17 mm",
+          "source": "jlcpcb/README.md"
+        },
+        {
+          "dimension": "mounting holes",
+          "value": "6, 2.2 mm plated and grounded",
+          "source": "jlcpcb/README.md; docs/uni-v2-design-review-2026-09-22.md F-07"
+        }
+      ],
+      "material_finish": "FR-4 substrate, ENIG (board stackup copper_finish, exported as unisplit_orthosteno-job.gbrjob GeneralSpecs.Finish); ENIG is required for the flat pogo test pads; green mask, white silkscreen",
+      "qty_per_assembly": 1,
+      "source_of_truth": "unisplit_orthosteno.kicad_pcb; jlcpcb/prototype/main/unisplit_orthosteno-job.gbrjob; jlcpcb/README.md",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "first-article measurement of finished drill/slot sizes and board thickness (design review section 9.2)",
+        "supplier CAM review for PTH/NPTH classification, solder mask registration, and fiducials/panel rails (design review section 9.2, F-11)",
+        "first-article power-up: 3V3/1V1 rails, crystal start-up, USB enumeration and RPI-RP2 boot via the BOOT switch (rev B has not been built)"
+      ],
+      "assembly_notes": "No order has been submitted (jlcpcb/README.md). Do not treat generated Gerbers/BOM/POS as a qualified release until docs/uni-v2-release-control.md release-provenance requirements are met."
+    },
+    {
+      "id": "mx-choc-switch-plate",
+      "category": "mechanical-plate",
+      "description": "MX/Choc switch plate, copper-free mechanical board matched to the carrier's 28-position matrix and 6-hole M2 mounting pattern.",
+      "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository)",
+      "mpn": "internal design; part-number/revision assigned per docs/uni-v2-release-control.md",
+      "approved_alternates": [],
+      "revision": "authoritative value is the mx-choc-plate.kicad_pcb title-block revision, exported into jlcpcb/prototype/mx-choc-plate/mx-choc-plate-job.gbrjob GeneralSpecs.Revision",
+      "critical_dimensions": [
+        {
+          "dimension": "board thickness",
+          "value": "1.6 mm",
+          "source": "Case/switchplate/MX-Choc/mx-choc-plate.kicad_pcb general.thickness; jlcpcb/prototype/mx-choc-plate/mx-choc-plate-job.gbrjob"
+        },
+        {
+          "dimension": "mounting holes",
+          "value": "6, 2.2 mm NPTH for M2 hardware, centers matching carrier (thumb-area centers moved to y = 116 mm)",
+          "source": "Case/README.md Mounting revision and hardware envelope"
+        },
+        {
+          "dimension": "switch courtyard envelope",
+          "value": "maximum 15.6 x 15.6 mm switch housing with 0.2 mm assembly allowance per side",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "FR-4 substrate, 1.6 mm, no copper artwork retained (mechanical board only)",
+      "qty_per_assembly": 1,
+      "source_of_truth": "Case/switchplate/MX-Choc/mx-choc-plate.kicad_pcb; Case/README.md; jlcpcb/prototype/mx-choc-plate/",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "plate thickness and plate-to-PCB spacing verified with the exact selected switch family (design review section 9.3)",
+        "dry-fit of every approved switch SKU with no forcing, scraping, or lifted PCB (Case/README.md; docs/revision-acceptance.md)"
+      ],
+      "assembly_notes": "Use only with the current carrier revision (thumb holes at y = 116 mm). Do not mix with older plates. Family-specific: used for MX or Choc switches, not simultaneously with the Alps plate."
+    },
+    {
+      "id": "alps-switch-plate",
+      "category": "mechanical-plate",
+      "description": "Alps switch plate, copper-free mechanical board matched to the carrier's 28-position matrix and 6-hole M2 mounting pattern.",
+      "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository)",
+      "mpn": "internal design; part-number/revision assigned per docs/uni-v2-release-control.md",
+      "approved_alternates": [],
+      "revision": "authoritative value is the alps-plate.kicad_pcb title-block revision, exported into jlcpcb/prototype/alps-plate/alps-plate-job.gbrjob GeneralSpecs.Revision",
+      "critical_dimensions": [
+        {
+          "dimension": "board thickness",
+          "value": "1.6 mm",
+          "source": "Case/switchplate/Alps/alps-plate.kicad_pcb general.thickness; jlcpcb/prototype/alps-plate/alps-plate-job.gbrjob"
+        },
+        {
+          "dimension": "mounting holes",
+          "value": "6, 2.2 mm NPTH for M2 hardware, centers matching carrier (thumb-area centers moved to y = 116 mm)",
+          "source": "Case/README.md; jlcpcb/README.md 'Alps plate now uses 2.2 mm M2 holes'"
+        },
+        {
+          "dimension": "switch courtyard envelope",
+          "value": "maximum 15.6 x 15.6 mm switch housing with 0.2 mm assembly allowance per side",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "FR-4 substrate, 1.6 mm, no copper artwork retained (mechanical board only)",
+      "qty_per_assembly": 1,
+      "source_of_truth": "Case/switchplate/Alps/alps-plate.kicad_pcb; Case/README.md; jlcpcb/prototype/alps-plate/",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "plate thickness and plate-to-PCB spacing verified with the exact selected Alps switch SKU (design review section 9.3)",
+        "dry-fit of every approved switch SKU with no forcing, scraping, or lifted PCB (Case/README.md; docs/revision-acceptance.md)"
+      ],
+      "assembly_notes": "Repeated footprint metadata in this plate's source still describes an obsolete M4/4.3 mm hole (design review F-13); the actual drilled geometry is 2.2 mm NPTH M2 and is the geometry this AVL controls. Family-specific: used only for Alps switches."
+    },
+    {
+      "id": "backplate",
+      "category": "mechanical-plate",
+      "description": "Back plate closing the open-sided sandwich stack below the carrier's bottom-side SMT controller circuit, mirrored mounting pattern relative to the carrier and switch plates.",
+      "manufacturer": "JLCPCB (fabrication only; design is source-controlled in this repository)",
+      "mpn": "internal design; part-number/revision assigned per docs/uni-v2-release-control.md",
+      "approved_alternates": [],
+      "revision": "authoritative value is the back-plate.kicad_pcb title-block revision, exported into jlcpcb/prototype/back-plate/back-plate-job.gbrjob GeneralSpecs.Revision",
+      "critical_dimensions": [
+        {
+          "dimension": "board thickness",
+          "value": "1.6 mm",
+          "source": "Case/backplate/back-plate.kicad_pcb general.thickness"
+        },
+        {
+          "dimension": "mounting holes",
+          "value": "6, 2.2 mm NPTH for M2 hardware, mirrored pattern vs. carrier/plates",
+          "source": "Case/README.md"
+        },
+        {
+          "dimension": "carrier-bottom-to-backplate-top spacing (design allowance)",
+          "value": "12 mm M2 standoffs",
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
+        }
+      ],
+      "material_finish": "FR-4 substrate, 1.6 mm, no copper artwork retained (mechanical board only)",
+      "qty_per_assembly": 1,
+      "source_of_truth": "Case/backplate/back-plate.kicad_pcb; Case/README.md; jlcpcb/prototype/back-plate/",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "actual 12 mm backplate spacing, solder-tail clearance, and cable overmold verified in the real stack (docs/revision-acceptance.md)",
+        "backplate cutout re-checked for rev B: SW2 (BOOT) sits at the top edge and some controller parts lie outside the former KB2040 cutout; confirm clearance and BOOT access with the plate installed"
+      ],
+      "assembly_notes": "Must be flipped to match the mirrored pattern (Case/README.md). Do not mix with older carrier revisions."
+    },
+    {
+      "id": "switch-mx",
+      "category": "switch",
+      "description": "MX-family mechanical key switch, one of three supported families for the universal footprint.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "shared switch pin hole (footprint side, not switch spec)",
+          "value": "2.06 mm circular plated drill, 2.84 mm land",
+          "source": "jlcpcb/README.md"
+        },
+        {
+          "dimension": "locator slot (footprint side, not switch spec)",
+          "value": "approximately 1.75 x 2.17 mm routed NPTH",
+          "source": "jlcpcb/README.md; docs/uni-v2-design-review-2026-09-22.md F-03"
+        },
+        {
+          "dimension": "switch courtyard envelope",
+          "value": "maximum 15.6 x 15.6 mm body with 0.2 mm assembly allowance per side",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 28,
+      "source_of_truth": "docs/uni-v2-design-review-2026-09-22.md F-03 (no approved SKU exists in this repository)",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number (not just family name)",
+        "dry-fit of every position: pin centering, body seating, plate engagement, no forced insertion",
+        "solder barrel fill and joint inspection on representative positions",
+        "switch pull/retention test and controlled rework result",
+        "plate thickness, plate-to-PCB spacing, stabilizer behavior, key travel, and bottom-out clearance for this exact family",
+        "design review section 9.3 test matrix executed and recorded"
+      ],
+      "assembly_notes": "Do not substitute a plausible-looking MX part number here; this field must stay decision-required until an exact manufacturer SKU is chosen and the qualification evidence above exists."
+    },
+    {
+      "id": "switch-alps",
+      "category": "switch",
+      "description": "Alps-family mechanical key switch, one of three supported families for the universal footprint.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "shared switch pin hole (footprint side, not switch spec)",
+          "value": "2.06 mm circular plated drill, 2.84 mm land",
+          "source": "jlcpcb/README.md"
+        },
+        {
+          "dimension": "locator slot (footprint side, not switch spec)",
+          "value": "approximately 1.75 x 2.17 mm routed NPTH",
+          "source": "jlcpcb/README.md; docs/uni-v2-design-review-2026-09-22.md F-03"
+        },
+        {
+          "dimension": "switch courtyard envelope",
+          "value": "maximum 15.6 x 15.6 mm body with 0.2 mm assembly allowance per side",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 28,
+      "source_of_truth": "docs/uni-v2-design-review-2026-09-22.md F-03 (no approved SKU exists in this repository)",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number (not just family name)",
+        "dry-fit of every position: pin centering, body seating, plate engagement, no forced insertion",
+        "solder barrel fill and joint inspection on representative positions",
+        "switch pull/retention test and controlled rework result",
+        "plate thickness, plate-to-PCB spacing, stabilizer behavior, key travel, and bottom-out clearance for this exact family",
+        "design review section 9.3 test matrix executed and recorded"
+      ],
+      "assembly_notes": "Do not substitute a plausible-looking Alps part number here; this field must stay decision-required until an exact manufacturer SKU is chosen and the qualification evidence above exists."
+    },
+    {
+      "id": "switch-choc",
+      "category": "switch",
+      "description": "Choc-family low-profile mechanical key switch, one of three supported families for the universal footprint.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "shared switch pin hole (footprint side, not switch spec)",
+          "value": "2.06 mm circular plated drill, 2.84 mm land",
+          "source": "jlcpcb/README.md"
+        },
+        {
+          "dimension": "locator slot (footprint side, not switch spec)",
+          "value": "approximately 1.75 x 2.17 mm routed NPTH",
+          "source": "jlcpcb/README.md; docs/uni-v2-design-review-2026-09-22.md F-03"
+        },
+        {
+          "dimension": "switch courtyard envelope",
+          "value": "maximum 15.6 x 15.6 mm body with 0.2 mm assembly allowance per side",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 28,
+      "source_of_truth": "docs/uni-v2-design-review-2026-09-22.md F-03 (no approved SKU exists in this repository)",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number (not just family name)",
+        "dry-fit of every position: pin centering, body seating, plate engagement, no forced insertion",
+        "solder barrel fill and joint inspection on representative positions",
+        "switch pull/retention test and controlled rework result",
+        "plate thickness, plate-to-PCB spacing, stabilizer behavior, key travel, and bottom-out clearance for this exact family",
+        "design review section 9.3 test matrix executed and recorded"
+      ],
+      "assembly_notes": "Do not substitute a plausible-looking Choc part number here; this field must stay decision-required until an exact manufacturer SKU is chosen and the qualification evidence above exists. Choc plate-to-PCB stack height differs from MX/Alps (Case/README.md)."
+    },
+    {
+      "id": "keycaps",
+      "category": "keycap",
+      "description": "Keycap set for the 28 switch positions, stem profile matched to the selected switch family.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "stem compatibility",
+          "value": "must match the switch family selected for switch-mx / switch-alps / switch-choc",
+          "source": "docs/uni-v2-design-review-2026-09-22.md section 9.3 ('keycaps, stabilizers, ... key travel/bottom-out')"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 28,
+      "source_of_truth": "docs/uni-v2-design-review-2026-09-22.md section 9.3 (no approved SKU exists in this repository)",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number",
+        "key travel and bottom-out clearance verified with the selected switch and plate stack",
+        "no interference with plate, screw heads, or standoffs at any key position"
+      ],
+      "assembly_notes": "Selection is coupled to switch-mx / switch-alps / switch-choc; a switch-family substitution requires reselecting this item too."
+    },
+    {
+      "id": "m2-screws",
+      "category": "fastener",
+      "description": "M2 machine screws fastening the switch plate, carrier, and backplate stack through the 6-hole mounting pattern.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "thread",
+          "value": "M2",
+          "source": "Case/README.md Mounting revision and hardware envelope"
+        },
+        {
+          "dimension": "screw head/body bearing diameter",
+          "value": "maximum 3.8 mm at the carrier and switch plate",
+          "source": "Case/README.md"
+        },
+        {
+          "dimension": "engagement",
+          "value": "must not bottom out, clamp conductors, or intrude into keycap travel; carrier plated holes must not be countersunk",
+          "source": "docs/revision-acceptance.md"
+        }
+      ],
+      "material_finish": "decision-required (plating/material affects the grounded-hardware ESD/contact assessment in design review F-07)",
+      "qty_per_assembly": 6,
+      "source_of_truth": "Case/README.md; docs/revision-acceptance.md",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number, length chosen for the actual standoff/plate/carrier stack",
+        "screw engagement and torque verified per docs/uni-v2-electromechanical-bom-and-stackup.md",
+        "confirmation that installed screws do not bottom out or clamp conductors (docs/revision-acceptance.md)"
+      ],
+      "assembly_notes": "Quantity matches the 6 plated/grounded carrier mounting holes (docs/uni-v2-design-review-2026-09-22.md F-07) and the 6 matching NPTH holes on each plate/backplate."
+    },
+    {
+      "id": "m2-standoffs",
+      "category": "fastener",
+      "description": "Round M2 standoffs setting the carrier-to-backplate spacing in the open-sided sandwich stack.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "height (design allowance)",
+          "value": "12 mm",
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json assumed_backplate_spacing"
+        },
+        {
+          "dimension": "body diameter",
+          "value": "maximum 3.8 mm bearing/body diameter at the carrier and switch plate",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 6,
+      "source_of_truth": "Case/README.md; reports/fixes/mechanical-allowance.json",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number",
+        "measured height confirms the assumed 12 mm spacing and clearance to the tallest bottom-side SMT part (J1 or a tact switch) in the built rev B stack (Case/README.md)"
+      ],
+      "assembly_notes": "Larger screw heads, washers, or hex spacers need a separate clearance check beyond the documented 3.8 mm envelope (Case/README.md)."
+    },
+    {
+      "id": "m2-washers",
+      "category": "fastener",
+      "description": "Optional M2 washers under screw heads or standoffs in the mounting stack.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "outer diameter",
+          "value": "must stay within the documented maximum 3.8 mm bearing/body diameter at the carrier and switch plate, or trigger a separate clearance check",
+          "source": "Case/README.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 0,
+      "source_of_truth": "Case/README.md",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "decision on whether washers are used at all in the released stack",
+        "if used: exact manufacturer/part number and confirmation the 3.8 mm bearing-diameter envelope is respected"
+      ],
+      "assembly_notes": "Quantity is 0 (not used) unless the released assembly documentation records a specific washer at specific screw locations; Case/README.md documents only the fastener bearing-diameter envelope, not a washer BOM line."
+    },
+    {
+      "id": "usb-cable",
+      "category": "cable",
+      "description": "USB-C data cable connecting the carrier's on-board USB-C receptacle (J1) to the host.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "decision-required",
+      "critical_dimensions": [
+        {
+          "dimension": "plug overmold height (design allowance)",
+          "value": "at most 8 mm tall, centered on the receptacle, open sides",
+          "source": "Case/README.md bottom-side component allowance table; reports/fixes/mechanical-allowance.json maximum_assumed_plug_overmold_height"
+        },
+        {
+          "dimension": "data capability",
+          "value": "must be a data-capable cable, not charge-only",
+          "source": "docs/uni-v2-kb2040-hardware-test-and-acceptance.md"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 1,
+      "source_of_truth": "Case/README.md; reports/fixes/mechanical-allowance.json",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "exact manufacturer and part number",
+        "measured overmold height/width confirms clearance in the actual enclosure/backplate stack",
+        "insertion/removal force does not lift J1 or flex the carrier (design review section 9.3)"
+      ],
+      "assembly_notes": "This is a design allowance, not a verified fit of a purchased cable (Case/README.md)."
+    },
+    {
+      "id": "enclosure",
+      "category": "enclosure",
+      "description": "Full enclosure for the assembled keyboard. The only enclosure currently in the repository is the 3D-printed full-case source under Case/3dp-full-case/.",
+      "manufacturer": "decision-required",
+      "mpn": "decision-required",
+      "approved_alternates": [],
+      "revision": "no qualified revision exists",
+      "critical_dimensions": [
+        {
+          "dimension": "qualification status",
+          "value": "explicitly not qualified for the rev B stack (12 mm backplate, USB-C moved to J1 on the carrier)",
+          "source": "Case/README.md: 'The existing full 3D-printed enclosure is not qualified for this stack.'"
+        }
+      ],
+      "material_finish": "decision-required",
+      "qty_per_assembly": 1,
+      "source_of_truth": "Case/3dp-full-case/; Case/README.md",
+      "qualification": "decision-required",
+      "qualification_evidence_required": [
+        "a specific STL/print revision and material selected and hashed",
+        "wall thickness, vertical clearance, USB cutout, keycap access, and tool-access clearance verified against the actual purchased header/spacer/cable stack (Case/README.md; docs/uni-v2-design-review-2026-09-22.md section 7.2)",
+        "BOOT-button and backplate access confirmed with the enclosure installed"
+      ],
+      "assembly_notes": "KiCad outline DRC passing on the case files does not establish a solid-model or vertical-clearance fit (Case/README.md). Do not assume the 12 mm sandwich spacing fits the existing STL variants."
+    },
+    {
+      "id": "diode",
+      "category": "electronics",
+      "description": "1N4148W switching diode, SOD-123, 28 places, matrix rectification.",
+      "manufacturer": "see jlcpcb/assembly/approved-parts.json (authoritative)",
+      "mpn": "1N4148W (LCSC C81598) - value copied for readability only; approved-parts.json is authoritative",
+      "approved_alternates": [],
+      "revision": "N/A (standard catalog part)",
+      "critical_dimensions": [
+        {
+          "dimension": "package",
+          "value": "SOD-123",
+          "source": "jlcpcb/assembly/approved-parts.json"
+        },
+        {
+          "dimension": "polarity marking",
+          "value": "cathode stripe on pad 1 / the row net",
+          "source": "jlcpcb/README.md"
+        }
+      ],
+      "material_finish": "N/A (purchased passive component)",
+      "qty_per_assembly": 28,
+      "source_of_truth": "jlcpcb/assembly/approved-parts.json; jlcpcb/README.md",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "supplier visual placement preview approved against PCB cathode marks before ordering (design review F-14)",
+        "first-article diode-band inspection and diode-direction/matrix test before fitting switches (design review F-14)",
+        "one known-good annotated assembly image retained in the release package (design review F-14)"
+      ],
+      "assembly_notes": "MPN/LCSC identity, footprint, and BOM/POS placement are checked against jlcpcb/assembly/approved-parts.json by scripts/export_fabrication.py; this AVL entry exists only to place the diode in the full-stack view."
+    },
+    {
+      "id": "tact-switch",
+      "category": "electronics",
+      "description": "RESET (SW1, drives RP2040 RUN) and BOOT (SW2, pulls QSPI_SS low) push switches.",
+      "manufacturer": "see jlcpcb/assembly/approved-parts.json (authoritative)",
+      "mpn": "TS-1187A-B-A-B (LCSC C318884) - value copied for readability only; approved-parts.json is authoritative",
+      "approved_alternates": [],
+      "revision": "N/A (standard catalog part)",
+      "critical_dimensions": [
+        {
+          "dimension": "footprint",
+          "value": "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A",
+          "source": "jlcpcb/assembly/approved-parts.json"
+        }
+      ],
+      "material_finish": "N/A (purchased electromechanical component)",
+      "qty_per_assembly": 2,
+      "source_of_truth": "jlcpcb/assembly/approved-parts.json; jlcpcb/README.md",
+      "qualification": "pending-physical-validation",
+      "qualification_evidence_required": [
+        "first-article placement/orientation inspection alongside the diode band check (design review F-14)",
+        "continuity check: each switch open when released, closed only when pressed; BOOT held at power-up enters RPI-RP2"
+      ],
+      "assembly_notes": "MPN/LCSC identity and footprint are checked against jlcpcb/assembly/approved-parts.json by scripts/export_fabrication.py; this AVL entry exists only to place the switches in the full-stack view."
+    }
+  ]
+}

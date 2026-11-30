@@ -1,0 +1,245 @@
+--- a/quantum/plover_hid.c
++++ b/quantum/plover_hid.c
+@@ -24,27 +24,38 @@
+ // Data field must hold a bit for every button in the range or the bit-packing below overflows.
+ STATIC_ASSERT(sizeof(((report_plover_hid_t *)0)->data) * CHAR_BIT >= PLV_BTN_COUNT, "Plover HID report data too small for the button range");
+ 
+-static report_plover_hid_t plover_hid_report         = {.report_id = REPORT_ID_PLOVER_HID};
+-static bool                plover_hid_report_updated = false;
++// Preserve transitions during short transport stalls. On overflow or a USB
++// session change discard pending history and resynchronize the current state.
++// Queue acceptance is not an acknowledgement from the host application.
++#define PLOVER_PENDING_CAPACITY 64
++static report_plover_hid_t plover_hid_report = {.report_id = REPORT_ID_PLOVER_HID};
++static report_plover_hid_t pending[PLOVER_PENDING_CAPACITY];
++static uint8_t pending_head, pending_count;
++
++void plover_hid_resync(void) {
++    pending_head = 0;
++    pending_count = 1;
++    pending[0] = plover_hid_report;
++}
+ 
+ void plover_hid_update(uint8_t button, bool pressed) {
+-    if (button >= PLV_BTN_COUNT) {
++    if (button >= PLV_BTN_COUNT) return;
++    uint8_t *byte = &plover_hid_report.data[button / 8];
++    uint8_t mask = 1 << (7 - (button % 8));
++    if (((*byte & mask) != 0) == pressed) return;
++    if (pressed) *byte |= mask;
++    else *byte &= ~mask;
++    if (pending_count == PLOVER_PENDING_CAPACITY) {
++        plover_hid_resync();
+         return;
+     }
+-
+-    if (pressed) {
+-        plover_hid_report.data[button / 8] |= (1 << (7 - (button % 8)));
+-    } else {
+-        plover_hid_report.data[button / 8] &= ~(1 << (7 - (button % 8)));
+-    }
+-    plover_hid_report_updated = true;
++    pending[(pending_head + pending_count) % PLOVER_PENDING_CAPACITY] = plover_hid_report;
++    ++pending_count;
+ }
+ 
+ void plover_hid_task(void) {
+-    if (!plover_hid_report_updated) {
+-        return;
++    if (pending_count && host_plover_hid_try_send(&pending[pending_head])) {
++        pending_head = (pending_head + 1) % PLOVER_PENDING_CAPACITY;
++        --pending_count;
+     }
+-
+-    host_plover_hid_send(&plover_hid_report);
+-    plover_hid_report_updated = false;
+ }
+--- a/quantum/plover_hid.h
++++ b/quantum/plover_hid.h
+@@ -96,3 +96,5 @@
+ 
+ void plover_hid_update(uint8_t button, bool pressed);
+ void plover_hid_task(void);
++// Call from the main USB event task, never interrupt context.
++void plover_hid_resync(void);
+--- a/tmk_core/protocol/host.h
++++ b/tmk_core/protocol/host.h
+@@ -45,6 +45,7 @@
+ void    host_consumer_send(uint16_t usage);
+ void    host_programmable_button_send(uint32_t data);
+ void    host_plover_hid_send(report_plover_hid_t *report);
++bool    host_plover_hid_try_send(report_plover_hid_t *report);
+ void    host_raw_hid_send(uint8_t *data, uint8_t length);
+ 
+ uint16_t host_last_system_usage(void);
+--- a/tmk_core/protocol/host.c
++++ b/tmk_core/protocol/host.c
+@@ -343,6 +343,11 @@
+ __attribute__((weak)) void send_programmable_button(report_programmable_button_t *report) {}
+ 
+ #ifdef PLOVER_HID_ENABLE
++__attribute__((weak)) bool host_plover_hid_try_send(report_plover_hid_t *report) {
++    (void)report;
++    return false;
++}
++
+ void host_plover_hid_send(report_plover_hid_t *report) {
+     send_plover_hid(report);
+ }
+--- a/tmk_core/protocol/chibios/usb_main.h
++++ b/tmk_core/protocol/chibios/usb_main.h
+@@ -43,4 +43,7 @@
+ /* Task to dequeue and execute any handlers for the USB events on the main thread */
+ void usb_event_queue_task(void);
+ 
++/* Saturating count of USB events dropped because the queue was full */
++uint16_t usb_event_queue_dropped_count(void);
++
+ /* --------------
+--- a/tmk_core/protocol/chibios/usb_main.c
++++ b/tmk_core/protocol/chibios/usb_main.c
+@@ -27,6 +27,9 @@
+ #include "usb_descriptor.h"
+ #include "usb_driver.h"
+ #include "usb_types.h"
++#ifdef PLOVER_HID_ENABLE
++#    include "plover_hid.h"
++#endif
+ 
+ #ifdef RAW_ENABLE
+ #    include "raw_hid.h"
+@@ -97,21 +100,62 @@
+ #define USB_EVENT_QUEUE_SIZE 16
+ usbevent_t event_queue[USB_EVENT_QUEUE_SIZE];
+ uint8_t    event_queue_head;
+ uint8_t    event_queue_tail;
+ 
++// Set from ISR context when a session-affecting event is dropped because the
++// queue is full. Only ever written true from usb_event_queue_enqueue() and
++// read/cleared from usb_event_queue_task(); a plain volatile bool is safe
++// without a lock because there is exactly one writer role and one reader
++// role and no read-modify-write sequence is required on either side.
++static volatile bool usb_event_resync_required;
++
++// Saturating count of every dropped USB event, for diagnostics only. Same
++// single-writer-in-ISR/single-reader-in-task shape as the flag above.
++static volatile uint16_t usb_event_dropped_count;
++
++// Events that reset or replace USB session state on the host side. A lost
++// instance of one of these, even when dropped instead of dequeued, still
++// requires the application layer to resynchronize its reported state.
++static inline bool usb_event_is_session_event(usbevent_t event) {
++    switch (event) {
++        case USB_EVENT_CONFIGURED:
++        case USB_EVENT_UNCONFIGURED:
++        case USB_EVENT_SUSPEND:
++        case USB_EVENT_WAKEUP:
++        case USB_EVENT_RESET:
++            return true;
++        default:
++            return false;
++    }
++}
++
++uint16_t usb_event_queue_dropped_count(void) {
++    return usb_event_dropped_count;
++}
++
+ void usb_event_queue_init(void) {
+     // Initialise the event queue
+     memset(&event_queue, 0, sizeof(event_queue));
+     event_queue_head = 0;
+     event_queue_tail = 0;
+ }
+ 
+ static inline bool usb_event_queue_enqueue(usbevent_t event) {
+     uint8_t next = (event_queue_head + 1) % USB_EVENT_QUEUE_SIZE;
+     if (next == event_queue_tail) {
++        // The queue is full and this event is dropped in ISR context. Latch
++        // a pending resync instead of silently losing a session boundary;
++        // usb_event_queue_task() consumes and clears the latch even on a
++        // pass that dequeues nothing.
++        if (usb_event_is_session_event(event)) {
++            usb_event_resync_required = true;
++        }
++        if (usb_event_dropped_count < 0xFFFFu) {
++            usb_event_dropped_count++;
++        }
+         return false;
+     }
+     event_queue[event_queue_head] = event;
+     event_queue_head              = next;
+     return true;
+ }
+@@ -139,28 +183,45 @@
+ void usb_event_queue_task(void) {
+     usbevent_t event;
+     while (usb_event_queue_dequeue(&event)) {
++#ifdef PLOVER_HID_ENABLE
++        // Endpoint buffers are reset by these events. Never replay old strokes
++        // into a new session, even when there is no subsequent physical change.
++        if (usb_event_is_session_event(event)) {
++            plover_hid_resync();
++        }
++#endif
+         switch (event) {
+             case USB_EVENT_SUSPEND:
+                 last_suspend_state = true;
+                 usb_event_suspend_handler();
+                 break;
+             case USB_EVENT_WAKEUP:
+                 last_suspend_state = false;
+                 usb_event_wakeup_handler();
+                 break;
+             case USB_EVENT_CONFIGURED:
+                 usb_device_state_set_configuration(USB_DRIVER.configuration != 0, USB_DRIVER.configuration);
+                 break;
+             case USB_EVENT_UNCONFIGURED:
+                 usb_device_state_set_configuration(false, 0);
+                 break;
+             case USB_EVENT_RESET:
+                 usb_device_state_set_reset();
+                 usb_device_state_set_protocol(USB_PROTOCOL_REPORT);
+                 break;
+             default:
+                 // Nothing to do, we don't handle it.
+                 break;
+         }
+     }
++#ifdef PLOVER_HID_ENABLE
++    // A session event dropped by usb_event_queue_enqueue() while the queue
++    // was full never reaches the switch above. Resynchronize once per task
++    // pass so a lost reset/suspend/wakeup/(un)configure cannot leave the
++    // host with a stale report.
++    if (usb_event_resync_required) {
++        usb_event_resync_required = false;
++        plover_hid_resync();
++    }
++#endif
+ }
+@@ -489,6 +550,25 @@
+ #endif
+ }
+ 
++#ifdef PLOVER_HID_ENABLE
++bool host_plover_hid_try_send(report_plover_hid_t *report) {
++    usb_endpoint_in_t *endpoint = &usb_endpoints_in[USB_ENDPOINT_IN_PLOVER_HID];
++    // This dedicated endpoint has one producer. Reserve and post one complete
++    // report under the USB lock; never reset the queue on backpressure.
++    osalSysLock();
++    output_buffers_queue_t *queue = &endpoint->obqueue;
++    if (usbGetDriverStateI(endpoint->config.usbp) != USB_ACTIVE || queue->suspended ||
++        obqIsFullI(queue) || obqGetEmptyBufferTimeoutS(queue, TIME_IMMEDIATE) != MSG_OK) {
++        osalSysUnlock();
++        return false;
++    }
++    memcpy(queue->ptr, report, sizeof(*report));
++    obqPostFullBufferS(queue, sizeof(*report));
++    osalSysUnlock();
++    return true;
++}
++#endif
++
+ void send_plover_hid(report_plover_hid_t *report) {
+ #ifdef PLOVER_HID_ENABLE
+     send_report(USB_ENDPOINT_IN_PLOVER_HID, report, sizeof(report_plover_hid_t));

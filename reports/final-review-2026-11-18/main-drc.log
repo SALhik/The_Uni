@@ -1,0 +1,6 @@
+Initial sandboxed zone-refill attempt aborted in macOS application registration.
+Rerun outside sandbox completed successfully with KiCad 10.0.6:
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+See main-drc.json.

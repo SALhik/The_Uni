@@ -1,0 +1,3342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/huang/Documents/The_Uni/unisplit_orthosteno.kicad_sch</source>
+    <date>2026-11-25T12:22:30</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>UNI2-CARRIER - The Uni v2 on-board RP2040 carrier</title>
+        <company/>
+        <rev>B</rev>
+        <date>2026-11-25</date>
+        <source>unisplit_orthosteno.kicad_sch</source>
+        <comment number="1" value="D1-D28: SOD-123 switching diodes; MX1-MX28: normally-open key switches"/>
+        <comment number="2" value="Rev B: on-board RP2040, all SMT parts JLCPCB-assembled on B.Cu; not yet built or tested"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f8ba3d1-569b-452a-8872-082c25aac451</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cff1f90e-88eb-423a-acad-074058f078ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8401c9d-de12-4e4d-bbba-da65eb6ef964</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7a1b26b-6235-44ec-ba8b-7091b4d48332</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ead7b3e1-41b4-4797-90c1-aa8984a67ba1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7ad056-df58-402f-af33-3e9a98ee43dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b521c40-5b43-4398-ab18-5f29c8652ed2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fd0c71d-59a8-4111-b6e8-5e5c1e137b2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdf2514f-833d-4353-90bd-019d447ccc0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06fbca5e-ec40-4c4b-a2e7-20dfbbf1a22d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100nF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06ac6eea-ab27-401c-9b3d-988b35b35d78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1uF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb176e70-91d9-460c-9dcb-0fe025f830d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1uF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ebdd2b75-1342-4240-8b88-d140e3f32cd1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>10uF</value>
+      <footprint>uni-footprints:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">CL10A106KP8NNNC</field>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">uni-footprints:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10A106KP8NNNC"/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11d17019-3a32-4fa2-b602-026f6e9d7c6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10uF</value>
+      <footprint>uni-footprints:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">CL10A106KP8NNNC</field>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">uni-footprints:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10A106KP8NNNC"/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34211cbb-6b86-4487-9767-e7c9fea7299a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>15pF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402CG150J500NT</field>
+        <field name="LCSC">C1548</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="0402CG150J500NT"/>
+      <property name="LCSC" value="C1548"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abb64271-f4c7-4ad9-905d-7836e450f389</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>15pF</value>
+      <footprint>uni-footprints:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402CG150J500NT</field>
+        <field name="LCSC">C1548</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="0402CG150J500NT"/>
+      <property name="LCSC" value="C1548"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62209a62-fe0f-4bb7-a3f0-5ee2a9048fcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600acfdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9c99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ba4e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bac6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bb38f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbaa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbeeb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bc31b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bcc93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd119</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd91b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9266</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600b9c9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="MPN">1N4148W</field>
+        <field name="LCSC">C81598</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="LCSC" value="C81598"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ba4ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bac73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D16">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bb395</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D17">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbaaf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D18">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bbef1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D19">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bc321</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D20">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bcc99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D21">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd11f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D22">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd921</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D23">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600bd975</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D24">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be1c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D25">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600ef1fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D26">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be3c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D27">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600be81c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D28">
+      <value>SOD-123</value>
+      <footprint>uni-footprints:D_SOD123</footprint>
+      <fields>
+        <field name="LCSC">C81598</field>
+        <field name="MPN">1N4148W</field>
+        <field name="Footprint">uni-footprints:D_SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="D_Small-Device" description=""/>
+      <property name="LCSC" value="C81598"/>
+      <property name="MPN" value="1N4148W"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600f4c34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>500mA</value>
+      <footprint>uni-footprints:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="MPN">MF-NSMF050-2</field>
+        <field name="LCSC">C75464</field>
+        <field name="Footprint">uni-footprints:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="Polyfuse" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="MPN" value="MF-NSMF050-2"/>
+      <property name="LCSC" value="C75464"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57e1045d-ac36-46f3-ac40-4f3c54a51800</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C</value>
+      <footprint>uni-footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <fields>
+        <field name="MPN">TYPE-C-31-M-12</field>
+        <field name="LCSC">C165948</field>
+        <field name="Footprint">uni-footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="MPN" value="TYPE-C-31-M-12"/>
+      <property name="LCSC" value="C165948"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd90ee22-1782-40c1-94a9-2900cd7748e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="SH"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX1">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006008e628</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX2">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006008f8f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX3">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060093776</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX4">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009497e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX5">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060094928</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX6">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a770</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX7">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a666</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX8">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a77a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX9">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a78e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX10">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a784</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX11">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600a326c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX12">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX13">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095b40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX14">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX15">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bdc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX16">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060095bd2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX17">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX18">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a798</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX19">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX20">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX21">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX22">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600a3466</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX23">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009990c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX24">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600999ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX25">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600eed95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX26">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX27">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006009a7d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MX28">
+      <value>MX-NoLED</value>
+      <footprint>uni-footprints:MX-Alps-Choc-nolargehole</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:MX-Alps-Choc-nolargehole</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="MX-NoLED" description=""/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000600f4962</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF5101TCE</field>
+        <field name="LCSC">C25905</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF5101TCE"/>
+      <property name="LCSC" value="C25905"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7476e64-f382-4948-8fb0-0c0ff1f7bce7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF5101TCE</field>
+        <field name="LCSC">C25905</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF5101TCE"/>
+      <property name="LCSC" value="C25905"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f394b229-bcd8-4077-9538-24376d97fd76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>27</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF270JTCE</field>
+        <field name="LCSC">C25100</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF270JTCE"/>
+      <property name="LCSC" value="C25100"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df02a7cc-d62e-480b-a49c-1f64527d87fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>27</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF270JTCE</field>
+        <field name="LCSC">C25100</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF270JTCE"/>
+      <property name="LCSC" value="C25100"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a7ef69d-d53a-4cf3-84e5-028c5a4aaddd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e58b02d5-d78a-4382-838f-d7b769f54de3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="LCSC">C11702</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="LCSC" value="C11702"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ed262b5-efa2-433d-82bd-45e7492a3181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>uni-footprints:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="LCSC">C11702</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="LCSC" value="C11702"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39fbe7de-6d31-4d44-877c-d15aaba4234e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_SPST</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <fields>
+        <field name="MPN">TS-1187A-B-A-B</field>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="MPN" value="TS-1187A-B-A-B"/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>156086d9-6f58-45c7-9e4f-d38c721f07c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>SW_SPST</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <fields>
+        <field name="MPN">TS-1187A-B-A-B</field>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="MPN" value="TS-1187A-B-A-B"/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f07720e-51af-4107-96a2-49a03d94f5af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>GND</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5508bfef-c735-45d3-a926-2a358da51d85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>+3V3</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72a29588-4382-4866-bf65-4e03a2d2220c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>+1V1</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da835f2d-4b74-4e85-8387-d0c2d8bc460e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>+5V</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3822df3d-62a8-4695-901a-fd5569316158</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>reset</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1a99a68-c969-4a15-acd5-be19846ddff1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>SWCLK</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce609087-e972-4829-bbee-786fc57e33da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>SWDIO</value>
+      <footprint>uni-footprints:TestPad_1.5x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b182cbe-b6dc-4b38-a2b6-2a0b57f2b348</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>RP2040</value>
+      <footprint>uni-footprints:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias</footprint>
+      <fields>
+        <field name="MPN">RP2040</field>
+        <field name="LCSC">C2040</field>
+        <field name="Footprint">uni-footprints:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="RP2040" description="A microcontroller by Raspberry Pi, Dual ARM Cortex-M0+, 133MHz, no flash, 264KB SRAM, 8 PIO state machines, VQFN-56"/>
+      <property name="MPN" value="RP2040"/>
+      <property name="LCSC" value="C2040"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="RPi Pico USB QSPI I2C UART SC0914"/>
+      <property name="ki_fp_filters" value="*QFN*7x7mm?P0.4mm?EP3.2x3.2mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb45dce0-16b9-4146-b1df-c82f66a263eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="19"/>
+            <pin num="26"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="56"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="55"/>
+            <pin num="54"/>
+            <pin num="51"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="48"/>
+            <pin num="43"/>
+            <pin num="49"/>
+            <pin num="10"/>
+            <pin num="42"/>
+            <pin num="33"/>
+            <pin num="1"/>
+            <pin num="22"/>
+            <pin num="57"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="50"/>
+            <pin num="23"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>W25Q128JVSIQ</value>
+      <footprint>uni-footprints:SOIC-8_5.3x5.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="MPN">W25Q128JVSIQ</field>
+        <field name="LCSC">C97521</field>
+        <field name="Footprint">uni-footprints:SOIC-8_5.3x5.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="W25Q128JVS" description="128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8"/>
+      <property name="MPN" value="W25Q128JVSIQ"/>
+      <property name="LCSC" value="C97521"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="flash memory SPI QPI DTR"/>
+      <property name="ki_fp_filters" value="*SOIC*5.3x5.3mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7803c8-9410-4eff-8e8f-e95096349680</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>AP2112K-3.3</value>
+      <footprint>uni-footprints:SOT-23-5</footprint>
+      <fields>
+        <field name="MPN">AP2112K-3.3TRG1</field>
+        <field name="LCSC">C51118</field>
+        <field name="Footprint">uni-footprints:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="AP2112K-3.3" description="600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"/>
+      <property name="MPN" value="AP2112K-3.3TRG1"/>
+      <property name="LCSC" value="C51118"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?23?5*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00402f51-6615-4bee-a820-c64b18a661f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>USBLC6-2SC6</value>
+      <footprint>uni-footprints:SOT-23-6</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="LCSC">C7519</field>
+        <field name="Footprint">uni-footprints:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="USBLC6-2SC6" description="Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="LCSC" value="C7519"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="usb ethernet video"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>108b4417-a2ed-4137-a102-51f429efd25b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>12MHz</value>
+      <footprint>uni-footprints:Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="MPN">ABM8-272-T3</field>
+        <field name="LCSC">C20625731</field>
+        <field name="Footprint">uni-footprints:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="uni-symbols" part="Crystal_GND24" description="Four pin crystal, GND on pins 2 and 4"/>
+      <property name="MPN" value="ABM8-272-T3"/>
+      <property name="LCSC" value="C20625731"/>
+      <property name="Sheetname" value="unisplit_orthosteno"/>
+      <property name="Sheetfile" value="unisplit_orthosteno.kicad_sch"/>
+      <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
+      <property name="ki_fp_filters" value="Crystal*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cbc23e4-7241-48f1-aa8c-7f16b5030132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="uni-symbols" part="AP2112K-3.3">
+      <description>600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5</description>
+      <docs>https://www.diodes.com/assets/Datasheets/AP2112.pdf</docs>
+      <footprints>
+        <fp>SOT?23?5*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP2112K-3.3</field>
+        <field name="Footprint">uni-footprints:SOT-23-5</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP2112.pdf</field>
+        <field name="Description">600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">uni-footprints:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="Crystal_GND24">
+      <description>Four pin crystal, GND on pins 2 and 4</description>
+      <footprints>
+        <fp>Crystal*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal_GND24</field>
+        <field name="Footprint">uni-footprints:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Four pin crystal, GND on pins 2 and 4</field>
+        <field name="KLC_S3.3">The rectangle is not a symbol body but a graphical element</field>
+        <field name="KLC_S4.1">Some pins are on 50mil grid to make the symbol small</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="D_Small-Device">
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Small-Device</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="MX-NoLED">
+      <fields>
+        <field name="Reference">MX</field>
+        <field name="Value">MX-NoLED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COL" type="passive"/>
+        <pin num="2" name="ROW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="Polyfuse">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint">uni-footprints:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">uni-footprints:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="RP2040">
+      <description>A microcontroller by Raspberry Pi, Dual ARM Cortex-M0+, 133MHz, no flash, 264KB SRAM, 8 PIO state machines, VQFN-56</description>
+      <docs>https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf</docs>
+      <footprints>
+        <fp>*QFN*7x7mm?P0.4mm?EP3.2x3.2mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">RP2040</field>
+        <field name="Footprint">uni-footprints:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias</field>
+        <field name="Datasheet">https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf</field>
+        <field name="Description">A microcontroller by Raspberry Pi, Dual ARM Cortex-M0+, 133MHz, no flash, 264KB SRAM, 8 PIO state machines, VQFN-56</field>
+        <field name="KLC_S4.2_DVDD">Not a standalone power converter; internal on-chip voltage regulator for digital core supply; DVDD is the digital core power supply, should be placed next to voltage regulator output.</field>
+        <field name="KLC_S4.2_VREG_VOUT">Should be placed next to DVDD.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IOVDD" type="power_in"/>
+        <pin num="2" name="GPIO0" type="bidirectional"/>
+        <pin num="3" name="GPIO1" type="bidirectional"/>
+        <pin num="4" name="GPIO2" type="bidirectional"/>
+        <pin num="5" name="GPIO3" type="bidirectional"/>
+        <pin num="6" name="GPIO4" type="bidirectional"/>
+        <pin num="7" name="GPIO5" type="bidirectional"/>
+        <pin num="8" name="GPIO6" type="bidirectional"/>
+        <pin num="9" name="GPIO7" type="bidirectional"/>
+        <pin num="10" name="IOVDD" type="passive"/>
+        <pin num="11" name="GPIO8" type="bidirectional"/>
+        <pin num="12" name="GPIO9" type="bidirectional"/>
+        <pin num="13" name="GPIO10" type="bidirectional"/>
+        <pin num="14" name="GPIO11" type="bidirectional"/>
+        <pin num="15" name="GPIO12" type="bidirectional"/>
+        <pin num="16" name="GPIO13" type="bidirectional"/>
+        <pin num="17" name="GPIO14" type="bidirectional"/>
+        <pin num="18" name="GPIO15" type="bidirectional"/>
+        <pin num="19" name="TESTEN" type="input"/>
+        <pin num="20" name="XIN" type="input"/>
+        <pin num="21" name="XOUT" type="output"/>
+        <pin num="22" name="IOVDD" type="passive"/>
+        <pin num="23" name="DVDD" type="power_in"/>
+        <pin num="24" name="SWCLK" type="input"/>
+        <pin num="25" name="SWDIO" type="bidirectional"/>
+        <pin num="26" name="RUN" type="input"/>
+        <pin num="27" name="GPIO16" type="bidirectional"/>
+        <pin num="28" name="GPIO17" type="bidirectional"/>
+        <pin num="29" name="GPIO18" type="bidirectional"/>
+        <pin num="30" name="GPIO19" type="bidirectional"/>
+        <pin num="31" name="GPIO20" type="bidirectional"/>
+        <pin num="32" name="GPIO21" type="bidirectional"/>
+        <pin num="33" name="IOVDD" type="passive"/>
+        <pin num="34" name="GPIO22" type="bidirectional"/>
+        <pin num="35" name="GPIO23" type="bidirectional"/>
+        <pin num="36" name="GPIO24" type="bidirectional"/>
+        <pin num="37" name="GPIO25" type="bidirectional"/>
+        <pin num="38" name="GPIO26/ADC0" type="bidirectional"/>
+        <pin num="39" name="GPIO27/ADC1" type="bidirectional"/>
+        <pin num="40" name="GPIO28/ADC2" type="bidirectional"/>
+        <pin num="41" name="GPIO29/ADC3" type="bidirectional"/>
+        <pin num="42" name="IOVDD" type="passive"/>
+        <pin num="43" name="ADC_AVDD" type="power_in"/>
+        <pin num="44" name="VREG_VIN" type="power_in"/>
+        <pin num="45" name="VREG_VOUT" type="power_out"/>
+        <pin num="46" name="USB_DM" type="bidirectional"/>
+        <pin num="47" name="USB_DP" type="bidirectional"/>
+        <pin num="48" name="USB_VDD" type="power_in"/>
+        <pin num="49" name="IOVDD" type="passive"/>
+        <pin num="50" name="DVDD" type="passive"/>
+        <pin num="51" name="QSPI_SD3" type="bidirectional"/>
+        <pin num="52" name="QSPI_SCLK" type="output"/>
+        <pin num="53" name="QSPI_SD0" type="bidirectional"/>
+        <pin num="54" name="QSPI_SD2" type="bidirectional"/>
+        <pin num="55" name="QSPI_SD1" type="bidirectional"/>
+        <pin num="56" name="~{QSPI_SS}" type="output"/>
+        <pin num="57" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="SW_SPST">
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint">uni-footprints:TestPad_1.5x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="USBLC6-2SC6">
+      <description>Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</description>
+      <docs>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6-2SC6</field>
+        <field name="Footprint">uni-footprints:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint">uni-footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="uni-symbols" part="W25Q128JVS">
+      <description>128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8</description>
+      <docs>https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</docs>
+      <footprints>
+        <fp>*SOIC*5.3x5.3mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">W25Q128JVS</field>
+        <field name="Footprint">uni-footprints:SOIC-8_5.3x5.3mm_P1.27mm</field>
+        <field name="Datasheet">https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</field>
+        <field name="Description">128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{CS}" type="input"/>
+        <pin num="2" name="DO/IO_{1}" type="bidirectional"/>
+        <pin num="3" name="~{WP}/IO_{2}" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="DI/IO_{0}" type="bidirectional"/>
+        <pin num="6" name="CLK" type="input"/>
+        <pin num="7" name="~{HOLD}/~{RESET}/IO_{3}" type="bidirectional"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="uni-symbols">
+      <uri>${KIPRJMOD}/uni-symbols.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+1V1" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="DVDD_23" pintype="power_in"/>
+      <node ref="U1" pin="45" pinfunction="VREG_VOUT_45" pintype="power_out"/>
+      <node ref="U1" pin="50" pinfunction="DVDD_50" pintype="passive"/>
+    </net>
+    <net code="2" name="+3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IOVDD_1" pintype="power_in"/>
+      <node ref="U1" pin="10" pinfunction="IOVDD_10" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="IOVDD_22" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="IOVDD_33" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="IOVDD_42" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="ADC_AVDD_43" pintype="power_in"/>
+      <node ref="U1" pin="44" pinfunction="VREG_VIN_44" pintype="power_in"/>
+      <node ref="U1" pin="48" pinfunction="USB_VDD_48" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="IOVDD_49" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U3" pin="5" pinfunction="VOUT_5" pintype="power_out"/>
+    </net>
+    <net code="3" name="+5V" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="4" name="/CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/QSPI_SCLK" class="Default">
+      <node ref="U1" pin="52" pinfunction="QSPI_SCLK_52" pintype="output"/>
+      <node ref="U2" pin="6" pinfunction="CLK_6" pintype="input"/>
+    </net>
+    <net code="7" name="/QSPI_SD0" class="Default">
+      <node ref="U1" pin="53" pinfunction="QSPI_SD0_53" pintype="bidirectional"/>
+      <node ref="U2" pin="5" pinfunction="DI/IO_{0}_5" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/QSPI_SD1" class="Default">
+      <node ref="U1" pin="55" pinfunction="QSPI_SD1_55" pintype="bidirectional"/>
+      <node ref="U2" pin="2" pinfunction="DO/IO_{1}_2" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/QSPI_SD2" class="Default">
+      <node ref="U1" pin="54" pinfunction="QSPI_SD2_54" pintype="bidirectional"/>
+      <node ref="U2" pin="3" pinfunction="~{WP}/IO_{2}_3" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/QSPI_SD3" class="Default">
+      <node ref="U1" pin="51" pinfunction="QSPI_SD3_51" pintype="bidirectional"/>
+      <node ref="U2" pin="7" pinfunction="~{HOLD}/~{RESET}/IO_{3}_7" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/QSPI_SS" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="56" pinfunction="~{QSPI_SS}_56" pintype="output"/>
+      <node ref="U2" pin="1" pinfunction="~{CS}_1" pintype="input"/>
+    </net>
+    <net code="12" name="/RP_D+" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="USB_DP_47" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/RP_D-" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="USB_DM_46" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/SWCLK" class="Default">
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="SWCLK_24" pintype="input"/>
+    </net>
+    <net code="15" name="/SWDIO" class="Default">
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="SWDIO_25" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/USB_D+" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="17" name="/USB_D-" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="18" name="/XIN" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="XIN_20" pintype="input"/>
+      <node ref="Y1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/XOUT" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="XOUT_21" pintype="output"/>
+    </net>
+    <net code="20" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="TESTEN_19" pintype="input"/>
+      <node ref="U1" pin="57" pinfunction="GND_57" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Y1" pin="2" pinfunction="G_2" pintype="passive"/>
+      <node ref="Y1" pin="4" pinfunction="G_4" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(C17-Pad1)" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="Y1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX1" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX2" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX3" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX4" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX5" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX6" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX7" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(D8-A)" class="Default">
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX8" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(D9-A)" class="Default">
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX9" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D10-A)" class="Default">
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX10" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(D11-A)" class="Default">
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX11" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D12-A)" class="Default">
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX12" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(D13-A)" class="Default">
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX13" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(D14-A)" class="Default">
+      <node ref="D14" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX14" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(D15-A)" class="Default">
+      <node ref="D15" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX15" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(D16-A)" class="Default">
+      <node ref="D16" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX16" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(D17-A)" class="Default">
+      <node ref="D17" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX17" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(D18-A)" class="Default">
+      <node ref="D18" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX18" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(D19-A)" class="Default">
+      <node ref="D19" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX19" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(D20-A)" class="Default">
+      <node ref="D20" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX20" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(D21-A)" class="Default">
+      <node ref="D21" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX21" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(D22-A)" class="Default">
+      <node ref="D22" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX22" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(D23-A)" class="Default">
+      <node ref="D23" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX23" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="45" name="Net-(D24-A)" class="Default">
+      <node ref="D24" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX24" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(D25-A)" class="Default">
+      <node ref="D25" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX25" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="47" name="Net-(D26-A)" class="Default">
+      <node ref="D26" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX26" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="48" name="Net-(D27-A)" class="Default">
+      <node ref="D27" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX27" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="49" name="Net-(D28-A)" class="Default">
+      <node ref="D28" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="MX28" pin="2" pinfunction="ROW_2" pintype="passive"/>
+    </net>
+    <net code="50" name="Net-(SW2-A)" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="51" name="VBUS" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+    </net>
+    <net code="52" name="col0" class="Default">
+      <node ref="MX1" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX12" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="GPIO28/ADC2_40" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="col1" class="Default">
+      <node ref="MX13" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX2" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="GPIO27/ADC1_39" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="col2" class="Default">
+      <node ref="MX14" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX23" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX3" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="GPIO26/ADC0_38" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="col3" class="Default">
+      <node ref="MX15" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX24" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX4" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="GPIO18_29" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="col4" class="Default">
+      <node ref="MX16" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX25" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX5" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="GPIO20_31" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="col5" class="Default">
+      <node ref="MX17" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX26" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX6" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GPIO9_12" pintype="bidirectional"/>
+    </net>
+    <net code="58" name="col6" class="Default">
+      <node ref="MX18" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX27" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX7" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="GPIO8_11" pintype="bidirectional"/>
+    </net>
+    <net code="59" name="col7" class="Default">
+      <node ref="MX19" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX28" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX8" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="GPIO7_9" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="col8" class="Default">
+      <node ref="MX20" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX9" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GPIO6_8" pintype="bidirectional"/>
+    </net>
+    <net code="61" name="col9" class="Default">
+      <node ref="MX10" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX21" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GPIO5_7" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="col10" class="Default">
+      <node ref="MX11" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="MX22" pin="1" pinfunction="COL_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="GPIO4_6" pintype="bidirectional"/>
+    </net>
+    <net code="63" name="reset" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="RUN_26" pintype="input"/>
+    </net>
+    <net code="64" name="row0" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="GPIO29/ADC3_41" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="row1" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D14" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D15" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D16" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D17" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D18" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D19" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D20" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D21" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D22" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="GPIO19_30" pintype="bidirectional"/>
+    </net>
+    <net code="66" name="row2" class="Default">
+      <node ref="D23" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D24" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D25" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D26" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D27" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D28" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GPIO10_13" pintype="bidirectional"/>
+    </net>
+    <net code="67" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-GPIO0-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="GPIO0_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-GPIO1-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="GPIO1_3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-GPIO2-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="GPIO2_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-GPIO3-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="GPIO3_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-GPIO11-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="GPIO11_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-GPIO12-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="GPIO12_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-GPIO13-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="GPIO13_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-GPIO14-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="GPIO14_17" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-GPIO15-Pad18)" class="Default">
+      <node ref="U1" pin="18" pinfunction="GPIO15_18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-GPIO16-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="GPIO16_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-GPIO17-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="GPIO17_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-GPIO21-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="GPIO21_32" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1-GPIO22-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="GPIO22_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1-GPIO23-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="GPIO23_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1-GPIO24-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="GPIO24_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1-GPIO25-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="GPIO25_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

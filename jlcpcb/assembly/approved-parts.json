@@ -1,0 +1,70 @@
+{
+  "mcu": {
+    "references": ["U1"],
+    "value": "RP2040", "footprint": "uni-footprints:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias", "MPN": "RP2040", "LCSC": "C2040", "side": "bottom"
+  },
+  "flash": {
+    "references": ["U2"],
+    "value": "W25Q128JVSIQ", "footprint": "uni-footprints:SOIC-8_5.3x5.3mm_P1.27mm", "MPN": "W25Q128JVSIQ", "LCSC": "C97521", "side": "bottom"
+  },
+  "ldo": {
+    "references": ["U3"],
+    "value": "AP2112K-3.3", "footprint": "uni-footprints:SOT-23-5", "MPN": "AP2112K-3.3TRG1", "LCSC": "C51118", "side": "bottom"
+  },
+  "usb-esd": {
+    "references": ["U4"],
+    "value": "USBLC6-2SC6", "footprint": "uni-footprints:SOT-23-6", "MPN": "USBLC6-2SC6", "LCSC": "C7519", "side": "bottom"
+  },
+  "usb-c": {
+    "references": ["J1"],
+    "value": "USB-C", "footprint": "uni-footprints:USB_C_Receptacle_HRO_TYPE-C-31-M-12", "MPN": "TYPE-C-31-M-12", "LCSC": "C165948", "side": "bottom"
+  },
+  "crystal": {
+    "references": ["Y1"],
+    "value": "12MHz", "footprint": "uni-footprints:Crystal_SMD_3225-4Pin_3.2x2.5mm", "MPN": "ABM8-272-T3", "LCSC": "C20625731", "side": "bottom"
+  },
+  "fuse": {
+    "references": ["F1"],
+    "value": "500mA", "footprint": "uni-footprints:Fuse_1206_3216Metric", "MPN": "MF-NSMF050-2", "LCSC": "C75464", "side": "bottom"
+  },
+  "cap-100n": {
+    "references": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11"],
+    "value": "100nF", "footprint": "uni-footprints:C_0402_1005Metric", "MPN": "CL05B104KO5NNNC", "LCSC": "C1525", "side": "bottom"
+  },
+  "cap-1u": {
+    "references": ["C12", "C13"],
+    "value": "1uF", "footprint": "uni-footprints:C_0402_1005Metric", "MPN": "CL05A105KA5NQNC", "LCSC": "C52923", "side": "bottom"
+  },
+  "cap-10u": {
+    "references": ["C14", "C15"],
+    "value": "10uF", "footprint": "uni-footprints:C_0603_1608Metric", "MPN": "CL10A106KP8NNNC", "LCSC": "C19702", "side": "bottom"
+  },
+  "cap-15p": {
+    "references": ["C16", "C17"],
+    "value": "15pF", "footprint": "uni-footprints:C_0402_1005Metric", "MPN": "0402CG150J500NT", "LCSC": "C1548", "side": "bottom"
+  },
+  "res-5k1": {
+    "references": ["R1", "R2"],
+    "value": "5.1k", "footprint": "uni-footprints:R_0402_1005Metric", "MPN": "0402WGF5101TCE", "LCSC": "C25905", "side": "bottom"
+  },
+  "res-27": {
+    "references": ["R3", "R4"],
+    "value": "27", "footprint": "uni-footprints:R_0402_1005Metric", "MPN": "0402WGF270JTCE", "LCSC": "C25100", "side": "bottom"
+  },
+  "res-10k": {
+    "references": ["R5"],
+    "value": "10k", "footprint": "uni-footprints:R_0402_1005Metric", "MPN": "0402WGF1002TCE", "LCSC": "C25744", "side": "bottom"
+  },
+  "res-1k": {
+    "references": ["R6", "R7"],
+    "value": "1k", "footprint": "uni-footprints:R_0402_1005Metric", "MPN": "0402WGF1001TCE", "LCSC": "C11702", "side": "bottom"
+  },
+  "diode": {
+    "references": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12", "D13", "D14", "D15", "D16", "D17", "D18", "D19", "D20", "D21", "D22", "D23", "D24", "D25", "D26", "D27", "D28"],
+    "value": "SOD-123", "footprint": "uni-footprints:D_SOD123", "MPN": "1N4148W", "LCSC": "C81598", "side": "bottom"
+  },
+  "tact-switch": {
+    "references": ["SW1", "SW2"],
+    "value": "SW_SPST", "footprint": "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A", "MPN": "TS-1187A-B-A-B", "LCSC": "C318884", "side": "bottom"
+  }
+}

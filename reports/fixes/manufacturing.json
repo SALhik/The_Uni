@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "errors": [],
+  "mounting_boards_checked": [
+    "Case/3dp-full-case/full-case-inner.kicad_pcb",
+    "Case/3dp-full-case/full-case.kicad_pcb",
+    "Case/backplate/back-plate.kicad_pcb",
+    "Case/switchplate/Alps/alps-plate.kicad_pcb",
+    "Case/switchplate/MX-Choc/mx-choc-plate.kicad_pcb"
+  ],
+  "plated_shared_holes": 28,
+  "plated_slots": 0,
+  "usb_shield_slots": 4,
+  "npth_locator_slots": 56,
+  "mounting_holes": 6,
+  "scope": "JLCPCB plated-slot ratio, M2 holes/registration, courtyard presence, shared-hole/NPTH-slot counts, SMT-only assembled parts, TP/FID SMD-only enforcement and mounting-hole metadata agreement; physical fit still required."
+}

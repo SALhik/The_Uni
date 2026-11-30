@@ -1,0 +1,1057 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T09:14:05",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/70ebe477-1e0a-4b89-81cc-39182c34e443",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 Hidden pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 1.0795,
+                                "y": 1.1049
+                            },
+                            "uuid": "769166cd-5aba-4989-a9b9-a5600f87f6a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [RAW, Power input, Line]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.0795
+                            },
+                            "uuid": "f00bb5c8-afd7-4ed4-8c28-66d39ea5f189"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [RAW, Power input, Line]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.0795
+                            },
+                            "uuid": "f00bb5c8-afd7-4ed4-8c28-66d39ea5f189"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [D0/TX/GPIO0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "f5bb64e7-9517-4bbb-83e2-6eb81eb3245f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 2 [D1/RX/GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.1049
+                            },
+                            "uuid": "b0d338e8-645a-4bf2-9b1b-72ac547d8da5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [D2/GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.1811
+                            },
+                            "uuid": "876f7eb1-f7ae-4328-9dd1-00e4d8af7469"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 6 [D3/GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2065
+                            },
+                            "uuid": "63b63b37-6bc3-4e8b-95d6-59fff8e569a1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600acfdd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D12 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600b9266"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX1 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006008e628"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX12 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060095bbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600b9c99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D13 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600b9c9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX2 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006008f8f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX13 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060095b40"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600ba4e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D14 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600ba4ef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D23 [D_Small-Device]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bd975"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX3 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060093776"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX14 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060095bc8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX23 [MX-NoLED]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009990c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0105 [GND-power]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.2446
+                            },
+                            "uuid": "981ca761-e4a5-456a-aa1e-bf708f8eb19e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D4 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bac6d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D15 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bac73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D24 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600be1c4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0104 [+3V3-power]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 1.1557
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010d314"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX4 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009497e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX15 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060095bdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX24 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600999ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 [GND-power]",
+                            "pos": {
+                                "x": 1.0795,
+                                "y": 1.1049
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000601031e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D5 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.1303,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bb38f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D16 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.1303,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bb395"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D25 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.1303,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600ef1fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX5 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060094928"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX16 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060095bd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX25 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600eed95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D6 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.5113,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bbaa9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D17 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.5113,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bbaaf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D26 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.5113,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600be3c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX6 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a770"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX17 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX26 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D7 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bbeeb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D18 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bbef1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D27 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600be81c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0103 [GND-power]",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 1.1557
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060103aae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX7 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a666"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX18 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a798"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX27 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0102 [GND-power]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 1.1303
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060103715"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D8 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.7653,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bc31b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D19 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.7653,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bc321"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D28 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.7653,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600f4c34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX8 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a77a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX19 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX28 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600f4962"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D9 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bcc93"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D20 [D_Small-Device]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bcc99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX9 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a78e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX20 [MX-NoLED]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D10 [D_Small-Device]",
+                            "pos": {
+                                "x": 2.0193,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bd119"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D21 [D_Small-Device]",
+                            "pos": {
+                                "x": 2.0193,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bd11f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX10 [MX-NoLED]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a784"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX21 [MX-NoLED]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006009a7b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D11 [D_Small-Device]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 0.5969
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bd91b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'unisplit_orthosteno-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol D22 [D_Small-Device]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600bd921"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX11 [MX-NoLED]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 0.5334
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600a326c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MX_Alps_Hybrid'",
+                    "items": [
+                        {
+                            "description": "Symbol MX22 [MX-NoLED]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 0.6604
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600a3466"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "unisplit_orthosteno.kicad_sch"
+}

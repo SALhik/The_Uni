@@ -1,0 +1,58 @@
+[
+  {
+    "check": "main-erc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nSaved ERC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/main-erc.json\n"
+  },
+  {
+    "check": "connectivity",
+    "exit_code": 0,
+    "output": "{\n      \"switch\": \"MX12\",\n      \"diode\": \"D12\",\n      \"row\": \"row1\",\n      \"column\": \"col0\"\n    },\n    {\n      \"switch\": \"MX13\",\n      \"diode\": \"D13\",\n      \"row\": \"row1\",\n      \"column\": \"col1\"\n    },\n    {\n      \"switch\": \"MX14\",\n      \"diode\": \"D14\",\n      \"row\": \"row1\",\n      \"column\": \"col2\"\n    },\n    {\n      \"switch\": \"MX15\",\n      \"diode\": \"D15\",\n      \"row\": \"row1\",\n      \"column\": \"col3\"\n    },\n    {\n      \"switch\": \"MX16\",\n      \"diode\": \"D16\",\n      \"row\": \"row1\",\n      \"column\": \"col4\"\n    },\n    {\n      \"switch\": \"MX17\",\n      \"diode\": \"D17\",\n      \"row\": \"row1\",\n      \"column\": \"col5\"\n    },\n    {\n      \"switch\": \"MX18\",\n      \"diode\": \"D18\",\n      \"row\": \"row1\",\n      \"column\": \"col6\"\n    },\n    {\n      \"switch\": \"MX19\",\n      \"diode\": \"D19\",\n      \"row\": \"row1\",\n      \"column\": \"col7\"\n    },\n    {\n      \"switch\": \"MX20\",\n      \"diode\": \"D20\",\n      \"row\": \"row1\",\n      \"column\": \"col8\"\n    },\n    {\n      \"switch\": \"MX21\",\n      \"diode\": \"D21\",\n      \"row\": \"row1\",\n      \"column\": \"col9\"\n    },\n    {\n      \"switch\": \"MX22\",\n      \"diode\": \"D22\",\n      \"row\": \"row1\",\n      \"column\": \"col10\"\n    },\n    {\n      \"switch\": \"MX23\",\n      \"diode\": \"D23\",\n      \"row\": \"row2\",\n      \"column\": \"col2\"\n    },\n    {\n      \"switch\": \"MX24\",\n      \"diode\": \"D24\",\n      \"row\": \"row2\",\n      \"column\": \"col3\"\n    },\n    {\n      \"switch\": \"MX25\",\n      \"diode\": \"D25\",\n      \"row\": \"row2\",\n      \"column\": \"col4\"\n    },\n    {\n      \"switch\": \"MX26\",\n      \"diode\": \"D26\",\n      \"row\": \"row2\",\n      \"column\": \"col5\"\n    },\n    {\n      \"switch\": \"MX27\",\n      \"diode\": \"D27\",\n      \"row\": \"row2\",\n      \"column\": \"col6\"\n    },\n    {\n      \"switch\": \"MX28\",\n      \"diode\": \"D28\",\n      \"row\": \"row2\",\n      \"column\": \"col7\"\n    }\n  ],\n  \"gpio_map\": {\n    \"20\": [\n      \"row0\",\n      29\n    ],\n    \"14\": [\n      \"row1\",\n      19\n    ],\n    \"13\": [\n      \"row2\",\n      10\n    ],\n    \"19\": [\n      \"col0\",\n      28\n    ],\n    \"18\": [\n      \"col1\",\n      27\n    ],\n    \"17\": [\n      \"col2\",\n      26\n    ],\n    \"16\": [\n      \"col3\",\n      18\n    ],\n    \"15\": [\n      \"col4\",\n      20\n    ],\n    \"12\": [\n      \"col5\",\n      9\n    ],\n    \"11\": [\n      \"col6\",\n      8\n    ],\n    \"10\": [\n      \"col7\",\n      7\n    ],\n    \"9\": [\n      \"col8\",\n      6\n    ],\n    \"8\": [\n      \"col9\",\n      5\n    ],\n    \"7\": [\n      \"col10\",\n      4\n    ]\n  },\n  \"assembly_parts_checked\": 29,\n  \"scope\": \"Logical pad nets, approved part identities and assembly placement; not a DRC or physical build test.\"\n}\n"
+  },
+  {
+    "check": "regression",
+    "exit_code": 0,
+    "output": "test_approved_parts (test_design_checks.AssemblyChecks.test_approved_parts) ... ok\ntest_faults_rejected (test_design_checks.AssemblyChecks.test_faults_rejected) ... ok\ntest_pcb_identity_rejected (test_design_checks.AssemblyChecks.test_pcb_identity_rejected) ... ok\ntest_clean_tree_controlled (test_design_checks.ExportProvenanceChecks.test_clean_tree_controlled) ... ok\ntest_dirty_tree_allowed_with_flag (test_design_checks.ExportProvenanceChecks.test_dirty_tree_allowed_with_flag) ... ok\ntest_dirty_tree_rejected_without_allow_dirty (test_design_checks.ExportProvenanceChecks.test_dirty_tree_rejected_without_allow_dirty) ... ok\ntest_alps_stale_m4_metadata_rejected (test_design_checks.ManufacturingChecks.test_alps_stale_m4_metadata_rejected) ... ok\ntest_current_geometry (test_design_checks.ManufacturingChecks.test_current_geometry) ... ok\ntest_module_orientation_key_restored_rejected (test_design_checks.ManufacturingChecks.test_module_orientation_key_restored_rejected) ... ok\ntest_no_stale_outputs (test_design_checks.ManufacturingChecks.test_no_stale_outputs) ... ok\ntest_npth_locator_slot_missing_rejected (test_design_checks.ManufacturingChecks.test_npth_locator_slot_missing_rejected) ... ok\ntest_original_slot_and_alps_hole_rejected (test_design_checks.ManufacturingChecks.test_original_slot_and_alps_hole_rejected) ... ok\ntest_publish_rollback (test_design_checks.ManufacturingChecks.test_publish_rollback) ... ok\ntest_shared_hole_land_altered_rejected (test_design_checks.ManufacturingChecks.test_shared_hole_land_altered_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 38.695s\n\nOK\n"
+  },
+  {
+    "check": "main-drc",
+    "exit_code": 0,
+    "output": "Reran outside sandbox after macOS zone-fill GUI-service abort: Found 0 violations; 0 unconnected items; 0 schematic parity issues.",
+    "initial_sandbox_exit_code": -6
+  },
+  {
+    "check": "full-case-bezels-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/full-case-bezels-drc.json\n"
+  },
+  {
+    "check": "full-case-inner-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/full-case-inner-drc.json\n"
+  },
+  {
+    "check": "full-case-outer-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/full-case-outer-drc.json\n"
+  },
+  {
+    "check": "full-case-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/full-case-drc.json\n"
+  },
+  {
+    "check": "back-plate-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/back-plate-drc.json\n"
+  },
+  {
+    "check": "alps-plate-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/alps-plate-drc.json\n"
+  },
+  {
+    "check": "mx-choc-plate-drc",
+    "exit_code": 0,
+    "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/huang/Documents/The_Uni/reports/final-review-2026-11-18/mx-choc-plate-drc.json\n"
+  }
+]

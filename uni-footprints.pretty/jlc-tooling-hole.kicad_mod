@@ -1,13 +1,64 @@
-(footprint "jlc-tooling-hole" (version 20210228) (generator pcbnew) (layer "F.Cu")
-  (tedit 6070CDD4)
-  (fp_text reference "jlc**" (at 0 -0.5 unlocked) (layer "F.Fab")
-    (effects (font (size 1 1) (thickness 0.15)))
-    (tstamp ee5ed6a0-ca30-4ec8-925d-9368563c7e19)
-  )
-  (fp_text value "jlc-tooling-hole" (at 0 1 unlocked) (layer "F.Fab")
-    (effects (font (size 1 1) (thickness 0.15)))
-    (tstamp 5c7368dc-de79-471e-9d27-593a25a8b025)
-  )
-  (pad "" np_thru_hole circle (at 0 0) (size 1.152 1.152) (drill 1.152) (layers F&B.Cu *.Mask)
-    (solder_mask_margin 0.148) (solder_paste_margin 1.152) (zone_connect 0) (tstamp ad3d2664-e822-40a8-8358-7a94540baf49))
+(footprint "jlc-tooling-hole"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "jlc**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ee5ed6a0-ca30-4ec8-925d-9368563c7e19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "jlc-tooling-hole"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5c7368dc-de79-471e-9d27-593a25a8b025")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcea5eac-06c1-43e3-9228-17f6cb3ca62e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cfcd01b-03b2-4969-9bd9-f5083b4379b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.152 1.152)
+		(drill 1.152)
+		(layers "*.Cu" "*.Mask")
+		(solder_mask_margin 0.148)
+		(solder_paste_margin 1.152)
+		(zone_connect 0)
+		(uuid "ad3d2664-e822-40a8-8358-7a94540baf49")
+	)
+	(embedded_fonts no)
 )

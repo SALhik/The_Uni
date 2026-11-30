@@ -1,0 +1,15 @@
+{
+  "qmk_repository": "https://github.com/qmk/qmk_firmware",
+  "qmk_commit": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
+  "upstream_keyboard": "stenokeyboards/the_uni/rp_2040",
+  "upstream_source_sha256": {
+    "info.json": "7157d9c5da54e587780d081d88a3737d9114444d4b69fb452223108c0dd5f6e6",
+    "rp_2040/keyboard.json": "85967ac3f700e90185b0d6886f196fdf109021f10f18dde999591fea2afc5638",
+    "rp_2040/config.h": "cd1018deedd6cf9d1564706857035770c800fcebf9a3a2d18cf76a1b180af2b3",
+    "keymaps/default/keymap.c": "d2b1c35b50b9410293007f251f1830c88208d5d43fbf1c0a0354bd6ccd21b1de",
+    "keymaps/qwerty/keymap.c": "f08db9a5dd0b7f8e90b5ac97707a9506de9cb7744bfb288dd7fda9dc4b66ed7d"
+  },
+  "official_download_repository": "https://github.com/petercpark/stenokeyboards-firmware",
+  "official_download_commit": "5c48c493819b1e41ce7ceae1519e6b4e8be105c9",
+  "note": "Source adaptation of the upstream QMK Uni v4 definition; not an official StenoKeyboards release or a reconstruction of its prebuilt UF2 binaries."
+}

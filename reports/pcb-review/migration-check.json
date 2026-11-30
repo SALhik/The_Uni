@@ -1,0 +1,57 @@
+{
+  "baseline_commit": "3cd1b8367de72abe4b3b688cf0a41f57742a3c42",
+  "tool_version": "10.0.5",
+  "scope": "Pad sizes, drills, offsets, rotations, plating, positions and nets; tracks including arc midpoints; standalone Edge.Cuts geometry; footprint placements; zone count. Excludes zone fill polygons, footprint artwork, and arbitrary graphic artwork. Net renames are normalized; mechanical reference names are omitted.",
+  "boards": {
+    "unisplit_orthosteno.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/3dp-full-case/full-case-bezels.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/3dp-full-case/full-case-inner.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/3dp-full-case/full-case-outer.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/3dp-full-case/full-case.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/backplate/back-plate.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/switchplate/Alps/alps-plate.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    },
+    "Case/switchplate/MX-Choc/mx-choc-plate.kicad_pcb": {
+      "footprints": true,
+      "tracks": true,
+      "edges": true,
+      "zone_count": true
+    }
+  },
+  "passed": true,
+  "schematic_connectivity_preserved": true
+}

@@ -1,0 +1,16 @@
+{
+  "same_after_timestamp_removal": {
+    "unisplit_orthosteno-B_Cu.gbl": true,
+    "unisplit_orthosteno-B_Mask.gbs": true,
+    "unisplit_orthosteno-B_Paste.gbp": true,
+    "unisplit_orthosteno-B_Silkscreen.gbo": true,
+    "unisplit_orthosteno-Edge_Cuts.gm1": true,
+    "unisplit_orthosteno-F_Cu.gtl": true,
+    "unisplit_orthosteno-F_Mask.gts": true,
+    "unisplit_orthosteno-F_Paste.gtp": true,
+    "unisplit_orthosteno-F_Silkscreen.gto": true,
+    "unisplit_orthosteno-NPTH.drl": true,
+    "unisplit_orthosteno-PTH.drl": true
+  },
+  "firmware_hash_mismatches": []
+}

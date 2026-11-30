@@ -1,0 +1,237 @@
+{
+  "passed": true,
+  "errors": [],
+  "net_count": 85,
+  "logical_pin_count": 270,
+  "switch_count": 28,
+  "matrix": [
+    {
+      "switch": "MX1",
+      "diode": "D1",
+      "row": "row0",
+      "column": "col0"
+    },
+    {
+      "switch": "MX2",
+      "diode": "D2",
+      "row": "row0",
+      "column": "col1"
+    },
+    {
+      "switch": "MX3",
+      "diode": "D3",
+      "row": "row0",
+      "column": "col2"
+    },
+    {
+      "switch": "MX4",
+      "diode": "D4",
+      "row": "row0",
+      "column": "col3"
+    },
+    {
+      "switch": "MX5",
+      "diode": "D5",
+      "row": "row0",
+      "column": "col4"
+    },
+    {
+      "switch": "MX6",
+      "diode": "D6",
+      "row": "row0",
+      "column": "col5"
+    },
+    {
+      "switch": "MX7",
+      "diode": "D7",
+      "row": "row0",
+      "column": "col6"
+    },
+    {
+      "switch": "MX8",
+      "diode": "D8",
+      "row": "row0",
+      "column": "col7"
+    },
+    {
+      "switch": "MX9",
+      "diode": "D9",
+      "row": "row0",
+      "column": "col8"
+    },
+    {
+      "switch": "MX10",
+      "diode": "D10",
+      "row": "row0",
+      "column": "col9"
+    },
+    {
+      "switch": "MX11",
+      "diode": "D11",
+      "row": "row0",
+      "column": "col10"
+    },
+    {
+      "switch": "MX12",
+      "diode": "D12",
+      "row": "row1",
+      "column": "col0"
+    },
+    {
+      "switch": "MX13",
+      "diode": "D13",
+      "row": "row1",
+      "column": "col1"
+    },
+    {
+      "switch": "MX14",
+      "diode": "D14",
+      "row": "row1",
+      "column": "col2"
+    },
+    {
+      "switch": "MX15",
+      "diode": "D15",
+      "row": "row1",
+      "column": "col3"
+    },
+    {
+      "switch": "MX16",
+      "diode": "D16",
+      "row": "row1",
+      "column": "col4"
+    },
+    {
+      "switch": "MX17",
+      "diode": "D17",
+      "row": "row1",
+      "column": "col5"
+    },
+    {
+      "switch": "MX18",
+      "diode": "D18",
+      "row": "row1",
+      "column": "col6"
+    },
+    {
+      "switch": "MX19",
+      "diode": "D19",
+      "row": "row1",
+      "column": "col7"
+    },
+    {
+      "switch": "MX20",
+      "diode": "D20",
+      "row": "row1",
+      "column": "col8"
+    },
+    {
+      "switch": "MX21",
+      "diode": "D21",
+      "row": "row1",
+      "column": "col9"
+    },
+    {
+      "switch": "MX22",
+      "diode": "D22",
+      "row": "row1",
+      "column": "col10"
+    },
+    {
+      "switch": "MX23",
+      "diode": "D23",
+      "row": "row2",
+      "column": "col2"
+    },
+    {
+      "switch": "MX24",
+      "diode": "D24",
+      "row": "row2",
+      "column": "col3"
+    },
+    {
+      "switch": "MX25",
+      "diode": "D25",
+      "row": "row2",
+      "column": "col4"
+    },
+    {
+      "switch": "MX26",
+      "diode": "D26",
+      "row": "row2",
+      "column": "col5"
+    },
+    {
+      "switch": "MX27",
+      "diode": "D27",
+      "row": "row2",
+      "column": "col6"
+    },
+    {
+      "switch": "MX28",
+      "diode": "D28",
+      "row": "row2",
+      "column": "col7"
+    }
+  ],
+  "gpio_map": {
+    "41": [
+      "row0",
+      29
+    ],
+    "30": [
+      "row1",
+      19
+    ],
+    "13": [
+      "row2",
+      10
+    ],
+    "40": [
+      "col0",
+      28
+    ],
+    "39": [
+      "col1",
+      27
+    ],
+    "38": [
+      "col2",
+      26
+    ],
+    "29": [
+      "col3",
+      18
+    ],
+    "31": [
+      "col4",
+      20
+    ],
+    "12": [
+      "col5",
+      9
+    ],
+    "11": [
+      "col6",
+      8
+    ],
+    "9": [
+      "col7",
+      7
+    ],
+    "8": [
+      "col8",
+      6
+    ],
+    "7": [
+      "col9",
+      5
+    ],
+    "6": [
+      "col10",
+      4
+    ]
+  },
+  "assembly_parts_checked": 61,
+  "scope": "Logical pad nets, approved part identities and assembly placement; not a DRC or physical build test."
+}

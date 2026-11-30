@@ -1,0 +1,56 @@
+{
+  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "previous_matrix_pins": {
+    "rows": [
+      "GP29",
+      "GP19",
+      "GP10"
+    ],
+    "cols": [
+      "GP28",
+      "GP27",
+      "GP26",
+      "GP18",
+      "GP20",
+      "GP9",
+      "GP8",
+      "GP7",
+      "GP6",
+      "GP5",
+      "GP4"
+    ]
+  },
+  "official_v4_matrix_pins": {
+    "cols": [
+      "GP24",
+      "GP23",
+      "GP21",
+      "GP20",
+      "GP19",
+      "GP6",
+      "GP5",
+      "GP4",
+      "GP3",
+      "GP2",
+      "GP1"
+    ],
+    "rows": [
+      "GP25",
+      "GP18",
+      "GP17"
+    ]
+  },
+  "same_layout": true,
+  "same_diode_direction": true,
+  "keymaps": {
+    "default": {
+      "same_key_assignments": true,
+      "key_count": 28
+    },
+    "qwerty": {
+      "same_key_assignments": true,
+      "key_count": 28
+    }
+  },
+  "hardware_tested": false
+}

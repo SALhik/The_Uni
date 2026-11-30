@@ -1,0 +1,92 @@
+{
+  "fabrication": {
+    "sources": 27,
+    "outputs": 62,
+    "mismatches": []
+  },
+  "firmware": {
+    "sources": 13,
+    "outputs": 4,
+    "mismatches": []
+  },
+  "drc": [
+    {
+      "board": "alps-plate-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "back-plate-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "full-case-bezels-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "full-case-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "full-case-inner-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "full-case-outer-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "main-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    {
+      "board": "mx-choc-plate-drc",
+      "kicad": "10.0.6",
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  ],
+  "main-erc.json": [],
+  "connectivity.json": true,
+  "manufacturing.json": true,
+  "segment": {
+    "unchanged": true,
+    "count": 390
+  },
+  "via": {
+    "unchanged": true,
+    "count": 14
+  },
+  "gr_line": {
+    "unchanged": true,
+    "count": 350
+  },
+  "gr_arc": {
+    "unchanged": true,
+    "count": 8
+  },
+  "plated_slots": [],
+  "shared_round_holes": 28,
+  "upstream_tracked_clean": true
+}
