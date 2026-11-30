@@ -1,4 +1,5 @@
 Ψ Cleaning with make clean
+QMK Firmware 0.34.8
 Deleting .build/ ... done.
 Ψ Compiling keymap with make -r -R -f builddefs/build_keyboard.mk KEYBOARD=uni_kb2040 KEYMAP=hid KEYBOARD_FILESAFE=uni_kb2040 TARGET=uni_kb2040_hid VERBOSE=false COLOR=true SILENT=false QMK_BIN="qmk"
 

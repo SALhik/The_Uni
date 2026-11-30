@@ -1,6 +1,6 @@
 {
   "qmk_repository": "https://github.com/qmk/qmk_firmware",
-  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "qmk_commit": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
   "upstream_keyboard": "stenokeyboards/the_uni/rp_2040",
   "upstream_source_sha256": {
     "info.json": "7157d9c5da54e587780d081d88a3737d9114444d4b69fb452223108c0dd5f6e6",

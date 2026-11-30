@@ -1,5 +1,5 @@
 {
-  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "qmk_commit": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
   "upstream_keyboard": "stenokeyboards/the_uni/rp_2040",
   "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
   "submodules": {
@@ -21,7 +21,7 @@
   },
   "files": {
     "uni_kb2040_default.uf2": {
-      "sha256": "85ff63e0165caefa6b8145fc4fbb6c1038a5f51e3bf87c6a28b0ba9dd74a694c",
+      "sha256": "d504fb57dfc4bea44317068d9563325b965697d418f83adbfd3edeb245c25352",
       "bytes": 59392,
       "uf2_family": "RP2040",
       "blocks": 116,
@@ -38,7 +38,7 @@
       }
     },
     "uni_kb2040_hid.uf2": {
-      "sha256": "563282cd5f282bbb23042945f831d5471e39ca9fde3e689069ee9235bd44e20b",
+      "sha256": "df27b187a05df53b11c8e047f65671ce8914991e39a9dfa603f4583876ba7df6",
       "bytes": 57344,
       "uf2_family": "RP2040",
       "blocks": 112,
@@ -55,7 +55,7 @@
       }
     },
     "uni_kb2040_qwerty.uf2": {
-      "sha256": "30d97884f0ec94d297f02e27566fce9e47a82403287a3cfcd46f9259e774d0d1",
+      "sha256": "4cb8942ab516434f87ed069ab16a2f471a87f931563a87317c5d8c3ac2c096c8",
       "bytes": 55808,
       "uf2_family": "RP2040",
       "blocks": 109,
@@ -72,7 +72,7 @@
       }
     },
     "uni_kb2040_diagnostic.uf2": {
-      "sha256": "14b712b5e2242ae775ade97dd82b050cef163698323617aabed317cda8b5615f",
+      "sha256": "8a02d4c8ed5fff121c28036072923435a156959aaaf6229d04f43e4556b4f764",
       "bytes": 61952,
       "uf2_family": "RP2040",
       "blocks": 121,
@@ -102,10 +102,10 @@
     "uni_kb2040/keymaps/qwerty/rules.mk": "75abcd53c8c1bcced4839ca538de5f2bd366a742d6967ada414e21736772123a",
     "uni_kb2040/rules.mk": "21db3047f582d135b3b36156347bf3a1958c285d7fa66a77d6bec6e429d898d5",
     "uni_kb2040/uni_kb2040.c": "158a9a3b482a5d59504fba8df6ad0205e07704483ceefa8a3fae0edd59a62a85",
-    "upstream.json": "441e224e9bc1690a66b99762ba37d72c4d11aa80967067eb0cb2b5d617b47a7a",
+    "upstream.json": "bdc459b03b73065c8380e8cba0811970ce4a63b577cdc86d29b664ee0c26c300",
     "patches/plover-hid-reliable-queue.patch": "fbaff03d02273992f0756f067734157d5ec1a193280616b7c76b347923d45b60"
   },
-  "build_script_sha256": "679a2d0c0bd7269b2b25603eb13d5922bcca260ba90e069eb4551ca0212294d3",
+  "build_script_sha256": "7eff6a044061d50832778647a7746e44821b6bd8d81f29fd23557bb64976c062",
   "test_script_sha256": "34e229f7fcd0e15b2e24835f7249584f486e613128cd2a52ba1c1411f475fb3d",
   "fault_tests": {
     "debounce": "per-key noisy-neighbor press/release and timer rollover: PASS",

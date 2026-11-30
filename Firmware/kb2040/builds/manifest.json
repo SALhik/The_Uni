@@ -1,5 +1,5 @@
 {
-  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "qmk_commit": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
   "upstream_keyboard": "stenokeyboards/the_uni/rp_2040",
   "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
   "submodules": {
@@ -8,6 +8,8 @@
     "lib/pico-sdk": "d0c5cac430cc955b65efa0e899748853d9a80928",
     "lib/printf": "c2e3b4e10d281e7f0f694d3ecbd9f320977288cc"
   },
+  "hardware_revision": "A",
+  "device_version": "2.1.0",
   "hardware_tested": false,
   "board": {
     "board": "adafruit_kb2040",
@@ -19,7 +21,7 @@
   },
   "files": {
     "uni_kb2040_default.uf2": {
-      "sha256": "79f50293ead83d58283317df990810b14c86e32012a0dec04b9d6e3a5be7626a",
+      "sha256": "01d5d61fc3c7ab67d4553dc35b26d7212bd60f77bc6cddabf4a026c6778d4688",
       "bytes": 59392,
       "uf2_family": "RP2040",
       "blocks": 116,
@@ -31,11 +33,12 @@
         "eeprom_base": "0x107fe000",
         "xosc_startup_delay_multiplier": 64,
         "xosc_startup_delay": 3008,
+        "xosc_init_startup_delay": 3008,
         "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
       }
     },
     "uni_kb2040_hid.uf2": {
-      "sha256": "7bcb105333a5896b181ec4b739fd1d0675d635ed652cba7089be9f688025e091",
+      "sha256": "2b42e1d683403f316ce0f9d0095c39661808a0c9f3cbcbc7e8f5481de792f651",
       "bytes": 57344,
       "uf2_family": "RP2040",
       "blocks": 112,
@@ -47,11 +50,12 @@
         "eeprom_base": "0x107fe000",
         "xosc_startup_delay_multiplier": 64,
         "xosc_startup_delay": 3008,
+        "xosc_init_startup_delay": 3008,
         "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
       }
     },
     "uni_kb2040_qwerty.uf2": {
-      "sha256": "65a6c6bdfb6d995f6b7ff78b0416b6123960f17b5ec131e79c5b58f82dcfdab3",
+      "sha256": "861a13f708397f2abdca21d9d9f3f8ea7e2bec8e8cce4fdd204417ef4c6ddc84",
       "bytes": 55808,
       "uf2_family": "RP2040",
       "blocks": 109,
@@ -63,11 +67,12 @@
         "eeprom_base": "0x107fe000",
         "xosc_startup_delay_multiplier": 64,
         "xosc_startup_delay": 3008,
+        "xosc_init_startup_delay": 3008,
         "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
       }
     },
     "uni_kb2040_diagnostic.uf2": {
-      "sha256": "07692ba9677ff7b0cb0f6bf3b21e5ac76c51281c1be8606bff8600f881a72300",
+      "sha256": "a263ce5605919f0e4ba366be04e1f466fa38d395b9d9e07a1f6ac6eadc0231b7",
       "bytes": 61952,
       "uf2_family": "RP2040",
       "blocks": 121,
@@ -79,6 +84,7 @@
         "eeprom_base": "0x107fe000",
         "xosc_startup_delay_multiplier": 64,
         "xosc_startup_delay": 3008,
+        "xosc_init_startup_delay": 3008,
         "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
       }
     }
@@ -96,15 +102,15 @@
     "uni_kb2040/keymaps/qwerty/rules.mk": "75abcd53c8c1bcced4839ca538de5f2bd366a742d6967ada414e21736772123a",
     "uni_kb2040/rules.mk": "25a57c17d8ee4e0a2c243d9867941c7b54e82e556d4c2b44d059c959427a6ad3",
     "uni_kb2040/uni_kb2040.c": "1041107aaa60ac323883aedb0cc0c0afbd8fec71de25db852553fc4be7166f1d",
-    "upstream.json": "441e224e9bc1690a66b99762ba37d72c4d11aa80967067eb0cb2b5d617b47a7a",
+    "upstream.json": "bdc459b03b73065c8380e8cba0811970ce4a63b577cdc86d29b664ee0c26c300",
     "patches/plover-hid-reliable-queue.patch": "fbaff03d02273992f0756f067734157d5ec1a193280616b7c76b347923d45b60"
   },
-  "build_script_sha256": "ce3827ffb41cc959c40363906d5883a76e6757cd83b8c0e2aa907811a2ff0979",
-  "test_script_sha256": "0462126c343a70b45fde8653ff5c345edb3cd110df18eb56e4872fa884bc0a53",
+  "build_script_sha256": "7eff6a044061d50832778647a7746e44821b6bd8d81f29fd23557bb64976c062",
+  "test_script_sha256": "34e229f7fcd0e15b2e24835f7249584f486e613128cd2a52ba1c1411f475fb3d",
   "fault_tests": {
     "debounce": "per-key noisy-neighbor press/release and timer rollover: PASS",
     "plover": "HID failed-release retry, ordered chord, session resync, invalid button and overflow: PASS",
-    "transport": "ChibiOS sender inactive/suspended/full retry without queue reset: PASS",
+    "transport": "ChibiOS sender inactive/suspended/full/reset-reservation retry without queue reset: PASS",
     "queue": "USB event queue overflow latches exactly one resync and ignores non-session drops: PASS"
   }
 }
