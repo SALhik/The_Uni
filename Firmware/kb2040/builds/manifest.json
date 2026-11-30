@@ -1,0 +1,110 @@
+{
+  "qmk_commit": "08c662f286ddfd12a985f57b584b02eca5af0ae6",
+  "upstream_keyboard": "stenokeyboards/the_uni/rp_2040",
+  "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
+  "submodules": {
+    "lib/chibios": "6170ddf92d55be54c89b708d1882eea229edeb2c",
+    "lib/chibios-contrib": "5a9ad82b6ba4f649cdb800e8c2bbc9be2d3ce767",
+    "lib/pico-sdk": "d0c5cac430cc955b65efa0e899748853d9a80928",
+    "lib/printf": "c2e3b4e10d281e7f0f694d3ecbd9f320977288cc"
+  },
+  "hardware_tested": false,
+  "board": {
+    "board": "adafruit_kb2040",
+    "overrides": {
+      "PICO_XOSC_STARTUP_DELAY_MULTIPLIER": 64,
+      "PICO_FLASH_SIZE_BYTES": 8388608,
+      "PICO_RP2040_B0_SUPPORTED": 0
+    }
+  },
+  "files": {
+    "uni_kb2040_default.uf2": {
+      "sha256": "79f50293ead83d58283317df990810b14c86e32012a0dec04b9d6e3a5be7626a",
+      "bytes": 59392,
+      "uf2_family": "RP2040",
+      "blocks": 116,
+      "protocol": "Gemini PR",
+      "protocol_symbols_verified": true,
+      "board": {
+        "flash_region_end": "0x10800000",
+        "flash_size_bytes": 8388608,
+        "eeprom_base": "0x107fe000",
+        "xosc_startup_delay_multiplier": 64,
+        "xosc_startup_delay": 3008,
+        "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
+      }
+    },
+    "uni_kb2040_hid.uf2": {
+      "sha256": "7bcb105333a5896b181ec4b739fd1d0675d635ed652cba7089be9f688025e091",
+      "bytes": 57344,
+      "uf2_family": "RP2040",
+      "blocks": 112,
+      "protocol": "Plover HID",
+      "protocol_symbols_verified": true,
+      "board": {
+        "flash_region_end": "0x10800000",
+        "flash_size_bytes": 8388608,
+        "eeprom_base": "0x107fe000",
+        "xosc_startup_delay_multiplier": 64,
+        "xosc_startup_delay": 3008,
+        "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
+      }
+    },
+    "uni_kb2040_qwerty.uf2": {
+      "sha256": "65a6c6bdfb6d995f6b7ff78b0416b6123960f17b5ec131e79c5b58f82dcfdab3",
+      "bytes": 55808,
+      "uf2_family": "RP2040",
+      "blocks": 109,
+      "protocol": "USB keyboard NKRO",
+      "protocol_symbols_verified": true,
+      "board": {
+        "flash_region_end": "0x10800000",
+        "flash_size_bytes": 8388608,
+        "eeprom_base": "0x107fe000",
+        "xosc_startup_delay_multiplier": 64,
+        "xosc_startup_delay": 3008,
+        "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
+      }
+    },
+    "uni_kb2040_diagnostic.uf2": {
+      "sha256": "07692ba9677ff7b0cb0f6bf3b21e5ac76c51281c1be8606bff8600f881a72300",
+      "bytes": 61952,
+      "uf2_family": "RP2040",
+      "blocks": 121,
+      "protocol": "USB keyboard NKRO + raw matrix console",
+      "protocol_symbols_verified": true,
+      "board": {
+        "flash_region_end": "0x10800000",
+        "flash_size_bytes": 8388608,
+        "eeprom_base": "0x107fe000",
+        "xosc_startup_delay_multiplier": 64,
+        "xosc_startup_delay": 3008,
+        "stage2_sha256": "35b9d577c52eedb6d13ccb3acbef74cd3fe19400045c08f4098a4ebf431577c4"
+      }
+    }
+  },
+  "source_sha256": {
+    "uni_kb2040/config.h": "df0c737ad65adacd0ad6c3de01cc0921c3a4fc5747ba8b6e94d44bc641f9a433",
+    "uni_kb2040/keyboard.json": "5ac3ade01c9ab504c39c16a0ad6cbc12adef78a3b5b5694b8a68c203151fde40",
+    "uni_kb2040/keymaps/default/keymap.c": "4dc7fa895ea4c64baef8039d8cf469271349532da23c56ec6f4b09feebcb7ca5",
+    "uni_kb2040/keymaps/default/rules.mk": "2e10643f2a9407861e1983cc0d8503a1f4b89d3834f5e7f40821527801ca2102",
+    "uni_kb2040/keymaps/diagnostic/keymap.c": "78f9e9e7cae97c148b25b1486f6ba6d17f2ce25a4c50c2acaa165de4b2dfa9ab",
+    "uni_kb2040/keymaps/diagnostic/rules.mk": "196db6d1ed05aa983a108714e3786127efb6795490d12c628ef4a7de469ad32d",
+    "uni_kb2040/keymaps/hid/keymap.c": "75e6ec9975f331ce5c21d1cfefe233f2c81940ea8946d87aa680e23943bdd32a",
+    "uni_kb2040/keymaps/hid/rules.mk": "394dae3022ca617b1e97ba83fc93ac8d0a3eed1ca1e38e35b65ac14968113e3d",
+    "uni_kb2040/keymaps/qwerty/keymap.c": "f08db9a5dd0b7f8e90b5ac97707a9506de9cb7744bfb288dd7fda9dc4b66ed7d",
+    "uni_kb2040/keymaps/qwerty/rules.mk": "75abcd53c8c1bcced4839ca538de5f2bd366a742d6967ada414e21736772123a",
+    "uni_kb2040/rules.mk": "25a57c17d8ee4e0a2c243d9867941c7b54e82e556d4c2b44d059c959427a6ad3",
+    "uni_kb2040/uni_kb2040.c": "1041107aaa60ac323883aedb0cc0c0afbd8fec71de25db852553fc4be7166f1d",
+    "upstream.json": "441e224e9bc1690a66b99762ba37d72c4d11aa80967067eb0cb2b5d617b47a7a",
+    "patches/plover-hid-reliable-queue.patch": "fbaff03d02273992f0756f067734157d5ec1a193280616b7c76b347923d45b60"
+  },
+  "build_script_sha256": "ce3827ffb41cc959c40363906d5883a76e6757cd83b8c0e2aa907811a2ff0979",
+  "test_script_sha256": "0462126c343a70b45fde8653ff5c345edb3cd110df18eb56e4872fa884bc0a53",
+  "fault_tests": {
+    "debounce": "per-key noisy-neighbor press/release and timer rollover: PASS",
+    "plover": "HID failed-release retry, ordered chord, session resync, invalid button and overflow: PASS",
+    "transport": "ChibiOS sender inactive/suspended/full retry without queue reset: PASS",
+    "queue": "USB event queue overflow latches exactly one resync and ignores non-session drops: PASS"
+  }
+}
