@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Build and verify the Uni rev B (on-board RP2040) variants using the pinned QMK checkout.
+"""Build and verify the Uni firmware variants using the pinned QMK checkout.
+
+--revision B (default) builds Firmware/rp2040, the on-board RP2040 carrier;
+--revision A builds Firmware/kb2040, the Adafruit KB2040 carrier.
 
 Requires qmk and arm-none-eabi tools on PATH. Run check_design.py separately
 to compare the firmware pin configuration with the schematic and PCB.
@@ -11,26 +14,43 @@ import json
 from pathlib import Path
 import re
 import shutil
+from typing import NamedTuple, Optional
 import struct
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 FIRMWARE = ROOT / 'Firmware'
-# The rev B build lives in Firmware/rp2040; Firmware/kb2040 is a frozen rev A snapshot this script does not rebuild.
-RP2040 = FIRMWARE / 'rp2040'
 VARIANTS = ('default', 'hid', 'qwerty', 'diagnostic')
-# The carrier's own RP2040 circuit (16 MiB W25Q128JV, 12 MHz crystal) the firmware
-# must be built with; there is no Pico SDK board header for it, so these are the
-# reference values and config.h must match them exactly.
-BOARD_OVERRIDES = {'PICO_XOSC_STARTUP_DELAY_MULTIPLIER': 64,
-                   'PICO_FLASH_SIZE_BYTES': 16 * 1024 * 1024,
-                   'PICO_RP2040_B0_SUPPORTED': 0}
-EEPROM_BASE = 0x10FFE000
-FLASH_END = 0x11000000
 XOSC_STARTUP_DELAY = 3008
 XOSC_STARTUP_REGISTER = 0x4002400C  # XOSC_BASE + STARTUP offset (RP2040 datasheet 2.16.7)
-IDENTITY_MAGIC = 0x554E4942
-HARDWARE_REVISION = 'B'
+KB2040_HEADER = 'lib/pico-sdk/src/boards/include/boards/adafruit_kb2040.h'
+
+
+class Revision(NamedTuple):
+    letter: str
+    directory: Path
+    board: str
+    overrides: dict
+    eeprom_base: int
+    flash_end: int
+    identity_magic: int
+    sdk_header: Optional[str]  # official board header the overrides must equal, if one exists
+    log_prefix: str
+
+
+REVISIONS = {
+    # Rev A: Adafruit KB2040 module, 8 MiB flash. Overrides mirror the official SDK header and are re-checked against it.
+    'A': Revision('A', FIRMWARE / 'kb2040', 'adafruit_kb2040',
+                  {'PICO_XOSC_STARTUP_DELAY_MULTIPLIER': 64, 'PICO_FLASH_SIZE_BYTES': 8 * 1024 * 1024,
+                   'PICO_RP2040_B0_SUPPORTED': 0},
+                  0x107FE000, 0x10800000, 0x4B423230, KB2040_HEADER, 'build-kb2040-'),
+    # Rev B: the carrier's own RP2040 circuit (16 MiB W25Q128JV, 12 MHz crystal). There is no Pico SDK
+    # board header for it, so these are the reference values and config.h must match them exactly.
+    'B': Revision('B', FIRMWARE / 'rp2040', 'uni_rev_b_onboard_rp2040',
+                  {'PICO_XOSC_STARTUP_DELAY_MULTIPLIER': 64, 'PICO_FLASH_SIZE_BYTES': 16 * 1024 * 1024,
+                   'PICO_RP2040_B0_SUPPORTED': 0},
+                  0x10FFE000, 0x11000000, 0x554E4942, None, 'build-'),
+}
 
 
 def digest(path):
@@ -56,7 +76,7 @@ def keys(path):
     return [key.replace('STN_', 'ST_') for key in re.findall(r'\b(?:STN|ST|KC)_[A-Z0-9]+\b', body)]
 
 
-def check_uf2(path):
+def check_uf2(path, rev):
     data = path.read_bytes()
     require(len(data) > 0 and len(data) % 512 == 0, 'Invalid UF2 length')
     count = len(data) // 512
@@ -68,7 +88,7 @@ def check_uf2(path):
         require(flags == 0x2000 and family == 0xE48BFF56, 'UF2 must target RP2040 flash')
         require((size, index, total) == (256, i, count), 'Invalid UF2 block sequence')
         require(address == 0x10000000 + 256 * i, 'Unexpected firmware flash address')
-        require(address + size <= FLASH_END, 'Firmware exceeds the 16 MiB flash')
+        require(address + size <= rev.flash_end, f'Firmware exceeds the rev {rev.letter} flash')
     return {'sha256': digest(path), 'bytes': len(data), 'uf2_family': 'RP2040', 'blocks': count}
 
 
@@ -84,20 +104,23 @@ def number(expression):
     return eval(cleaned, {'__builtins__': {}})  # noqa: S307 - digits and arithmetic only
 
 
-def board_configuration(local, upstream):
+def board_configuration(local, upstream, qmk, rev):
     """The generic RP2040 board models a Pico; check our overrides against the carrier's reference values."""
     recovery = (upstream / 'rp_2040/config.h').read_text()
     config = (local / 'config.h').read_text()
     require(config.startswith(recovery), 'Recovery configuration differs from upstream')
     ours = defines(config[len(recovery):])
-    require(set(ours) == set(BOARD_OVERRIDES), f'Unexpected board configuration: {sorted(ours)}')
-    for name in BOARD_OVERRIDES:
-        require(number(ours[name]) == BOARD_OVERRIDES[name], f'{name} differs from the Uni rev B board definition')
-    return {'board': 'uni_rev_b_onboard_rp2040', 'overrides': {n: number(ours[n]) for n in BOARD_OVERRIDES}}
+    require(set(ours) == set(rev.overrides), f'Unexpected board configuration: {sorted(ours)}')
+    official = defines((qmk / rev.sdk_header).read_text()) if rev.sdk_header else None
+    for name, expected in rev.overrides.items():
+        require(number(ours[name]) == expected, f'{name} differs from the Uni rev {rev.letter} board definition')
+        if official:
+            require(number(official[name]) == expected, f'{name} differs from the official {rev.board} definition')
+    return {'board': rev.board, 'overrides': {n: number(ours[n]) for n in rev.overrides}}
 
 
 def stage2_bootloader(qmk):
-    """QMK compiles one prebuilt stage-2 blob; the W25Q128JV needs the default W25Q variant."""
+    """QMK compiles one prebuilt stage-2 blob; the W25Q flash needs the default W25Q variant."""
     source = (qmk / 'platforms/chibios/vendors/RP/stage2_bootloaders.c').read_text()
     default = source.rsplit('#else', 1)[1].split('#endif', 1)[0]
     blob = bytes(int(x, 16) for x in re.findall(r'0x([0-9a-fA-F]{2})', default))
@@ -156,27 +179,27 @@ def xosc_startup_delay(elf):
     raise ValueError('Could not find the XOSC STARTUP store in xosc_init')
 
 
-def check_board_image(elf, uf2, boot2):
+def check_board_image(elf, uf2, boot2, rev):
     """Read the linked flash model and the compiled board constants out of the shipped image."""
     symbols = {}
     for line in output(['arm-none-eabi-nm', '-S', str(elf)]).splitlines():
         parts = line.split()
         if len(parts) >= 3:
             symbols[parts[-1]] = (int(parts[0], 16), int(parts[1], 16) if len(parts) == 4 else 0)
-    require(symbols.get('__flash1_end__', (0, 0))[0] == FLASH_END, 'Firmware is not linked against the 16 MiB flash')
+    require(symbols.get('__flash1_end__', (0, 0))[0] == rev.flash_end, f'Firmware is not linked against the rev {rev.letter} flash')
     address, size = symbols.get('uni_board_identity', (0, 0))
     require(size == 20, 'Board identity block missing from the build')
     read = flash_image(uf2)
     magic, flash_bytes, eeprom, multiplier, delay = struct.unpack('<5I', read(address, size))
-    require(magic == IDENTITY_MAGIC, 'Board identity magic differs')
-    require(flash_bytes == BOARD_OVERRIDES['PICO_FLASH_SIZE_BYTES'], 'Compiled flash size is not 16 MiB')
-    require(eeprom == EEPROM_BASE, f'Wear-levelling base is {eeprom:#x}, expected {EEPROM_BASE:#x}')
-    require(multiplier == BOARD_OVERRIDES['PICO_XOSC_STARTUP_DELAY_MULTIPLIER'], 'Compiled crystal multiplier differs')
+    require(magic == rev.identity_magic, 'Board identity magic differs')
+    require(flash_bytes == rev.overrides['PICO_FLASH_SIZE_BYTES'], f'Compiled flash size is not {rev.overrides["PICO_FLASH_SIZE_BYTES"] >> 20} MiB')
+    require(eeprom == rev.eeprom_base, f'Wear-levelling base is {eeprom:#x}, expected {rev.eeprom_base:#x}')
+    require(multiplier == rev.overrides['PICO_XOSC_STARTUP_DELAY_MULTIPLIER'], 'Compiled crystal multiplier differs')
     require(delay == XOSC_STARTUP_DELAY, f'Compiled crystal startup delay is {delay}, expected {XOSC_STARTUP_DELAY}')
     sdk_delay = xosc_startup_delay(elf)
     require(sdk_delay == XOSC_STARTUP_DELAY, f'SDK xosc_init programs STARTUP = {sdk_delay}, expected {XOSC_STARTUP_DELAY}')
     require(read(0x10000000, 256) == boot2, 'Stage-2 boot loader differs from the pinned W25Q image')
-    return {'flash_region_end': hex(FLASH_END), 'flash_size_bytes': flash_bytes, 'eeprom_base': hex(eeprom),
+    return {'flash_region_end': hex(rev.flash_end), 'flash_size_bytes': flash_bytes, 'eeprom_base': hex(eeprom),
             'xosc_startup_delay_multiplier': multiplier, 'xosc_startup_delay': delay,
             'xosc_init_startup_delay': sdk_delay,
             'stage2_sha256': hashlib.sha256(boot2).hexdigest()}
@@ -200,7 +223,9 @@ def patched_qmk(qmk):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--qmk-dir', required=True, type=Path)
+    parser.add_argument('--revision', choices=sorted(REVISIONS), default='B', help='hardware revision to build (default: B)')
     args = parser.parse_args()
+    rev = REVISIONS[args.revision]
     qmk = args.qmk_dir.resolve()
     provenance = json.loads((FIRMWARE / 'upstream.json').read_text())
     require(output(['git', 'rev-parse', 'HEAD'], qmk) == provenance['qmk_commit'], 'Wrong QMK revision')
@@ -217,14 +242,14 @@ def main():
     upstream = qmk / 'keyboards/stenokeyboards/the_uni'
     for name, sha in provenance['upstream_source_sha256'].items():
         require(digest(upstream / name) == sha, f'Upstream source changed: {name}')
-    local = RP2040 / 'uni_kb2040'
+    local = rev.directory / 'uni_kb2040'
     for name in ('default', 'qwerty'):
         rel = f'keymaps/{name}/keymap.c'
         require(keys(local / rel) == keys(upstream / rel), f'{name} key assignments differ from upstream')
         require(len(keys(local / rel)) == 28, f'{name} must have 28 keys')
     require((local / 'keymaps/qwerty/keymap.c').read_bytes() == (upstream / 'keymaps/qwerty/keymap.c').read_bytes(), 'QWERTY source differs from upstream')
     require(keys(local / 'keymaps/hid/keymap.c') == keys(upstream / 'keymaps/default/keymap.c'), 'HID steno layout differs')
-    board = board_configuration(local, upstream)
+    board = board_configuration(local, upstream, qmk, rev)
     ours = json.loads((local / 'keyboard.json').read_text())
     theirs = json.loads((upstream / 'rp_2040/keyboard.json').read_text())
     for field in ('layouts', 'features', 'host', 'diode_direction', 'processor', 'bootloader'):
@@ -236,13 +261,13 @@ def main():
         require(not tracked, 'Refusing to overwrite a tracked QMK keyboard')
         shutil.rmtree(target)
     shutil.copytree(local, target)
-    builds = RP2040 / 'builds'
+    builds = rev.directory / 'builds'
     reports = ROOT / 'reports/firmware-comparison'
     builds.mkdir(exist_ok=True)
     reports.mkdir(parents=True, exist_ok=True)
     manifest = {'qmk_commit': provenance['qmk_commit'], 'upstream_keyboard': provenance['upstream_keyboard'],
                 'compiler': output(['arm-none-eabi-gcc', '--version']).splitlines()[0],
-                'submodules': submodules, 'hardware_revision': HARDWARE_REVISION,
+                'submodules': submodules, 'hardware_revision': rev.letter,
                 'device_version': ours['usb']['device_version'], 'hardware_tested': False, 'board': board,
                 'files': {}, 'source_sha256': {}}
     from test_firmware import run as test_firmware
@@ -252,7 +277,7 @@ def main():
         staged = []
         for variant in VARIANTS:
             name = f'uni_kb2040_{variant}'
-            log = reports / f'build-{variant}.log'
+            log = reports / f'{rev.log_prefix}{variant}.log'
             print(f'Building {variant}; log: {log}', flush=True)
             with log.open('w') as stream:
                 subprocess.run(['qmk', 'compile', '-c', '-kb', 'uni_kb2040', '-km', variant],
@@ -260,19 +285,19 @@ def main():
             log.write_text('\n'.join(line.rstrip() for line in log.read_text().splitlines()) + '\n')
             require('sym_defer_pk.c' in log.read_text(), f'{variant}: per-key debounce missing')
             binary = qmk / f'{name}.uf2'
-            record = check_uf2(binary)
+            record = check_uf2(binary, rev)
             symbols = output(['arm-none-eabi-nm', str(qmk / f'.build/{name}.elf')])
             symbol_names = {line.split()[-1] for line in symbols.splitlines() if line.split()}
             require(('process_steno' in symbol_names) == (variant == 'default'), f'{variant}: incorrect serial steno feature')
             require(('process_plover_hid' in symbol_names) == (variant == 'hid'), f'{variant}: incorrect HID feature')
             record['protocol'] = {'default': 'Gemini PR', 'hid': 'Plover HID', 'qwerty': 'USB keyboard NKRO', 'diagnostic': 'USB keyboard NKRO + raw matrix console'}[variant]
             record['protocol_symbols_verified'] = True
-            record['board'] = check_board_image(qmk / f'.build/{name}.elf', binary, boot2)
+            record['board'] = check_board_image(qmk / f'.build/{name}.elf', binary, boot2, rev)
             manifest['files'][binary.name] = record
             staged.append(binary)
         for path in sorted(local.rglob('*')):
             if path.is_file():
-                manifest['source_sha256'][str(path.relative_to(RP2040))] = digest(path)
+                manifest['source_sha256'][str(path.relative_to(rev.directory))] = digest(path)
         manifest['source_sha256']['upstream.json'] = digest(FIRMWARE / 'upstream.json')
         manifest['source_sha256']['patches/plover-hid-reliable-queue.patch'] = digest(FIRMWARE / 'patches/plover-hid-reliable-queue.patch')
         manifest['build_script_sha256'] = digest(Path(__file__))
@@ -282,7 +307,7 @@ def main():
         for binary in staged:
             shutil.copyfile(binary, builds / binary.name)
         (builds / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
-    print('All four builds, protocol selections, UF2 blocks and upstream comparisons passed.')
+    print(f'Rev {rev.letter}: all four builds, protocol selections, UF2 blocks and upstream comparisons passed.')
 
 
 if __name__ == '__main__':
